@@ -9,6 +9,8 @@ export class Booking{
       this.toOpt=page.locator("//div[contains(@class,'ecAhsD uzeEmI')]").last()
       this.dateTF=page.locator('//input[contains(@class,"rOnAcM")]')
       this.selDate=page.locator('//button[contains(@fdprocessedid,"ays")]')
-      this.alldates=page.locator('//table[@class="RYl+NW"]').first().all();
+      this.nextBtn=page.locator('//div[contains(@class,"mSN")]/button').last()
+      
+    
     }
 }

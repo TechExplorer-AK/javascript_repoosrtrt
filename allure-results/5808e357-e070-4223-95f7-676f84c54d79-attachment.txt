@@ -1,0 +1,58 @@
+[
+  locator('[type="checkbox"]').first(),
+  locator('[type="checkbox"]').nth(1),
+  locator('[type="checkbox"]').nth(2),
+  locator('[type="checkbox"]').nth(3),
+  locator('[type="checkbox"]').nth(4),
+  locator('[type="checkbox"]').nth(5),
+  locator('[type="checkbox"]').nth(6),
+  locator('[type="checkbox"]').nth(7),
+  locator('[type="checkbox"]').nth(8),
+  locator('[type="checkbox"]').nth(9),
+  locator('[type="checkbox"]').nth(10),
+  locator('[type="checkbox"]').nth(11),
+  locator('[type="checkbox"]').nth(12)
+]
+[
+  locator('//select[@id="country"]/option').first(),
+  locator('//select[@id="country"]/option').nth(1),
+  locator('//select[@id="country"]/option').nth(2),
+  locator('//select[@id="country"]/option').nth(3),
+  locator('//select[@id="country"]/option').nth(4),
+  locator('//select[@id="country"]/option').nth(5),
+  locator('//select[@id="country"]/option').nth(6),
+  locator('//select[@id="country"]/option').nth(7),
+  locator('//select[@id="country"]/option').nth(8),
+  locator('//select[@id="country"]/option').nth(9)
+]
+
+        United States
+      
+
+        Canada
+      
+
+        United Kingdom
+      
+
+        Germany
+      
+
+        France
+      
+
+        Australia
+      
+
+        Japan
+      
+
+        China
+      
+
+        Brazil
+      
+
+        India
+      
+undefined

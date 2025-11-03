@@ -21,7 +21,6 @@ test('test1',async({browser})=>{
     await download.saveAs(fullpath)
     if(fs.existsSync(fullpath)){
         console.log(`File is saved to ${fullpath} `);
-        
     }else{
         console.log(`File is not saved to ${fullpath} `);
     }

@@ -1,0 +1,429 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - link "Flipkart" [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "Flipkart" [ref=e11] [cursor=pointer]
+      - link "Explore Plus" [ref=e12] [cursor=pointer]:
+        - /url: /plus
+        - text: Explore
+        - generic [ref=e13] [cursor=pointer]: Plus
+        - img [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - img [ref=e16]
+      - text: Travel
+    - link "Login" [ref=e22] [cursor=pointer]:
+      - /url: /account/login?ret=/travel/flights%3Fparam%3Dbsd-2025-booknow%26fm%3Dneo%252Fmerchandising%26iid%3DM_c8b5d0ca-d86a-42e6-8572-e83ad1706e8d_1_X1NCR146KC29_MC.LE8A9JOLY9F3%26otracker%3Dhp_rich_navigation_7_1.navigationCard.RICH_NAVIGATION_Flight%252BBookings_LE8A9JOLY9F3%26otracker1%3Dhp_rich_navigation_PINNED_neo%252Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_7_L0_view-all%26cid%3DLE8A9JOLY9F3
+    - generic [ref=e24] [cursor=pointer]:
+      - generic [ref=e27] [cursor=pointer]: More
+      - img [ref=e28] [cursor=pointer]
+  - generic [ref=e31]:
+    - generic [ref=e39]:
+      - generic [ref=e42]:
+        - generic [ref=e46]: One Way
+        - generic [ref=e50] [cursor=pointer]: Round Trip
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - generic [ref=e57]:
+            - textbox [ref=e58]: Kolkata, CCU - Netaji Subhas Chandra Bose Airport, India
+            - generic: From
+          - img [ref=e61] [cursor=pointer]
+          - generic [ref=e67]:
+            - textbox [ref=e68]: Bengaluru, BLR - Kempegowda International Airport, India
+            - generic: To
+        - generic [ref=e70]:
+          - generic [ref=e72]:
+            - textbox [ref=e73]: 12 Oct, Sun
+            - generic: Depart On
+          - generic [ref=e75]:
+            - textbox [ref=e76]
+            - generic: Return On
+        - generic [ref=e77]:
+          - generic [ref=e81]:
+            - generic [ref=e82]:
+              - generic [ref=e83]:
+                - generic [ref=e84]: Travellers
+                - generic [ref=e85]:
+                  - generic [ref=e86]:
+                    - generic [ref=e87]: Adults
+                    - generic [ref=e88]: Above 12 years
+                  - generic [ref=e90]:
+                    - button [ref=e92]:
+                      - img [ref=e93]
+                    - generic [ref=e95]: "1"
+                    - button [ref=e97] [cursor=pointer]:
+                      - img [ref=e98] [cursor=pointer]
+                - generic [ref=e100]:
+                  - generic [ref=e101]:
+                    - generic [ref=e102]: Children
+                    - generic [ref=e103]: Between 2-12 years
+                  - generic [ref=e105]:
+                    - button [ref=e107]:
+                      - img [ref=e108]
+                    - generic [ref=e110]: "0"
+                    - button [ref=e112] [cursor=pointer]:
+                      - img [ref=e113] [cursor=pointer]
+                - generic [ref=e115]:
+                  - generic [ref=e116]:
+                    - generic [ref=e117]: Infants
+                    - generic [ref=e118]: Below 2 years
+                  - generic [ref=e120]:
+                    - button [ref=e122]:
+                      - img [ref=e123]
+                    - generic [ref=e125]: "0"
+                    - button [ref=e127] [cursor=pointer]:
+                      - img [ref=e128] [cursor=pointer]
+              - generic [ref=e130]:
+                - generic [ref=e131]: Cabin Class
+                - generic [ref=e132]:
+                  - generic [ref=e136]: Economy
+                  - generic [ref=e140] [cursor=pointer]: Premium Economy
+                  - generic [ref=e144] [cursor=pointer]: Business
+            - button "Done" [ref=e146] [cursor=pointer]
+          - generic [ref=e147]:
+            - textbox [active] [ref=e148]: 1 Traveller | Economy
+            - generic: Travellers | Class
+        - button "SEARCH" [ref=e149] [cursor=pointer]:
+          - img [ref=e150] [cursor=pointer]
+          - generic [ref=e154] [cursor=pointer]: SEARCH
+    - generic [ref=e156]:
+      - generic [ref=e157]:
+        - link "nxw nxw" [ref=e160] [cursor=pointer]:
+          - /url: /travel/flights?param=Travel_CLP_DT-HPW-FLYMH&otracker=clp_bannerads_5_4.bannerAdCard.BANNERADS_nxw_travel%2Fflights_5M87QG4JEU08
+          - generic [ref=e161] [cursor=pointer]:
+            - img "nxw" [ref=e162] [cursor=pointer]
+            - img "nxw" [ref=e163] [cursor=pointer]
+        - link "dbw dbw" [ref=e166] [cursor=pointer]:
+          - /url: /pages/travel-bgmh-tnc?param=Travel_CLP_DT-HPW-IndiGo-Flyfk&otracker=clp_bannerads_1_4.bannerAdCard.BANNERADS_dbw_travel%2Fflights_G0UHZ37KTH0C
+          - generic [ref=e167] [cursor=pointer]:
+            - img "dbw" [ref=e168] [cursor=pointer]
+            - img "dbw" [ref=e169] [cursor=pointer]
+        - link "qa qa" [ref=e172] [cursor=pointer]:
+          - /url: /pages/fkint-axis-tnc?param=Travel_CLP_DT-HPW-Qantus&otracker=clp_bannerads_2_4.bannerAdCard.BANNERADS_qa_travel%2Fflights_3KFDPQDKDAG0
+          - generic [ref=e173] [cursor=pointer]:
+            - img "qa" [ref=e174] [cursor=pointer]
+            - img "qa" [ref=e175] [cursor=pointer]
+        - link "FKINT FKINT" [ref=e178] [cursor=pointer]:
+          - /url: /pages/fkint-axis-tnc?param=Travel_CLP_DT-HPW-IndiGo&otracker=clp_bannerads_3_4.bannerAdCard.BANNERADS_FKINT_travel%2Fflights_BTGQG1RJAFXP
+          - generic [ref=e179] [cursor=pointer]:
+            - img "FKINT" [ref=e180] [cursor=pointer]
+            - img "FKINT" [ref=e181] [cursor=pointer]
+        - link "xcs xcs" [ref=e184] [cursor=pointer]:
+          - /url: /pages/flyflash-regular-tnc?param=Travel_CLP_DT-HPW-IndiGo&otracker=clp_bannerads_4_4.bannerAdCard.BANNERADS_xcs_travel%2Fflights_13TSX8KWJOUP
+          - generic [ref=e185] [cursor=pointer]:
+            - img "xcs" [ref=e186] [cursor=pointer]
+            - img "xcs" [ref=e187] [cursor=pointer]
+        - link "nxw nxw" [ref=e190] [cursor=pointer]:
+          - /url: /travel/flights?param=Travel_CLP_DT-HPW-FLYMH&otracker=clp_bannerads_5_4.bannerAdCard.BANNERADS_nxw_travel%2Fflights_5M87QG4JEU08
+          - generic [ref=e191] [cursor=pointer]:
+            - img "nxw" [ref=e192] [cursor=pointer]
+            - img "nxw" [ref=e193] [cursor=pointer]
+        - link "dbw dbw" [ref=e196] [cursor=pointer]:
+          - /url: /pages/travel-bgmh-tnc?param=Travel_CLP_DT-HPW-IndiGo-Flyfk&otracker=clp_bannerads_1_4.bannerAdCard.BANNERADS_dbw_travel%2Fflights_G0UHZ37KTH0C
+          - generic [ref=e197] [cursor=pointer]:
+            - img "dbw" [ref=e198] [cursor=pointer]
+            - img "dbw" [ref=e199] [cursor=pointer]
+      - img [ref=e201]
+      - img [ref=e204]
+    - generic [ref=e209]:
+      - img "usps" [ref=e210]
+      - img "usps" [ref=e211]
+    - generic [ref=e213]:
+      - link "G G" [ref=e215] [cursor=pointer]:
+        - /url: /pages/travel-bgmh-tnc?param=fkhpfeb2023dtpagenew&otracker=clp_banner_1_19.bannerX3.BANNER_travel%2Fflights_IHF19R94QGYX&fm=neo%2Fmerchandising&iid=M_206cd040-5906-4267-a644-83e723a992e7_19.IHF19R94QGYX&ppt=hp&ppn=homepage&ssid=suj29oez000000001760090727226
+        - generic [ref=e216] [cursor=pointer]:
+          - img "G" [ref=e217] [cursor=pointer]
+          - img "G" [ref=e218] [cursor=pointer]
+      - link "D D" [ref=e220] [cursor=pointer]:
+        - /url: /pages/travel-bgmh-tnc?param=TravelDT_TOPDEAL-DOM1499-FLYFK&otracker=clp_banner_2_19.bannerX3.BANNER_travel%2Fflights_VM0YOL4NKK1C&fm=neo%2Fmerchandising&iid=M_206cd040-5906-4267-a644-83e723a992e7_19.VM0YOL4NKK1C&ppt=hp&ppn=homepage&ssid=suj29oez000000001760090727226
+        - generic [ref=e221] [cursor=pointer]:
+          - img "D" [ref=e222] [cursor=pointer]
+          - img "D" [ref=e223] [cursor=pointer]
+      - link "FKDOM FKDOM" [ref=e225] [cursor=pointer]:
+        - /url: /pages/tbbd-travel-spender-tnc?param=TravelDT_TOPDEAL-DOM1299-FKDOM&otracker=clp_banner_3_19.bannerX3.BANNER_travel%2Fflights_0BVBOQUXBO9B&fm=neo%2Fmerchandising&iid=M_206cd040-5906-4267-a644-83e723a992e7_19.0BVBOQUXBO9B&ppt=hp&ppn=homepage&ssid=suj29oez000000001760090727226
+        - generic [ref=e226] [cursor=pointer]:
+          - img "FKDOM" [ref=e227] [cursor=pointer]
+          - img "FKDOM" [ref=e228] [cursor=pointer]
+    - link "dmcne dmcne" [ref=e232] [cursor=pointer]:
+      - /url: /pages/travel-rbl-tnc?param=Travel-CLP-DT-AXIS-BankOffer2&otracker=clp_bannerads_1_25.bannerAdCard.BANNERADS_dmcne_travel%2Fflights_HKG8I1M5NC2A
+      - generic [ref=e233] [cursor=pointer]:
+        - img "dmcne" [ref=e234] [cursor=pointer]
+        - img "dmcne" [ref=e235] [cursor=pointer]
+    - link "header header" [ref=e239] [cursor=pointer]:
+      - /url: https://play.google.com/store/apps/details?id=com.flipkart.android&hl=en_IN&gl=US&pli=1&otracker=clp_banner_1_41.banner.BANNER_travel%2Fflights_5796RNMQB0YU
+      - generic [ref=e240] [cursor=pointer]:
+        - img "header" [ref=e241] [cursor=pointer]
+        - img "header" [ref=e242] [cursor=pointer]
+    - generic [ref=e246]:
+      - img "header" [ref=e247]
+      - img "header" [ref=e248]
+    - generic [ref=e251]:
+      - paragraph [ref=e252]:
+        - text: Thanks to online portals, you don’t have to depend on travel agents or anyone else to make flight bookings. You can use your laptop or mobile phone to go through all the available flights, hotels, resorts, and more to make all your
+        - generic [ref=e253]: flight ticket bookings
+        - text: . Most of these portals offer many festive flight offers that will help you book international and domestic flights at great prices. This way, you can stay within your budget. Once you take care of your travel arrangements, you can also look through all the accommodation options available. Make sure that you go through all the reviews of the various properties listed online so that you can have a pleasant stay. Without doing enough research, you may end up paying a lot of money for a place that doesn’t suit your needs. So, while looking at the best flight offers online, you can also go through numerous blogs and articles about the best places to stay at your destination. This will help you find romantic, adventurous, or chilled-out properties. Once all your arrangements are done, you can plan your itinerary, pack your bags, and countdown the days until your much-awaited getaway. The information you are reading has been last updated on 10-Oct-25.
+      - paragraph [ref=e254]
+  - contentinfo [ref=e255]:
+    - generic [ref=e256]:
+      - generic [ref=e260]:
+        - paragraph [ref=e261]: "If seeing the world is on your bucket list, then you can start your journey by booking flight tickets online. Here are a few FAQs that can help you clear any possible doubt you might have about booking flight tickets online with Flipkart:"
+        - paragraph [ref=e262]:
+          - strong [ref=e263]: Q
+          - text: . Why should I book flight tickets online?
+        - paragraph [ref=e264]:
+          - strong [ref=e265]: "Ans:"
+          - text: Online air ticket booking has many benefits. You can compare the airfares offered by different airlines and of different dates with just a few clicks. You can also check in-flight facilities, flight details, and cancellation policies for each flight. You also get multiple payment options to choose and pay as you wish.
+        - paragraph [ref=e266]:
+          - strong [ref=e267]: Q
+          - text: . Why should I book flights from Flipkart Flights?
+        - paragraph [ref=e268]:
+          - strong [ref=e269]: "Ans:"
+          - text: Booking through Flipkart Flights is an easy process and requires just a few clicks. Flipkart also offers cheap flights at great discounts using coupon codes, such as NEW12 and FLY600. There are also instant EMI options as well as offers on credit/debit card payments to make your flight booking budget-friendly and hassle-free.
+        - paragraph [ref=e270]:
+          - strong [ref=e271]: Q.
+          - text: How can I book flight tickets online?
+        - paragraph [ref=e272]:
+          - strong [ref=e273]: "Ans:"
+          - text: With a few clicks and in a few seconds, you can book domestic and/or international flight tickets online. Just select the route, date of travel, number of travellers, and class, then click on the search button. Then, select your flight, click on the book option, add travellers' details, add coupon code to avail discounts, and checkout using your card to avail more bank offers.
+        - paragraph [ref=e274]:
+          - strong [ref=e275]: Q.
+          - text: When should I book to get the best flight ticket prices?
+        - paragraph [ref=e276]:
+          - strong [ref=e277]: "Ans:"
+          - text: For domestic flight tickets, if you want to avail the best prices, then it is recommended that you should book the tickets at least three to four weeks prior to the date of travel. For the best international flight ticket prices, you should book seven to eight weeks prior to the date of travel.
+        - paragraph
+        - paragraph [ref=e278]:
+          - strong [ref=e279]: Q.
+          - text: Can I get a full refund on my cancelled ticket?
+        - paragraph [ref=e280]:
+          - strong [ref=e281]: "Ans:"
+          - text: There is cancellation protection insurance available at a nominal price that you can buy while booking your flight tickets on Flipkart. Under this insurance policy, you can get a full refund if you cancel your flight for any reason. You can cancel your ticket up to 24 hours prior to travel, and full refund is available on domestic tickets. Check the full policy here
+          - link "T&C page" [ref=e282] [cursor=pointer]:
+            - /url: /liberty-insurance-store
+          - text: .
+        - paragraph [ref=e283]:
+          - strong [ref=e284]: Q.
+          - text: Should I book a seat for my infant?
+        - paragraph [ref=e285]:
+          - strong [ref=e286]: "Ans:"
+          - text: Legally, a child under two years of age does not need a seat. But, if you prefer then you can book a seat for your infant. The airfare for a child below two years and for above two years are different as the children above two years of age need a seat for flying.
+        - paragraph [ref=e287]:
+          - strong [ref=e288]: Q.
+          - text: What are the classes for which flight tickets can be booked?
+        - paragraph [ref=e289]:
+          - strong [ref=e290]: "Ans:"
+          - text: Most airlines offer Economy and Business Class. Some also have Premium Economy class.
+        - paragraph [ref=e291]:
+          - strong [ref=e292]: Q.
+          - text: How many seats can I book in a single booking?
+        - paragraph [ref=e293]:
+          - strong [ref=e294]: "Ans:"
+          - text: On Flipkart, you can book up to nine tickets in a single booking.
+        - paragraph [ref=e295]:
+          - strong [ref=e296]: Q.
+          - text: How much time does it take to get my ticket confirmation?
+        - paragraph [ref=e297]:
+          - strong [ref=e298]: "Ans:"
+          - text: Within a few minutes, you receive a confirmation email on your email ID that you provided while booking the ticket.
+        - paragraph [ref=e299]:
+          - strong [ref=e300]: Q.
+          - text: Can I book tickets for another person using my account?
+        - paragraph [ref=e301]:
+          - strong [ref=e302]: "Ans:"
+          - text: Yes, you can. At the time of booking, enter the correct details of the passenger.
+        - paragraph [ref=e303]:
+          - strong [ref=e304]: Q.
+          - text: How can I get a boarding pass for a booked ticket?
+        - paragraph [ref=e305]:
+          - strong [ref=e306]: "Ans:"
+          - text: By showing the ticket confirmation email at the airport’s check-in counter you can collect your boarding pass from the airline representatives. Or, you can do a web check-in on the airline’s website and take a printout of the boarding pass.
+        - paragraph [ref=e307]:
+          - strong [ref=e308]: Q.
+          - text: Do I have to show ID proof when I check-in?
+        - paragraph [ref=e309]:
+          - strong [ref=e310]: "Ans:"
+          - text: Yes, you need to show a valid ID card, such as your PAN card or driver’s licence, at the time of checking in at the airport. You also need to show your passport for international travel.
+        - paragraph [ref=e311]:
+          - strong [ref=e312]: Q.
+          - text: How much baggage can I carry on a flight?
+        - paragraph [ref=e313]:
+          - strong [ref=e314]: "Ans:"
+          - text: Different airlines have different baggage allowance policies. So, check with the airline operators to know the exact baggage allowance and restrictions for your cabin baggage and checked-in bags.
+        - paragraph [ref=e315]:
+          - strong [ref=e316]: Q.
+          - text: Can I pay later for my flight ticket bookings?
+        - paragraph [ref=e317]:
+          - strong [ref=e318]: "Ans:"
+          - text: No, at present no such service is available on Flipkart. To successfully book a flight ticket, you need to pay the full amount. However, we do have an EMI option.
+        - heading "Flight Ticket Booking on Flipkart" [level=2] [ref=e319]
+        - generic [ref=e320]:
+          - text: Have you been eyeing a beautiful destination, but not doing the plane tickets to reach there, as they are expensive? Do you want to skip taking help from different people and book your plane tickets at low prices? If yes, then you can do your
+          - strong [ref=e321]: flight ticket booking
+          - text: on Flipkart at surprisingly affordable prices. You can get your tickets for domestic flights and international flights at prices that are amazingly cheap and pocket-friendly. Hence, you won't have to worry about not being able to visit your desired destination due to financial reasons. Also, you won't have to call anyone and take help to go ahead with the ticket booking process. The site has an easy-to-use interface. So you can navigate your way through it, and by the time you are done with your booking, you will move a day closer to your travel date. You can open the site and check the plane ticket prices for the domestic or international destinations that you want to visit.
+        - paragraph [ref=e322]:
+          - strong [ref=e323]: Do Flight Bookings Online
+        - paragraph [ref=e324]: Gone are the days when only the rich could afford flight tickets. Now, not only the price of a plane ticket is affordable, but the flight booking procedure is easy too. So, if you are planning a vacation and you are looking for a site from where you can book cheap flight tickets easily, then you have found the correct destination. Flipkart, apart from letting you buy products at reasonable prices, also takes care of your travel needs. Thereby, any time you want to book a flight, you can check the ticket for your destination on the site. You can even book overseas flight tickets. The plane tickets are available at modest prices, so you won’t have to shell out a huge amount of money. The site has also curated several options for you.
+        - paragraph [ref=e325]:
+          - strong [ref=e326]: Book Cheap Flights
+        - paragraph [ref=e327]: "If you have never landed on the site’s page before, and it is your first time, then do not worry. We will help you navigate through the categories so that you can do your flight bookings in no time. You can check the options below:"
+        - paragraph [ref=e328]: "Top Deals: In the “Top Deals” section, you will find several flight offers. By using the best flight offers that are listed out by the site, you will be able to save money."
+        - paragraph [ref=e329]: "Travel Checklist: Amongst other things, the “Travel Checklist” category will help you proceed with the web check-in process. So, if you do not want to go through the hassle of waiting in long queues at the airport to get your boarding pass, then you can do your web check-in at home. However, do not forget to check the options and facilities that are available through web check-in for the flight which you have booked."
+        - paragraph [ref=e330]: "Your Safety is Important to Us: If you are travelling by plane for the first time in your life, then you must be very excited about the journey. Before embarking on it, we suggest you check the section “Your Safety is Important to Us” on the site to know more about the safety guidelines and all such things."
+        - paragraph [ref=e331]: "Best Deals: You can check the section “Best Deals” if you want more profit while doing your flight ticket bookings. For example, if you are a loyal customer of the site and you have collected a lot of SuperCoins through your purchases on the site, then you can use those to book your tickets. If you have to travel somewhere urgently and you are running short of cash, then also the site lets you book tickets. You can check the EMI option in this section and learn more about it."
+        - paragraph [ref=e332]:
+          - strong [ref=e333]: Book Flights on Flipkart
+        - paragraph [ref=e334]: Now, that you are aware of the options, you can go ahead and check the listed deals and all the other options on the site. Once you check them through and through, you can enter your destination details and then do your flight bookings in no time.
+        - heading "Hassle-free Flight Ticket Booking" [level=2] [ref=e335]
+        - paragraph [ref=e336]: You can now do your flight ticket booking for various destinations, both, domestic and international, at prices that are affordable and cheap. To start with your booking process, you can open the Flipkart site. Do not worry, as you will be thoroughly guided throughout the site’s easy booking procedure. Once you start, your tickets will be done and confirmed in no time. So, you won’t have to rely on someone else, or any expensive third-party agent to help you book your plane tickets. You will also end up saving money while booking on the site.
+        - paragraph [ref=e337]: There are various destinations for which you can book your flights. So, be it Goa, Dubai, Berlin, Paris, Chandigarh, and Mumbai, you can book your flight tickets to these places, and more such places at low prices. You can choose the options as per your itinerary and book the tickets for the airline whose departure and return timings fit your schedule.
+        - paragraph [ref=e338]:
+          - strong [ref=e339]: Cheap Air Travel
+        - paragraph [ref=e340]: As we mentioned above, your flight ticket booking procedure will be hassle-free, as the site will help you in each step. This means, even if you are booking your plane tickets for the first time, you won’t face any issue. You can enter your destination details and your dates to check which airlines are available. Once those steps are done, you will get a list of all the airlines available for the dates that you specified. You can compare the prices between the airlines, and then do your air tickets accordingly.
+        - paragraph [ref=e341]: To make your flight booking experience even more fruitful, you can apply the various flight offers that have been made available for you by the site. The flight ticket offer codes are available for multiple airlines, so if you have any particular airline in mind, you can book the ticket of that airline without spending a fortune. You can apply the discount and offer codes and see the prices for the tickets dropping further. While booking your cheap flight tickets, you can, at the same time, check the ticket prices for several picturesque international destinations too. And, if you get cheap air tickets for places like Amsterdam or Prague, then you can book the tickets for those places too.
+        - paragraph [ref=e342]:
+          - strong [ref=e343]: Book Affordable Plane Tickets on Flipkart
+        - paragraph [ref=e344]: Now that you know how to go about with your flight ticket booking, do not wait any longer to do your online flight booking for your desired destination. You can check the dates and then go ahead with the bookings. If you keep waiting, the chances for getting a flight on your desired day, time, and date might become bleak. So, do not wait any further if you have already decided a place where you want to travel. You will end up making good memories and also feel refreshed. This will help you stay happy too. Even if you are checking a round-trip ticket for a business trip, then also you can make the most out of that trip. You can take a few hours off from your meetings and explore the place and the local food. Once done, you will come back home feeling happy, satisfied, and rejuvenated.
+        - strong [ref=e346]: Book Cheap Plane Tickets
+        - generic [ref=e347]: "Now that you are aware of where to procure your air tickets for cheap, we would like to help you with the process a bit more. If you are doing your flight ticket booking for the first time, then you can check the steps below for a fruitful and easy experience:"
+        - generic [ref=e348]: "Book Cheap Air Tickets for a Round-trip or a One-way Trip: You can start your flight booking procedure by telling the site whether you want to book your flight tickets for a round-trip or a one-way trip. If you want to save more money by booking cheap flight tickets, we suggest you select the round-trip option. However, if you are not sure of the return date from your destination, then you can choose the one-way option."
+        - generic [ref=e349]: "Select the Time: If you want to search for flights that will depart in the early morning or late at night on your desired date of travel, then you can do so by selecting an option from the list of choices which are given on the left side of the page."
+        - generic [ref=e350]: "Book Tickets for Non-stop Flights: If you want to book a ticket from an airline that will drop you to your destination without halting at another location, then you can select the \"Non-stop\" option from the left side of the page."
+        - generic [ref=e351]: "Book Refundable Tickets: If, while booking your ticket, you are not 100% sure that you will be able to travel on the date which you have specified, then you can select the \"Refundable\" option from the left side of the page. So, even if you cancel your ticket before the date of flying, you will get your money back. However, you must check the terms and conditions to know more about the process."
+        - generic [ref=e352]: "Apply Flight Offer Codes: The site has listed a plethora of flight ticket offer codes. You can select them and apply while booking your tickets to help you save more money."
+        - strong [ref=e354]: Easy Booking
+        - generic [ref=e355]: You can check the options mentioned-above while doing your online flight booking. Once everything is sorted, you can proceed with the flight ticket booking procedure on the site without any hassle.
+        - heading "Flight Ticket Booking Made Convenient" [level=2] [ref=e356]
+        - paragraph [ref=e357]: "We all want to travel, both, in and out of the country - don’t we? But, we blame the lack of those extra bucks in our bank accounts as well as the price of plane tickets for our inability to go out and see the world. However, if you changed a few things about how you plan your trips then you could visit all those dream travel destinations that you’ve been talking about to your buddies at work. Do we have a secret recipe that will make you rich? No. After all, it is impossible for one to become rich overnight (unless you inherited parents’ fortune as Bruce Wayne did). What we have here is a means to keep the wanderlust within you alive without having you to burn a hole in your pocket - online flight ticket booking. You may have seen a lot of famous travellers on social media sites visiting 100s of countries. But, do you think that they’d have made it this far if they kept spending a king’s ransom on plane tickets? Probably not. One of the major factors that’s responsible for all the success that famous travellers have is achieved is their smartness. But, how are they smarter than amateur travellers? Well, their ability to think and plan things in advance is what separates them from the ‘wannabes’. Want to travel smart? Well, then try and follow some of the tips and tricks that we have mentioned below:"
+        - heading "Flight Ticket Booking Made Convenient" [level=2] [ref=e358]
+        - paragraph [ref=e359]: "We all want to travel, both, in and out of the country - don’t we? But, we blame the lack of those extra bucks in our bank accounts as well as the price of plane tickets for our inability to go out and see the world. However, if you changed a few things about how you plan your trips then you could visit all those dream travel destinations that you’ve been talking about to your buddies at work. Do we have a secret recipe that will make you rich? No. After all, it is impossible for one to become rich overnight (unless you inherited parents’ fortune as Bruce Wayne did). What we have here is a means to keep the wanderlust within you alive without having you to burn a hole in your pocket - online flight ticket booking. You may have seen a lot of famous travellers on social media sites visiting 100s of countries. But, do you think that they’d have made it this far if they kept spending a king’s ransom on plane tickets? Probably not. One of the major factors that’s responsible for all the success that famous travellers have is achieved is their smartness. But, how are they smarter than amateur travellers? Well, their ability to think and plan things in advance is what separates them from the ‘wannabes’. Want to travel smart? Well, then try and follow some of the tips and tricks that we have mentioned below:"
+        - paragraph [ref=e360]:
+          - strong [ref=e361]: Try Online Flight Ticket Booking
+        - paragraph [ref=e362]: Some of you might resort to your ‘trusted’ agent when it comes to booking plane tickets. Now, even though a lot of you wouldn’t agree with us, you should know that there are a lot of travel agents who charge you with some hidden fees in order to make a profit. Sounds unfair - right? But, you can easily avoid paying the hidden fees by booking plane tickets online. By using online flight booking, you can easily check and compare different flight ticket offers. This way, you can ensure that you aren’t overspending.
+        - paragraph [ref=e363]:
+          - strong [ref=e364]: Book Your Flights in Advance
+        - paragraph [ref=e365]: If you want to travel on a budget, then you should always aim for cheap flight tickets. But, aren’t all tickets for flights supposed to be expensive? No, not if you book them in advance. You can easily save hundreds, or even thousands of rupees, if you book tickets in advance as flight ticket booking sites offer massive discounts when you do so. Quite an easy way to get cheap air tickets - right? Yes, flights offer you this as well.
+        - paragraph [ref=e366]: Now, the process of online flight ticket booking may sound complicated, but it isn’t really. You just need a device, such as a smartphone, through which you can get on the Internet and book a ticket online.
+        - heading "Try Online Flight Ticket Booking" [level=2] [ref=e367]
+        - paragraph [ref=e368]: Some of you might resort to your ‘trusted’ agent when it comes to booking plane tickets. Now, even though a lot of you wouldn’t agree with us, you should know that there are a lot of travel agents who charge you with some hidden fees in order to make a profit. Sounds unfair - right? But, you can easily avoid paying the hidden fees by booking plane tickets online. By using online flight booking, you can easily check and compare different flight ticket offers. This way, you can ensure that you aren’t overspending.
+        - heading "Book Your Flights in Advance" [level=2] [ref=e369]
+        - paragraph [ref=e370]: If you want to travel on a budget, then you should always aim for cheap flight tickets. But, aren’t all tickets for flights supposed to be expensive? No, not if you book them in advance. You can easily save hundreds, or even thousands of rupees, if you book tickets in advance as flight ticket booking sites offer massive discounts when you do so. Quite an easy way to get cheap air tickets - right? Yes, flights offer you this as well.
+        - paragraph [ref=e371]: Now, the process of online flight ticket booking may sound complicated, but it isn’t really. You just need a device, such as a smartphone, through which you can get on the Internet and book a ticket online.
+      - generic [ref=e372]:
+        - generic [ref=e373]:
+          - generic [ref=e374]:
+            - generic [ref=e375]: ABOUT
+            - link "Contact Us" [ref=e376] [cursor=pointer]:
+              - /url: /helpcentre?otracker=footer_navlinks
+            - link "About Us" [ref=e377] [cursor=pointer]:
+              - /url: https://corporate.flipkart.net/corporate-home
+            - link "Careers" [ref=e378] [cursor=pointer]:
+              - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+            - link "Flipkart Stories" [ref=e379] [cursor=pointer]:
+              - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+            - link "Press" [ref=e380] [cursor=pointer]:
+              - /url: http://stories.flipkart.com/category/top-stories/news/
+            - link "Corporate Information" [ref=e381] [cursor=pointer]:
+              - /url: /corporate-information
+          - generic [ref=e382]:
+            - generic [ref=e383]: GROUP COMPANIES
+            - link "Myntra" [ref=e384] [cursor=pointer]:
+              - /url: https://www.myntra.com/
+            - link "Cleartrip" [ref=e385] [cursor=pointer]:
+              - /url: https://www.cleartrip.com/
+            - link "Shopsy" [ref=e386] [cursor=pointer]:
+              - /url: https://www.shopsy.in/
+          - generic [ref=e387]:
+            - generic [ref=e388]: HELP
+            - link "Payments" [ref=e389] [cursor=pointer]:
+              - /url: /pages/payments
+            - link "Shipping" [ref=e390] [cursor=pointer]:
+              - /url: /pages/shipping
+            - link "Cancellation & Returns" [ref=e391] [cursor=pointer]:
+              - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+            - link "FAQ" [ref=e392] [cursor=pointer]:
+              - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+          - generic [ref=e393]:
+            - generic [ref=e394]: CONSUMER POLICY
+            - link "Cancellation & Returns" [ref=e395] [cursor=pointer]:
+              - /url: /pages/returnpolicy?otracker=footer_navlinks
+            - link "Terms Of Use" [ref=e396] [cursor=pointer]:
+              - /url: /pages/terms?otracker=footer_navlinks
+            - link "Security" [ref=e397] [cursor=pointer]:
+              - /url: /pages/paymentsecurity?otracker=footer_navlinks
+            - link "Privacy" [ref=e398] [cursor=pointer]:
+              - /url: /pages/privacypolicy?otracker=footer_navlinks
+            - link "Sitemap" [ref=e399] [cursor=pointer]:
+              - /url: /sitemap?otracker=footer_navlinks
+            - link "Grievance Redressal" [ref=e400] [cursor=pointer]:
+              - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+            - link "EPR Compliance" [ref=e401] [cursor=pointer]:
+              - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+          - generic [ref=e403]:
+            - generic [ref=e405]: "Mail Us:"
+            - generic [ref=e408]:
+              - paragraph [ref=e409]: Flipkart Internet Private Limited,
+              - paragraph [ref=e410]: Buildings Alyssa, Begonia &
+              - paragraph [ref=e411]: Clove Embassy Tech Village,
+              - paragraph [ref=e412]: Outer Ring Road, Devarabeesanahalli Village,
+              - paragraph [ref=e413]: Bengaluru, 560103,
+              - paragraph [ref=e414]: Karnataka, India
+            - generic [ref=e415]: Social
+            - generic [ref=e416]:
+              - link [ref=e418] [cursor=pointer]:
+                - /url: https://www.facebook.com/flipkart
+                - img [ref=e419] [cursor=pointer]
+              - link [ref=e421] [cursor=pointer]:
+                - /url: https://www.twitter.com/flipkart
+                - img [ref=e422] [cursor=pointer]
+              - link [ref=e424] [cursor=pointer]:
+                - /url: https://www.youtube.com/flipkart
+                - img [ref=e425] [cursor=pointer]
+              - link [ref=e427] [cursor=pointer]:
+                - /url: https://www.instagram.com/flipkart
+                - img [ref=e428] [cursor=pointer]
+          - generic [ref=e430]:
+            - generic [ref=e432]: "Registered Office Address:"
+            - generic [ref=e435]:
+              - paragraph [ref=e436]: Flipkart Internet Private Limited,
+              - paragraph [ref=e437]: Buildings Alyssa, Begonia &
+              - paragraph [ref=e438]: Clove Embassy Tech Village,
+              - paragraph [ref=e439]: Outer Ring Road, Devarabeesanahalli Village,
+              - paragraph [ref=e440]: Bengaluru, 560103,
+              - paragraph [ref=e441]: Karnataka, India
+              - paragraph [ref=e442]: "CIN : U51109KA2012PTC066107"
+              - paragraph [ref=e443]:
+                - text: "Telephone:"
+                - link "044-45614700" [ref=e444] [cursor=pointer]:
+                  - /url: tel:044-45614700
+                - text: /
+                - link "044-67415800" [ref=e445] [cursor=pointer]:
+                  - /url: tel:044-67415800
+        - generic [ref=e447]:
+          - generic [ref=e448]:
+            - img [ref=e449]
+            - link "Become a Seller" [ref=e450] [cursor=pointer]:
+              - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+              - generic [ref=e451] [cursor=pointer]: Become a Seller
+          - generic [ref=e452]:
+            - img [ref=e453]
+            - link "Advertise" [ref=e454] [cursor=pointer]:
+              - /url: https://brands.flipkart.com
+              - generic [ref=e455] [cursor=pointer]: Advertise
+          - generic [ref=e456]:
+            - img [ref=e457]
+            - link "Gift Cards" [ref=e458] [cursor=pointer]:
+              - /url: /the-gift-card-store?otracker=footer_navlinks
+              - generic [ref=e459] [cursor=pointer]: Gift Cards
+          - generic [ref=e460]:
+            - img [ref=e461]
+            - link "Help Center" [ref=e462] [cursor=pointer]:
+              - /url: /helpcentre?otracker=footer_navlinks
+              - generic [ref=e463] [cursor=pointer]: Help Center
+          - generic [ref=e464]:
+            - text: © 2007-2025
+            - generic [ref=e465]: Flipkart.com
+          - img [ref=e466]
+```

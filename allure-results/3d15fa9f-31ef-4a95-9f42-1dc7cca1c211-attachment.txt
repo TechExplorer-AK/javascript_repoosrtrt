@@ -1,0 +1,27 @@
+[
+  locator('[type="checkbox"]').first(),
+  locator('[type="checkbox"]').nth(1),
+  locator('[type="checkbox"]').nth(2),
+  locator('[type="checkbox"]').nth(3),
+  locator('[type="checkbox"]').nth(4),
+  locator('[type="checkbox"]').nth(5),
+  locator('[type="checkbox"]').nth(6),
+  locator('[type="checkbox"]').nth(7),
+  locator('[type="checkbox"]').nth(8),
+  locator('[type="checkbox"]').nth(9),
+  locator('[type="checkbox"]').nth(10),
+  locator('[type="checkbox"]').nth(11),
+  locator('[type="checkbox"]').nth(12)
+]
+[
+  '\n        United States\n      ',
+  '\n        Canada\n      ',
+  '\n        United Kingdom\n      ',
+  '\n        Germany\n      ',
+  '\n        France\n      ',
+  '\n        Australia\n      ',
+  '\n        Japan\n      ',
+  '\n        China\n      ',
+  '\n        Brazil\n      ',
+  '\n        India\n      '
+]

@@ -1,0 +1,77 @@
+[
+  locator('[type="checkbox"]').first(),
+  locator('[type="checkbox"]').nth(1),
+  locator('[type="checkbox"]').nth(2),
+  locator('[type="checkbox"]').nth(3),
+  locator('[type="checkbox"]').nth(4),
+  locator('[type="checkbox"]').nth(5),
+  locator('[type="checkbox"]').nth(6),
+  locator('[type="checkbox"]').nth(7),
+  locator('[type="checkbox"]').nth(8),
+  locator('[type="checkbox"]').nth(9),
+  locator('[type="checkbox"]').nth(10),
+  locator('[type="checkbox"]').nth(11),
+  locator('[type="checkbox"]').nth(12)
+]
+[
+  Promise {
+    <pending>,
+    [Symbol(async_id_symbol)]: 1407,
+    [Symbol(trigger_async_id_symbol)]: 1383,
+    [Symbol(kResourceStore)]: undefined
+  },
+  Promise {
+    <pending>,
+    [Symbol(async_id_symbol)]: 1439,
+    [Symbol(trigger_async_id_symbol)]: 1438,
+    [Symbol(kResourceStore)]: undefined
+  },
+  Promise {
+    <pending>,
+    [Symbol(async_id_symbol)]: 1471,
+    [Symbol(trigger_async_id_symbol)]: 1470,
+    [Symbol(kResourceStore)]: undefined
+  },
+  Promise {
+    <pending>,
+    [Symbol(async_id_symbol)]: 1503,
+    [Symbol(trigger_async_id_symbol)]: 1502,
+    [Symbol(kResourceStore)]: undefined
+  },
+  Promise {
+    <pending>,
+    [Symbol(async_id_symbol)]: 1535,
+    [Symbol(trigger_async_id_symbol)]: 1534,
+    [Symbol(kResourceStore)]: undefined
+  },
+  Promise {
+    <pending>,
+    [Symbol(async_id_symbol)]: 1567,
+    [Symbol(trigger_async_id_symbol)]: 1566,
+    [Symbol(kResourceStore)]: undefined
+  },
+  Promise {
+    <pending>,
+    [Symbol(async_id_symbol)]: 1599,
+    [Symbol(trigger_async_id_symbol)]: 1598,
+    [Symbol(kResourceStore)]: undefined
+  },
+  Promise {
+    <pending>,
+    [Symbol(async_id_symbol)]: 1631,
+    [Symbol(trigger_async_id_symbol)]: 1630,
+    [Symbol(kResourceStore)]: undefined
+  },
+  Promise {
+    <pending>,
+    [Symbol(async_id_symbol)]: 1663,
+    [Symbol(trigger_async_id_symbol)]: 1662,
+    [Symbol(kResourceStore)]: undefined
+  },
+  Promise {
+    <pending>,
+    [Symbol(async_id_symbol)]: 1695,
+    [Symbol(trigger_async_id_symbol)]: 1694,
+    [Symbol(kResourceStore)]: undefined
+  }
+]

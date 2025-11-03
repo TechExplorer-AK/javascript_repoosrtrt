@@ -1,0 +1,2278 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation "Shortcuts menu" [ref=e3]:
+    - heading "Skip to" [level=2] [ref=e4]
+    - list "Skip to" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "main content" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+      - listitem [ref=e8]:
+        - link "Results" [ref=e9] [cursor=pointer]:
+          - /url: .s-asin a:has(h2)
+      - listitem [ref=e10]:
+        - link "Filters" [ref=e11] [cursor=pointer]:
+          - /url: "#s-refinements > div.a-section > div:first-child"
+    - separator [ref=e12]
+    - heading "Keyboard shortcuts" [level=2] [ref=e13]
+    - list "Keyboard shortcuts" [ref=e14]:
+      - listitem [ref=e15]:
+        - link "Search, alt, forward slash" [ref=e16]:
+          - generic [ref=e17]:
+            - generic [ref=e18]: Search
+            - generic [ref=e19]:
+              - generic [ref=e20]: alt
+              - generic [ref=e21]: +
+              - generic [ref=e22]: /
+      - listitem [ref=e23]:
+        - link "Cart, shift, alt, c" [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: Cart
+            - generic [ref=e27]:
+              - generic [ref=e28]: shift
+              - generic [ref=e29]: +
+              - generic [ref=e30]: alt
+              - generic [ref=e31]: +
+              - generic [ref=e32]: C
+      - listitem [ref=e33]:
+        - link "Home, shift, alt, h" [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e36]: Home
+            - generic [ref=e37]:
+              - generic [ref=e38]: shift
+              - generic [ref=e39]: +
+              - generic [ref=e40]: alt
+              - generic [ref=e41]: +
+              - generic [ref=e42]: H
+      - listitem [ref=e43]:
+        - link "Your orders, shift, alt, o" [ref=e44]:
+          - generic [ref=e45]:
+            - generic [ref=e46]: Orders
+            - generic [ref=e47]:
+              - generic [ref=e48]: shift
+              - generic [ref=e49]: +
+              - generic [ref=e50]: alt
+              - generic [ref=e51]: +
+              - generic [ref=e52]: O
+      - listitem [ref=e53]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=e54] [cursor=pointer]:
+          - generic [ref=e55] [cursor=pointer]:
+            - generic [ref=e56] [cursor=pointer]: Show/Hide shortcuts
+            - generic [ref=e57] [cursor=pointer]:
+              - generic [ref=e58] [cursor=pointer]: shift
+              - generic [ref=e59] [cursor=pointer]: +
+              - generic [ref=e60] [cursor=pointer]: alt
+              - generic [ref=e61] [cursor=pointer]: +
+              - generic [ref=e62] [cursor=pointer]: Z
+    - generic [ref=e69]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=e70]:
+    - navigation "Primary" [ref=e71]:
+      - generic [ref=e72]:
+        - generic [ref=e73]:
+          - link "Amazon" [ref=e75] [cursor=pointer]:
+            - /url: /ref=nav_logo
+          - button "Deliver to India" [ref=e78] [cursor=pointer]:
+            - generic [ref=e80] [cursor=pointer]:
+              - generic [ref=e81] [cursor=pointer]: Deliver to
+              - generic [ref=e82] [cursor=pointer]: India
+        - search [ref=e85]:
+          - generic [ref=e88]:
+            - generic [ref=e90]: All
+            - combobox "Select the department you want to search in" [ref=e92] [cursor=pointer]:
+              - option "All Departments" [selected]
+              - option "Arts & Crafts"
+              - option "Automotive"
+              - option "Baby"
+              - option "Beauty & Personal Care"
+              - option "Books"
+              - option "Boys' Fashion"
+              - option "Computers"
+              - option "Deals"
+              - option "Digital Music"
+              - option "Electronics"
+              - option "Girls' Fashion"
+              - option "Health & Household"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Kindle Store"
+              - option "Luggage"
+              - option "Men's Fashion"
+              - option "Movies & TV"
+              - option "Music, CDs & Vinyl"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Software"
+              - option "Sports & Outdoors"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Video Games"
+              - option "Women's Fashion"
+          - searchbox "Search Amazon" [ref=e95]: samsung tv
+          - button "Go" [ref=e99] [cursor=pointer]
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - link "Choose a language for shopping in Amazon United States. The current selection is English (EN)." [ref=e103] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang_ais
+              - generic [ref=e106] [cursor=pointer]:
+                - img "United States" [ref=e107] [cursor=pointer]
+                - generic [ref=e108] [cursor=pointer]: EN
+            - button "Expand to Change Language or Country" [ref=e109] [cursor=pointer]
+          - generic [ref=e110]:
+            - link "Hello, sign in Account & Lists" [ref=e111] [cursor=pointer]:
+              - /url: https://www.amazon.com/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fs%3Fk%3Dsamsung%2Btv%26ref%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=e113] [cursor=pointer]: Hello, sign in
+              - generic [ref=e114] [cursor=pointer]: Account & Lists
+            - button "Expand Account and Lists" [ref=e115] [cursor=pointer]
+          - link "Returns & Orders" [ref=e116] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e117] [cursor=pointer]: Returns
+            - generic [ref=e118] [cursor=pointer]: "& Orders"
+          - link "0 items in cart" [ref=e119] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e121] [cursor=pointer]: "0"
+            - generic [ref=e124] [cursor=pointer]: Cart
+      - alertdialog "International Shopping Transition Alert" [ref=e125]:
+        - generic [ref=e126]:
+          - generic [ref=e130]:
+            - text: We're showing you items that ship to
+            - strong [ref=e131]: India
+            - text: . To see items that ship to a different country, change your delivery address.
+          - generic [ref=e132]:
+            - generic [ref=e134] [cursor=pointer]:
+              - button "Submit" [ref=e135] [cursor=pointer]
+              - generic [ref=e136] [cursor=pointer]: Dismiss
+            - generic [ref=e138] [cursor=pointer]:
+              - button "Submit" [ref=e139] [cursor=pointer]
+              - generic [ref=e140] [cursor=pointer]: Change Address
+      - generic [ref=e141]:
+        - button "Open All Categories Menu" [ref=e143] [cursor=pointer]:
+          - generic [ref=e145] [cursor=pointer]: All
+        - list [ref=e149]:
+          - listitem [ref=e150]:
+            - link "Today's Deals" [ref=e152] [cursor=pointer]:
+              - /url: /gp/goldbox?ref_=nav_cs_gb
+          - listitem [ref=e153]:
+            - link "Prime Video" [ref=e155] [cursor=pointer]:
+              - /url: /Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video
+          - listitem [ref=e156]:
+            - link "Registry" [ref=e158] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16115931011&ref_=nav_cs_registry
+          - listitem [ref=e159]:
+            - link "Gift Cards" [ref=e161] [cursor=pointer]:
+              - /url: /gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc
+          - listitem [ref=e162]:
+            - link "Customer Service" [ref=e164] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice
+          - listitem [ref=e165]:
+            - link "Sell" [ref=e167] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell
+          - link "Click to call our Disability Customer Support line, or reach us directly at 1-888-283-1678" [ref=e168] [cursor=pointer]:
+            - /url: /gp/help/customer/accessibility
+            - text: Disability Customer Support
+      - dialog [ref=e171]
+  - generic [ref=e175]:
+    - 'heading "1-16 of 109 results for \"samsung tv\" Sort by: Featured" [level=1] [ref=e178]':
+      - generic [ref=e179]:
+        - heading "1-16 of 109 results for \"samsung tv\"" [level=2] [ref=e182]:
+          - generic [ref=e183]: 1-16 of 109 results for
+          - generic [ref=e185]: "\"samsung tv\""
+        - generic [ref=e190]:
+          - generic [ref=e191]: "Sort by:"
+          - combobox "Sort by:" [ref=e192]:
+            - option "Featured" [selected]
+            - 'option "Price: Low to High"'
+            - 'option "Price: High to Low"'
+            - option "Avg. Customer Review"
+            - option "Newest Arrivals"
+            - option "Best Sellers"
+          - generic [ref=e195] [cursor=pointer]:
+            - generic [ref=e196] [cursor=pointer]: "Sort by:"
+            - generic [ref=e197] [cursor=pointer]: Featured
+    - generic [ref=e199]:
+      - generic [ref=e201]:
+        - generic [ref=e203]:
+          - generic [ref=e211]:
+            - generic [ref=e214]:
+              - link:
+                - /url: /stores/page/F50AFABA-4CDE-4A95-84D0-CA4C61819FEB/ref=sxts_slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_bi?pd_rd_w=KP5JQ&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&qid=1760356733
+              - generic [ref=e215]:
+                - generic [ref=e216]: Filter by category
+                - generic [ref=e217]: Samsung
+            - group "Filter by category" [ref=e219]:
+              - group [ref=e224]:
+                - list [ref=e225]:
+                  - listitem "1 of 7" [ref=e226]:
+                    - generic [ref=e229]:
+                      - link [ref=e232] [cursor=pointer]:
+                        - /url: /s?rnid=303116011&crid=2U2IQG0ZSQ2DR&sprefix=samsung+tv%2Caps%2C348&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&bbn=21489946011&ds=v1%3AcKRytTwaHFH3vmAPMePC9wzgnyOzpqUO8Bo40gQgTmg&wi=l4emaq14_0&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A21489946011%2Cp_89%3ASAMSUNG%2Cp_n_condition-type%3A2224371011&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_0&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                      - link "QLED TV" [ref=e236] [cursor=pointer]:
+                        - /url: /s?rnid=303116011&crid=2U2IQG0ZSQ2DR&sprefix=samsung+tv%2Caps%2C348&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&bbn=21489946011&ds=v1%3AcKRytTwaHFH3vmAPMePC9wzgnyOzpqUO8Bo40gQgTmg&wi=l4emaq14_0&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A21489946011%2Cp_89%3ASAMSUNG%2Cp_n_condition-type%3A2224371011&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_0&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                      - link:
+                        - /url: /s?rnid=303116011&crid=2U2IQG0ZSQ2DR&sprefix=samsung+tv%2Caps%2C348&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&bbn=21489946011&ds=v1%3AcKRytTwaHFH3vmAPMePC9wzgnyOzpqUO8Bo40gQgTmg&wi=l4emaq14_0&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A21489946011%2Cp_89%3ASAMSUNG%2Cp_n_condition-type%3A2224371011&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_0&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                  - listitem "2 of 7" [ref=e237]:
+                    - generic [ref=e240]:
+                      - link [ref=e243] [cursor=pointer]:
+                        - /url: /s?rnid=172282&sprefix=samsung+life%2Caps%2C267&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AkdNNwJHHnWF%2FpZZGKisv6DuZP1Wi%2FFwTSFYDAqzBr9I&wi=l4emaq14_1&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A172282%2Cn%3A1266092011%2Cn%3A172659%2Cp_89%3ASAMSUNG&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_1&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                      - link "Lifestyle TV" [ref=e247] [cursor=pointer]:
+                        - /url: /s?rnid=172282&sprefix=samsung+life%2Caps%2C267&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AkdNNwJHHnWF%2FpZZGKisv6DuZP1Wi%2FFwTSFYDAqzBr9I&wi=l4emaq14_1&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A172282%2Cn%3A1266092011%2Cn%3A172659%2Cp_89%3ASAMSUNG&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_1&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                      - link:
+                        - /url: /s?rnid=172282&sprefix=samsung+life%2Caps%2C267&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AkdNNwJHHnWF%2FpZZGKisv6DuZP1Wi%2FFwTSFYDAqzBr9I&wi=l4emaq14_1&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A172282%2Cn%3A1266092011%2Cn%3A172659%2Cp_89%3ASAMSUNG&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_1&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                  - listitem "3 of 7" [ref=e248]:
+                    - generic [ref=e251]:
+                      - link [ref=e254] [cursor=pointer]:
+                        - /url: /s?rnid=172282&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AzoFuPSW9wMYEeBG5w0OcSf%2FWFv2W1FZA3woT1UvqbLU&wi=l4emaq14_2&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A172282%2Cn%3A1266092011%2Cn%3A172659%2Cn%3A6459737011%2Cp_n_condition-type%3A2224371011%2Cp_89%3ASAMSUNG&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_2&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                      - link "OLED TV" [ref=e258] [cursor=pointer]:
+                        - /url: /s?rnid=172282&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AzoFuPSW9wMYEeBG5w0OcSf%2FWFv2W1FZA3woT1UvqbLU&wi=l4emaq14_2&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A172282%2Cn%3A1266092011%2Cn%3A172659%2Cn%3A6459737011%2Cp_n_condition-type%3A2224371011%2Cp_89%3ASAMSUNG&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_2&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                      - link:
+                        - /url: /s?rnid=172282&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AzoFuPSW9wMYEeBG5w0OcSf%2FWFv2W1FZA3woT1UvqbLU&wi=l4emaq14_2&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A172282%2Cn%3A1266092011%2Cn%3A172659%2Cn%3A6459737011%2Cp_n_condition-type%3A2224371011%2Cp_89%3ASAMSUNG&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_2&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                  - listitem "4 of 7" [ref=e259]:
+                    - generic [ref=e262]:
+                      - link [ref=e265] [cursor=pointer]:
+                        - /url: /s?rnid=172282&crid=267OYHBF1W0SF&sprefix=samsung+tv%2Caps%2C171&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AXrILi3iSc5tVmz%2BphMKVuewi6ihbcJlm6JVrswq0ixA&wi=l4emaq14_3&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A172282%2Cn%3A1266092011%2Cn%3A172659%2Cp_89%3ASAMSUNG%2Cp_n_amazon_certified%3A16741513011&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_3&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                      - link "Alexa Built-In TV" [ref=e269] [cursor=pointer]:
+                        - /url: /s?rnid=172282&crid=267OYHBF1W0SF&sprefix=samsung+tv%2Caps%2C171&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AXrILi3iSc5tVmz%2BphMKVuewi6ihbcJlm6JVrswq0ixA&wi=l4emaq14_3&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A172282%2Cn%3A1266092011%2Cn%3A172659%2Cp_89%3ASAMSUNG%2Cp_n_amazon_certified%3A16741513011&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_3&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                      - link:
+                        - /url: /s?rnid=172282&crid=267OYHBF1W0SF&sprefix=samsung+tv%2Caps%2C171&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AXrILi3iSc5tVmz%2BphMKVuewi6ihbcJlm6JVrswq0ixA&wi=l4emaq14_3&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A172282%2Cn%3A1266092011%2Cn%3A172659%2Cp_89%3ASAMSUNG%2Cp_n_amazon_certified%3A16741513011&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_3&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                  - listitem "5 of 7" [ref=e270]:
+                    - generic [ref=e273]:
+                      - link [ref=e276] [cursor=pointer]:
+                        - /url: /s?rnid=2224369011&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AlnVMXBJiK%2B3kGEbQNtzuD2xE6oJxVjob5FWWqHb3i1Q&wi=l4emaq14_4&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A300334%2Cp_89%3ASAMSUNG%2Cp_n_condition-type%3A2224371011&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_4&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                      - link "Freestyle Projector" [ref=e280] [cursor=pointer]:
+                        - /url: /s?rnid=2224369011&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AlnVMXBJiK%2B3kGEbQNtzuD2xE6oJxVjob5FWWqHb3i1Q&wi=l4emaq14_4&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A300334%2Cp_89%3ASAMSUNG%2Cp_n_condition-type%3A2224371011&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_4&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+                      - link:
+                        - /url: /s?rnid=2224369011&i=electronics&k=samsung+tv&content-id=amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b:amzn1.sym.2e227621-8824-498b-bd09-0f137343a36b&qid=1760356733&ds=v1%3AlnVMXBJiK%2B3kGEbQNtzuD2xE6oJxVjob5FWWqHb3i1Q&wi=l4emaq14_4&pf_rd_p=2e227621-8824-498b-bd09-0f137343a36b&rh=n%3A300334%2Cp_89%3ASAMSUNG%2Cp_n_condition-type%3A2224371011&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=Zqa2p&ref_=slsr_bsp_dept_samsung_tvsoundbars_d_t_m_vn_l4emaq14_4&pd_rd_w=KP5JQ&pd_rd_r=fda752a1-436e-4df4-8f78-312f874a90bc&dc=
+              - button "See more categories" [ref=e281] [cursor=pointer]
+          - generic [ref=e283]:
+            - generic [ref=e286]:
+              - heading "Results" [level=2] [ref=e287]
+              - generic [ref=e289]: Check each product page for other buying options.
+            - generic:
+              - list:
+                - listitem [ref=e290]:
+                  - generic [ref=e296]:
+                    - link [ref=e302] [cursor=pointer]:
+                      - /url: /Samsung-43-Inch-Processor-Quantum-AirSlim/dp/B0DYVPGCQV/ref=sr_1_1?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-1
+                    - generic [ref=e306]:
+                      - generic [ref=e307]:
+                        - heading "Samsung" [level=2] [ref=e310]:
+                          - generic [ref=e311]: Samsung
+                        - link "43-Inch Class QLED Q8F 4K UHD Smart TV (2025 Model) Q4 AI Processor, 100% Color Volume with Quantum Dot, AirSlim Design, Endless Free Content, Samsung Vision AI, Alexa Built-in" [ref=e312] [cursor=pointer]:
+                          - /url: /Samsung-43-Inch-Processor-Quantum-AirSlim/dp/B0DYVPGCQV/ref=sr_1_1?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-1
+                          - heading "43-Inch Class QLED Q8F 4K UHD Smart TV (2025 Model) Q4 AI Processor, 100% Color Volume with Quantum Dot, AirSlim Design, Endless Free Content, Samsung Vision AI, Alexa Built-in" [level=2] [ref=e313] [cursor=pointer]:
+                            - generic [ref=e314] [cursor=pointer]: 43-Inch Class QLED Q8F 4K UHD Smart TV (2025 Model) Q4 AI Processor, 100% Color Volume with Quantum Dot, AirSlim Design, Endless Free Content, Samsung Vision AI, Alexa Built-in
+                      - generic [ref=e317]:
+                        - generic [ref=e318]: "Options:"
+                        - 'link "Options: 7 sizes" [ref=e319] [cursor=pointer]':
+                          - /url: /Samsung-43-Inch-Processor-Quantum-AirSlim/dp/B0DYVPGCQV/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-1
+                          - generic [ref=e320] [cursor=pointer]:
+                            - generic [ref=e321] [cursor=pointer]: 7 sizes
+                            - generic [ref=e322] [cursor=pointer]: 7 sizes
+                      - generic [ref=e323]:
+                        - generic [ref=e324]:
+                          - generic [ref=e325]: "4.4"
+                          - button "4.4 out of 5 stars, rating details" [ref=e327] [cursor=pointer]:
+                            - generic [ref=e329] [cursor=pointer]: 4.4 out of 5 stars
+                          - link "269 ratings" [ref=e333] [cursor=pointer]:
+                            - /url: /Samsung-43-Inch-Processor-Quantum-AirSlim/dp/B0DYVPGCQV/ref=sr_1_1?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-1#customerReviews
+                            - generic [ref=e334] [cursor=pointer]: (269)
+                        - generic [ref=e336]: 300+ bought in past month
+                      - generic [ref=e339]:
+                        - link "See options" [ref=e346] [cursor=pointer]:
+                          - /url: /Samsung-43-Inch-Processor-Quantum-AirSlim/dp/B0DYVPGCQV/ref=sr_1_1_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-1
+                        - generic [ref=e348]:
+                          - generic [ref=e349]: No featured offers available
+                          - generic [ref=e350]: $437.95
+                          - link "(19 used & new offers)" [ref=e352] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0DYVPGCQV/ref=sr_1_1_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-1
+                - listitem [ref=e355]:
+                  - generic [ref=e361]:
+                    - link [ref=e367] [cursor=pointer]:
+                      - /url: /SAMSUNG-65-Inch-Processor-Upscaling-Xcelerator/dp/B0DXMJGQWC/ref=sr_1_2?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-2
+                    - generic [ref=e371]:
+                      - generic [ref=e372]:
+                        - heading "Samsung" [level=2] [ref=e375]:
+                          - generic [ref=e376]: Samsung
+                        - link "65-Inch Class OLED S90F 4K Smart TV (2025 Model) NQ4 AI Gen3 Processor, 4K AI Upscaling Pro, OLED HDR +, Motion Xcelerator 144Hz, Samsung Vision AI, Alexa Built-in" [ref=e377] [cursor=pointer]:
+                          - /url: /SAMSUNG-65-Inch-Processor-Upscaling-Xcelerator/dp/B0DXMJGQWC/ref=sr_1_2?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-2
+                          - heading "65-Inch Class OLED S90F 4K Smart TV (2025 Model) NQ4 AI Gen3 Processor, 4K AI Upscaling Pro, OLED HDR +, Motion Xcelerator 144Hz, Samsung Vision AI, Alexa Built-in" [level=2] [ref=e378] [cursor=pointer]:
+                            - generic [ref=e379] [cursor=pointer]: 65-Inch Class OLED S90F 4K Smart TV (2025 Model) NQ4 AI Gen3 Processor, 4K AI Upscaling Pro, OLED HDR +, Motion Xcelerator 144Hz, Samsung Vision AI, Alexa Built-in
+                      - generic [ref=e382]:
+                        - generic [ref=e383]: "Options:"
+                        - 'link "Options: 6 sizes" [ref=e384] [cursor=pointer]':
+                          - /url: /SAMSUNG-65-Inch-Processor-Upscaling-Xcelerator/dp/B0DXMJGQWC/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-2
+                          - generic [ref=e385] [cursor=pointer]:
+                            - generic [ref=e386] [cursor=pointer]: 6 sizes
+                            - generic [ref=e387] [cursor=pointer]: 6 sizes
+                      - generic [ref=e388]:
+                        - generic [ref=e389]:
+                          - generic [ref=e390]: "4.5"
+                          - button "4.5 out of 5 stars, rating details" [ref=e392] [cursor=pointer]:
+                            - generic [ref=e394] [cursor=pointer]: 4.5 out of 5 stars
+                          - link "112 ratings" [ref=e398] [cursor=pointer]:
+                            - /url: /SAMSUNG-65-Inch-Processor-Upscaling-Xcelerator/dp/B0DXMJGQWC/ref=sr_1_2?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-2#customerReviews
+                            - generic [ref=e399] [cursor=pointer]: (112)
+                        - generic [ref=e401]: 300+ bought in past month
+                      - generic [ref=e404]:
+                        - button "Energy efficiency" [ref=e412] [cursor=pointer]:
+                          - generic [ref=e414] [cursor=pointer]: Energy efficiency
+                        - link "See options" [ref=e421] [cursor=pointer]:
+                          - /url: /SAMSUNG-65-Inch-Processor-Upscaling-Xcelerator/dp/B0DXMJGQWC/ref=sr_1_2_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-2
+                        - generic [ref=e423]:
+                          - generic [ref=e424]: No featured offers available
+                          - generic [ref=e425]: $1,597.99
+                          - link "(5 used & new offers)" [ref=e427] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0DXMJGQWC/ref=sr_1_2_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-2
+                - listitem [ref=e430]:
+                  - generic [ref=e436]:
+                    - link [ref=e442] [cursor=pointer]:
+                      - /url: /Samsung-65-Inch-65QN80F-Tracking-Processor/dp/B0DXMVX717/ref=sr_1_3?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-3
+                    - generic [ref=e446]:
+                      - generic [ref=e447]:
+                        - heading "Samsung" [level=2] [ref=e450]:
+                          - generic [ref=e451]: Samsung
+                        - link "65-Inch Class Neo QLED 4K QN80F Series, Vision AI, Mini LED Smart TV (2025 Model, 65QN80F) Neo Quantum HDR, Object Tracking Sound Lite w/Dolby Atmos, NQ4 AI Gen2 Processor, Alexa Built-in" [ref=e452] [cursor=pointer]:
+                          - /url: /Samsung-65-Inch-65QN80F-Tracking-Processor/dp/B0DXMVX717/ref=sr_1_3?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-3
+                          - heading "65-Inch Class Neo QLED 4K QN80F Series, Vision AI, Mini LED Smart TV (2025 Model, 65QN80F) Neo Quantum HDR, Object Tracking Sound Lite w/Dolby Atmos, NQ4 AI Gen2 Processor, Alexa Built-in" [level=2] [ref=e453] [cursor=pointer]:
+                            - generic [ref=e454] [cursor=pointer]: 65-Inch Class Neo QLED 4K QN80F Series, Vision AI, Mini LED Smart TV (2025 Model, 65QN80F) Neo Quantum HDR, Object Tracking Sound Lite w/Dolby Atmos, NQ4 AI Gen2 Processor, Alexa Built-in
+                      - generic [ref=e457]:
+                        - generic [ref=e458]: "Options:"
+                        - 'link "Options: 5 sizes" [ref=e459] [cursor=pointer]':
+                          - /url: /Samsung-65-Inch-65QN80F-Tracking-Processor/dp/B0DXMVX717/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-3
+                          - generic [ref=e460] [cursor=pointer]:
+                            - generic [ref=e461] [cursor=pointer]: 5 sizes
+                            - generic [ref=e462] [cursor=pointer]: 5 sizes
+                      - generic [ref=e463]:
+                        - generic [ref=e464]:
+                          - generic [ref=e465]: "4.2"
+                          - button "4.2 out of 5 stars, rating details" [ref=e467] [cursor=pointer]:
+                            - generic [ref=e469] [cursor=pointer]: 4.2 out of 5 stars
+                          - link "56 ratings" [ref=e473] [cursor=pointer]:
+                            - /url: /Samsung-65-Inch-65QN80F-Tracking-Processor/dp/B0DXMVX717/ref=sr_1_3?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-3#customerReviews
+                            - generic [ref=e474] [cursor=pointer]: (56)
+                        - generic [ref=e476]: 50+ bought in past month
+                      - generic [ref=e479]:
+                        - link "See options" [ref=e486] [cursor=pointer]:
+                          - /url: /Samsung-65-Inch-65QN80F-Tracking-Processor/dp/B0DXMVX717/ref=sr_1_3_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-3
+                        - generic [ref=e488]:
+                          - generic [ref=e489]: No featured offers available
+                          - generic [ref=e490]: $1,123.32
+                          - link "(25 used & new offers)" [ref=e492] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0DXMVX717/ref=sr_1_3_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-3
+                - listitem [ref=e495]:
+                  - generic [ref=e501]:
+                    - link [ref=e507] [cursor=pointer]:
+                      - /url: /Samsung-50-Inch-Processor-Picture-Quality/dp/B0DXN782YK/ref=sr_1_4?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-4
+                    - generic [ref=e511]:
+                      - generic [ref=e512]:
+                        - heading "Samsung" [level=2] [ref=e515]:
+                          - generic [ref=e516]: Samsung
+                        - link "50-Inch Class The Frame LS03F 4K QLED Smart TV (2025 Model) Slim Fit Wall Mount, Modern Frame Design, NQ4 AI Gen2 Processor, Art Mode, Artful Picture Quality, Samsung Vision AI, Alexa Built-in" [ref=e517] [cursor=pointer]:
+                          - /url: /Samsung-50-Inch-Processor-Picture-Quality/dp/B0DXN782YK/ref=sr_1_4?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-4
+                          - heading "50-Inch Class The Frame LS03F 4K QLED Smart TV (2025 Model) Slim Fit Wall Mount, Modern Frame Design, NQ4 AI Gen2 Processor, Art Mode, Artful Picture Quality, Samsung Vision AI, Alexa Built-in" [level=2] [ref=e518] [cursor=pointer]:
+                            - generic [ref=e519] [cursor=pointer]: 50-Inch Class The Frame LS03F 4K QLED Smart TV (2025 Model) Slim Fit Wall Mount, Modern Frame Design, NQ4 AI Gen2 Processor, Art Mode, Artful Picture Quality, Samsung Vision AI, Alexa Built-in
+                      - generic [ref=e522]:
+                        - generic [ref=e523]: "Options:"
+                        - 'link "Options: 8 sizes" [ref=e524] [cursor=pointer]':
+                          - /url: /Samsung-50-Inch-Processor-Picture-Quality/dp/B0DXN782YK/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-4
+                          - generic [ref=e525] [cursor=pointer]:
+                            - generic [ref=e526] [cursor=pointer]: 8 sizes
+                            - generic [ref=e527] [cursor=pointer]: 8 sizes
+                      - generic [ref=e528]:
+                        - generic [ref=e529]:
+                          - generic [ref=e530]: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=e532] [cursor=pointer]:
+                            - generic [ref=e534] [cursor=pointer]: 4.1 out of 5 stars
+                          - link "131 ratings" [ref=e538] [cursor=pointer]:
+                            - /url: /Samsung-50-Inch-Processor-Picture-Quality/dp/B0DXN782YK/ref=sr_1_4?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-4#customerReviews
+                            - generic [ref=e539] [cursor=pointer]: (131)
+                        - generic [ref=e541]: 400+ bought in past month
+                      - generic [ref=e544]:
+                        - link "See options" [ref=e551] [cursor=pointer]:
+                          - /url: /Samsung-50-Inch-Processor-Picture-Quality/dp/B0DXN782YK/ref=sr_1_4_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-4
+                        - generic [ref=e553]:
+                          - generic [ref=e554]: No featured offers available
+                          - generic [ref=e555]: $797.95
+                          - link "(29 used & new offers)" [ref=e557] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0DXN782YK/ref=sr_1_4_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-4
+                - listitem [ref=e560]:
+                  - generic [ref=e566]:
+                    - link [ref=e572] [cursor=pointer]:
+                      - /url: /Samsung-QN43Q8FAAFXZA-Class-Vision-Protection/dp/B0F7MXCYCV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-5
+                    - generic [ref=e576]:
+                      - generic [ref=e577]:
+                        - heading "Samsung" [level=2] [ref=e580]:
+                          - generic [ref=e581]: Samsung
+                        - link "QN43Q8FAAFXZA 43 Inch Class QLED Q8F 4K Vision AI Smart TV with 3 Year Amber Protection Plan (2025)" [ref=e582] [cursor=pointer]:
+                          - /url: /Samsung-QN43Q8FAAFXZA-Class-Vision-Protection/dp/B0F7MXCYCV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-5
+                          - heading "QN43Q8FAAFXZA 43 Inch Class QLED Q8F 4K Vision AI Smart TV with 3 Year Amber Protection Plan (2025)" [level=2] [ref=e583] [cursor=pointer]:
+                            - generic [ref=e584] [cursor=pointer]: QN43Q8FAAFXZA 43 Inch Class QLED Q8F 4K Vision AI Smart TV with 3 Year Amber Protection Plan (2025)
+                      - generic [ref=e587]:
+                        - generic [ref=e588]: "Options:"
+                        - 'link "Options: 4 sizes" [ref=e589] [cursor=pointer]':
+                          - /url: /Samsung-QN43Q8FAAFXZA-Class-Vision-Protection/dp/B0F7MXCYCV/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-5
+                          - generic [ref=e590] [cursor=pointer]:
+                            - generic [ref=e591] [cursor=pointer]: 4 sizes
+                            - generic [ref=e592] [cursor=pointer]: 4 sizes
+                      - generic [ref=e594]:
+                        - generic [ref=e595]: "4.4"
+                        - button "4.4 out of 5 stars, rating details" [ref=e597] [cursor=pointer]:
+                          - generic [ref=e599] [cursor=pointer]: 4.4 out of 5 stars
+                        - link "7 ratings" [ref=e603] [cursor=pointer]:
+                          - /url: /Samsung-QN43Q8FAAFXZA-Class-Vision-Protection/dp/B0F7MXCYCV/ref=sr_1_5?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-5#customerReviews
+                          - generic [ref=e604] [cursor=pointer]: (7)
+                      - generic [ref=e607]:
+                        - link "See options" [ref=e614] [cursor=pointer]:
+                          - /url: /Samsung-QN43Q8FAAFXZA-Class-Vision-Protection/dp/B0F7MXCYCV/ref=sr_1_5_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-5
+                        - generic [ref=e616]:
+                          - generic [ref=e617]: No featured offers available
+                          - generic [ref=e618]: $514.99
+                          - link "(2 new offers)" [ref=e620] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0F7MXCYCV/ref=sr_1_5_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-5
+                - listitem [ref=e623]:
+                  - generic [ref=e629]:
+                    - link [ref=e635] [cursor=pointer]:
+                      - /url: /Samsung-43-Inch-43QN90F-Quantum-Tracking/dp/B0DXMWC2RL/ref=sr_1_6?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-6
+                    - generic [ref=e639]:
+                      - generic [ref=e640]:
+                        - heading "Samsung" [level=2] [ref=e643]:
+                          - generic [ref=e644]: Samsung
+                        - link "43-Inch Class Neo QLED 4K QN90F Series, Vision AI, Mini LED Smart TV (2025 Model, 43QN90F) Neo Quantum HDR+, Object Tracking Sound Lite w/Dolby Atmos, Glare Free, Gaming Hub, Alexa Built-in" [ref=e645] [cursor=pointer]:
+                          - /url: /Samsung-43-Inch-43QN90F-Quantum-Tracking/dp/B0DXMWC2RL/ref=sr_1_6?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-6
+                          - heading "43-Inch Class Neo QLED 4K QN90F Series, Vision AI, Mini LED Smart TV (2025 Model, 43QN90F) Neo Quantum HDR+, Object Tracking Sound Lite w/Dolby Atmos, Glare Free, Gaming Hub, Alexa Built-in" [level=2] [ref=e646] [cursor=pointer]:
+                            - generic [ref=e647] [cursor=pointer]: 43-Inch Class Neo QLED 4K QN90F Series, Vision AI, Mini LED Smart TV (2025 Model, 43QN90F) Neo Quantum HDR+, Object Tracking Sound Lite w/Dolby Atmos, Glare Free, Gaming Hub, Alexa Built-in
+                      - generic [ref=e650]:
+                        - generic [ref=e651]: "Options:"
+                        - 'link "Options: 7 sizes" [ref=e652] [cursor=pointer]':
+                          - /url: /Samsung-43-Inch-43QN90F-Quantum-Tracking/dp/B0DXMWC2RL/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-6
+                          - generic [ref=e653] [cursor=pointer]:
+                            - generic [ref=e654] [cursor=pointer]: 7 sizes
+                            - generic [ref=e655] [cursor=pointer]: 7 sizes
+                      - generic [ref=e656]:
+                        - generic [ref=e657]:
+                          - generic [ref=e658]: "4.3"
+                          - button "4.3 out of 5 stars, rating details" [ref=e660] [cursor=pointer]:
+                            - generic [ref=e662] [cursor=pointer]: 4.3 out of 5 stars
+                          - link "65 ratings" [ref=e666] [cursor=pointer]:
+                            - /url: /Samsung-43-Inch-43QN90F-Quantum-Tracking/dp/B0DXMWC2RL/ref=sr_1_6?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-6#customerReviews
+                            - generic [ref=e667] [cursor=pointer]: (65)
+                        - generic [ref=e669]: 100+ bought in past month
+                      - generic [ref=e672]:
+                        - button "Energy efficiency" [ref=e680] [cursor=pointer]:
+                          - generic [ref=e682] [cursor=pointer]: Energy efficiency
+                        - link "See options" [ref=e689] [cursor=pointer]:
+                          - /url: /Samsung-43-Inch-43QN90F-Quantum-Tracking/dp/B0DXMWC2RL/ref=sr_1_6_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-6
+                        - generic [ref=e691]:
+                          - generic [ref=e692]: No featured offers available
+                          - generic [ref=e693]: $797.95
+                          - link "(23 used & new offers)" [ref=e695] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0DXMWC2RL/ref=sr_1_6_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-6
+                - listitem [ref=e698]:
+                  - generic [ref=e704]:
+                    - link [ref=e710] [cursor=pointer]:
+                      - /url: /VIZIO-40-inch-1080p-Virtual-Built/dp/B0CXG3HMX1/ref=sr_1_7?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-7
+                    - generic [ref=e714]:
+                      - generic [ref=e715]:
+                        - heading "VIZIO" [level=2] [ref=e718]:
+                          - generic [ref=e719]: VIZIO
+                        - 'link "40-inch Full HD 1080p Smart TV with DTS Virtual: X, Alexa Compatibility, Google Cast Built-in, Bluetooth Headphone Capable, (VFD40M-08 New)" [ref=e720] [cursor=pointer]':
+                          - /url: /VIZIO-40-inch-1080p-Virtual-Built/dp/B0CXG3HMX1/ref=sr_1_7?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-7
+                          - 'heading "40-inch Full HD 1080p Smart TV with DTS Virtual: X, Alexa Compatibility, Google Cast Built-in, Bluetooth Headphone Capable, (VFD40M-08 New)" [level=2] [ref=e721] [cursor=pointer]':
+                            - generic [ref=e722] [cursor=pointer]: "40-inch Full HD 1080p Smart TV with DTS Virtual: X, Alexa Compatibility, Google Cast Built-in, Bluetooth Headphone Capable, (VFD40M-08 New)"
+                      - generic [ref=e725]:
+                        - generic [ref=e726]: "Options:"
+                        - 'link "Options: 2 sizes" [ref=e727] [cursor=pointer]':
+                          - /url: /VIZIO-40-inch-1080p-Virtual-Built/dp/B0CXG3HMX1/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-7
+                          - generic [ref=e728] [cursor=pointer]:
+                            - generic [ref=e729] [cursor=pointer]: 2 sizes
+                            - generic [ref=e730] [cursor=pointer]: 2 sizes
+                      - generic [ref=e731]:
+                        - generic [ref=e732]:
+                          - generic [ref=e733]: "4.1"
+                          - button "4.1 out of 5 stars, rating details" [ref=e735] [cursor=pointer]:
+                            - generic [ref=e737] [cursor=pointer]: 4.1 out of 5 stars
+                          - link "5,546 ratings" [ref=e741] [cursor=pointer]:
+                            - /url: /VIZIO-40-inch-1080p-Virtual-Built/dp/B0CXG3HMX1/ref=sr_1_7?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-7#customerReviews
+                            - generic [ref=e742] [cursor=pointer]: (5.5K)
+                        - generic [ref=e744]: 10K+ bought in past month
+                      - generic [ref=e747]:
+                        - link "See options" [ref=e754] [cursor=pointer]:
+                          - /url: /VIZIO-40-inch-1080p-Virtual-Built/dp/B0CXG3HMX1/ref=sr_1_7_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-7
+                        - generic [ref=e756]:
+                          - generic [ref=e757]: No featured offers available
+                          - generic [ref=e758]: $129.85
+                          - link "(29 used & new offers)" [ref=e760] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0CXG3HMX1/ref=sr_1_7_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-7
+                - listitem [ref=e763]:
+                  - generic [ref=e769]:
+                    - link [ref=e775] [cursor=pointer]:
+                      - /url: /SAMSUNG-Business-Bezel-Less-Commercial-LH75BEDHLG/dp/B0D4YHFH1K/ref=sr_1_8?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-8
+                    - generic [ref=e779]:
+                      - generic [ref=e780]:
+                        - heading "Samsung" [level=2] [ref=e783]:
+                          - generic [ref=e784]: Samsung
+                        - link "75-Inch Class Crystal UHD 4K Bed-H Series HDR Business Pro TV w/ 3-Sided Bezel-Less Slim Design, Use for Digital Signage Displays, Commercial TV, Alexa Built-in (LH75BEDHLG, 2024 Model)" [ref=e785] [cursor=pointer]:
+                          - /url: /SAMSUNG-Business-Bezel-Less-Commercial-LH75BEDHLG/dp/B0D4YHFH1K/ref=sr_1_8?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-8
+                          - heading "75-Inch Class Crystal UHD 4K Bed-H Series HDR Business Pro TV w/ 3-Sided Bezel-Less Slim Design, Use for Digital Signage Displays, Commercial TV, Alexa Built-in (LH75BEDHLG, 2024 Model)" [level=2] [ref=e786] [cursor=pointer]:
+                            - generic [ref=e787] [cursor=pointer]: 75-Inch Class Crystal UHD 4K Bed-H Series HDR Business Pro TV w/ 3-Sided Bezel-Less Slim Design, Use for Digital Signage Displays, Commercial TV, Alexa Built-in (LH75BEDHLG, 2024 Model)
+                      - generic [ref=e790]:
+                        - generic [ref=e791]: "Options:"
+                        - 'link "Options: 6 sizes" [ref=e792] [cursor=pointer]':
+                          - /url: /SAMSUNG-Business-Bezel-Less-Commercial-LH75BEDHLG/dp/B0D4YHFH1K/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-8
+                          - generic [ref=e793] [cursor=pointer]:
+                            - generic [ref=e794] [cursor=pointer]: 6 sizes
+                            - generic [ref=e795] [cursor=pointer]: 6 sizes
+                      - generic [ref=e797]:
+                        - generic [ref=e798]: "4.1"
+                        - button "4.1 out of 5 stars, rating details" [ref=e800] [cursor=pointer]:
+                          - generic [ref=e802] [cursor=pointer]: 4.1 out of 5 stars
+                        - link "53 ratings" [ref=e806] [cursor=pointer]:
+                          - /url: /SAMSUNG-Business-Bezel-Less-Commercial-LH75BEDHLG/dp/B0D4YHFH1K/ref=sr_1_8?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-8#customerReviews
+                          - generic [ref=e807] [cursor=pointer]: (53)
+                      - generic [ref=e810]:
+                        - link "See options" [ref=e817] [cursor=pointer]:
+                          - /url: /SAMSUNG-Business-Bezel-Less-Commercial-LH75BEDHLG/dp/B0D4YHFH1K/ref=sr_1_8_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-8
+                        - generic [ref=e819]:
+                          - generic [ref=e820]: No featured offers available
+                          - generic [ref=e821]: $940.00
+                          - link "(3 new offers)" [ref=e823] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0D4YHFH1K/ref=sr_1_8_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-8
+                - listitem [ref=e826]:
+                  - generic [ref=e832]:
+                    - link [ref=e838] [cursor=pointer]:
+                      - /url: /SAMSUNG-Tracking-Xcelerator-Enhancer-QN65QN85D/dp/B0CV9MJ4V3/ref=sr_1_9?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-9
+                    - generic [ref=e842]:
+                      - generic [ref=e843]:
+                        - heading "Samsung" [level=2] [ref=e846]:
+                          - generic [ref=e847]: Samsung
+                        - link "65-Inch Class QLED 4K QN85D Series Mini LED, Neo Quantum HDR Smart TV w/Dolby Atmos, Object Tracking Sound Lite, Real Depth Enhancer Pro, Alexa Built-in (QN65QN85D, 2024 Model)" [ref=e848] [cursor=pointer]:
+                          - /url: /SAMSUNG-Tracking-Xcelerator-Enhancer-QN65QN85D/dp/B0CV9MJ4V3/ref=sr_1_9?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-9
+                          - heading "65-Inch Class QLED 4K QN85D Series Mini LED, Neo Quantum HDR Smart TV w/Dolby Atmos, Object Tracking Sound Lite, Real Depth Enhancer Pro, Alexa Built-in (QN65QN85D, 2024 Model)" [level=2] [ref=e849] [cursor=pointer]:
+                            - generic [ref=e850] [cursor=pointer]: 65-Inch Class QLED 4K QN85D Series Mini LED, Neo Quantum HDR Smart TV w/Dolby Atmos, Object Tracking Sound Lite, Real Depth Enhancer Pro, Alexa Built-in (QN65QN85D, 2024 Model)
+                      - generic [ref=e853]:
+                        - generic [ref=e854]: "Options:"
+                        - 'link "Options: 4 sizes" [ref=e855] [cursor=pointer]':
+                          - /url: /SAMSUNG-Tracking-Xcelerator-Enhancer-QN65QN85D/dp/B0CV9MJ4V3/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-9
+                          - generic [ref=e856] [cursor=pointer]:
+                            - generic [ref=e857] [cursor=pointer]: 4 sizes
+                            - generic [ref=e858] [cursor=pointer]: 4 sizes
+                      - generic [ref=e860]:
+                        - generic [ref=e861]: "4.2"
+                        - button "4.2 out of 5 stars, rating details" [ref=e863] [cursor=pointer]:
+                          - generic [ref=e865] [cursor=pointer]: 4.2 out of 5 stars
+                        - link "205 ratings" [ref=e869] [cursor=pointer]:
+                          - /url: /SAMSUNG-Tracking-Xcelerator-Enhancer-QN65QN85D/dp/B0CV9MJ4V3/ref=sr_1_9?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-9#customerReviews
+                          - generic [ref=e870] [cursor=pointer]: (205)
+                      - generic [ref=e873]:
+                        - button "Alexa Built-in" [ref=e881] [cursor=pointer]:
+                          - generic [ref=e883] [cursor=pointer]: Alexa Built-in
+                        - link "See options" [ref=e890] [cursor=pointer]:
+                          - /url: /SAMSUNG-Tracking-Xcelerator-Enhancer-QN65QN85D/dp/B0CV9MJ4V3/ref=sr_1_9_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-9
+                        - generic [ref=e892]:
+                          - generic [ref=e893]: No featured offers available
+                          - generic [ref=e894]: $945.00
+                          - link "(10 used & new offers)" [ref=e896] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0CV9MJ4V3/ref=sr_1_9_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-9
+                - listitem [ref=e899]:
+                  - generic [ref=e905]:
+                    - link [ref=e911] [cursor=pointer]:
+                      - /url: /Samsung-Exclusive-Protection-Beginners-Guidebook/dp/B0F5P3K6Q3/ref=sr_1_10?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-10
+                    - generic [ref=e915]:
+                      - generic [ref=e916]:
+                        - heading "Samsung" [level=2] [ref=e919]:
+                          - generic [ref=e920]: Samsung
+                        - link "32 inch HD H5000F 720P Smart TV (2025) CPS Exclusive 1-Year Protection, 2X HDMI Cables & Deco Gear Complete Home Theater Beginner's Guidebook" [ref=e921] [cursor=pointer]:
+                          - /url: /Samsung-Exclusive-Protection-Beginners-Guidebook/dp/B0F5P3K6Q3/ref=sr_1_10?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-10
+                          - heading "32 inch HD H5000F 720P Smart TV (2025) CPS Exclusive 1-Year Protection, 2X HDMI Cables & Deco Gear Complete Home Theater Beginner's Guidebook" [level=2] [ref=e922] [cursor=pointer]:
+                            - generic [ref=e923] [cursor=pointer]: 32 inch HD H5000F 720P Smart TV (2025) CPS Exclusive 1-Year Protection, 2X HDMI Cables & Deco Gear Complete Home Theater Beginner's Guidebook
+                      - generic [ref=e925]:
+                        - generic [ref=e926]: "4.1"
+                        - button "4.1 out of 5 stars, rating details" [ref=e928] [cursor=pointer]:
+                          - generic [ref=e930] [cursor=pointer]: 4.1 out of 5 stars
+                        - link "6 ratings" [ref=e934] [cursor=pointer]:
+                          - /url: /Samsung-Exclusive-Protection-Beginners-Guidebook/dp/B0F5P3K6Q3/ref=sr_1_10?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-10#customerReviews
+                          - generic [ref=e935] [cursor=pointer]: (6)
+                      - generic [ref=e938]:
+                        - link "See options" [ref=e945] [cursor=pointer]:
+                          - /url: /Samsung-Exclusive-Protection-Beginners-Guidebook/dp/B0F5P3K6Q3/ref=sr_1_10_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-10
+                        - generic [ref=e947]:
+                          - generic [ref=e948]: No featured offers available
+                          - generic [ref=e949]: $199.00
+                          - link "(1 new offer)" [ref=e951] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0F5P3K6Q3/ref=sr_1_10_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-10
+                - listitem [ref=e954]:
+                  - generic [ref=e960]:
+                    - link [ref=e966] [cursor=pointer]:
+                      - /url: /SAMSUNG-32-Inch-Anti-Reflection-Included-QN32LS03CB/dp/B0BWFWKWMY/ref=sr_1_11?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-11
+                    - generic [ref=e970]:
+                      - generic [ref=e971]:
+                        - heading "Samsung" [level=2] [ref=e974]:
+                          - generic [ref=e975]: Samsung
+                        - link "32-Inch Class QLED The Frame LS03C Series, Quantum HDR, Art Mode, Anti-Reflection Matte Display, Slim Fit Wall Mount Included, Smart TV w/Alexa Built-in (QN32LS03CB)" [ref=e976] [cursor=pointer]:
+                          - /url: /SAMSUNG-32-Inch-Anti-Reflection-Included-QN32LS03CB/dp/B0BWFWKWMY/ref=sr_1_11?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-11
+                          - heading "32-Inch Class QLED The Frame LS03C Series, Quantum HDR, Art Mode, Anti-Reflection Matte Display, Slim Fit Wall Mount Included, Smart TV w/Alexa Built-in (QN32LS03CB)" [level=2] [ref=e977] [cursor=pointer]:
+                            - generic [ref=e978] [cursor=pointer]: 32-Inch Class QLED The Frame LS03C Series, Quantum HDR, Art Mode, Anti-Reflection Matte Display, Slim Fit Wall Mount Included, Smart TV w/Alexa Built-in (QN32LS03CB)
+                      - generic [ref=e981]:
+                        - generic [ref=e982]: "Options:"
+                        - 'link "Options: 7 sizes" [ref=e983] [cursor=pointer]':
+                          - /url: /SAMSUNG-32-Inch-Anti-Reflection-Included-QN32LS03CB/dp/B0BWFWKWMY/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-11
+                          - generic [ref=e984] [cursor=pointer]:
+                            - generic [ref=e985] [cursor=pointer]: 7 sizes
+                            - generic [ref=e986] [cursor=pointer]: 7 sizes
+                      - generic [ref=e987]:
+                        - generic [ref=e988]:
+                          - generic [ref=e989]: "4.0"
+                          - button "4.0 out of 5 stars, rating details" [ref=e991] [cursor=pointer]:
+                            - generic [ref=e993] [cursor=pointer]: 4.0 out of 5 stars
+                          - link "958 ratings" [ref=e997] [cursor=pointer]:
+                            - /url: /SAMSUNG-32-Inch-Anti-Reflection-Included-QN32LS03CB/dp/B0BWFWKWMY/ref=sr_1_11?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-11#customerReviews
+                            - generic [ref=e998] [cursor=pointer]: (958)
+                        - generic [ref=e1000]: 300+ bought in past month
+                      - generic [ref=e1003]:
+                        - generic [ref=e1006]:
+                          - generic [ref=e1007]: Price, product page
+                          - 'link "$549.99 List: $597.99 List: $597.99" [ref=e1008] [cursor=pointer]':
+                            - /url: /SAMSUNG-32-Inch-Anti-Reflection-Included-QN32LS03CB/dp/B0BWFWKWMY/ref=sr_1_11?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-11
+                            - generic [ref=e1009] [cursor=pointer]:
+                              - generic [ref=e1010] [cursor=pointer]: $549.99
+                              - generic [ref=e1011] [cursor=pointer]:
+                                - generic [ref=e1012] [cursor=pointer]: $
+                                - generic [ref=e1013] [cursor=pointer]:
+                                  - text: "549"
+                                  - generic [ref=e1014] [cursor=pointer]: .
+                                - generic [ref=e1015] [cursor=pointer]: "99"
+                            - generic [ref=e1016] [cursor=pointer]: "List: $597.99"
+                            - generic [ref=e1017] [cursor=pointer]:
+                              - generic [ref=e1018] [cursor=pointer]: "List:"
+                              - generic [ref=e1019] [cursor=pointer]:
+                                - generic [ref=e1020] [cursor=pointer]: $597.99
+                                - generic [ref=e1021] [cursor=pointer]: $597.99
+                        - generic [ref=e1022]:
+                          - generic "Delivery Tue, Nov 4" [ref=e1024]:
+                            - generic [ref=e1025]: Delivery
+                            - generic [ref=e1026]: Tue, Nov 4
+                          - generic [ref=e1028]: Ships to India
+                        - button "Alexa Built-in" [ref=e1035] [cursor=pointer]:
+                          - generic [ref=e1037] [cursor=pointer]: Alexa Built-in
+                        - button "Add to cart" [ref=e1051] [cursor=pointer]
+                        - generic [ref=e1053]:
+                          - generic [ref=e1054]: More Buying Choices
+                          - generic [ref=e1055]: $428.00
+                          - link "(6+ used & new offers)" [ref=e1057] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0BWFWKWMY/ref=sr_1_11_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-11
+                - listitem [ref=e1060]:
+                  - generic [ref=e1066]:
+                    - link [ref=e1072] [cursor=pointer]:
+                      - /url: /Samsung-QN55LS03FAFXZA-Frame-Vision-Protection/dp/B0F569PV8J/ref=sr_1_12?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-12
+                    - generic [ref=e1076]:
+                      - generic [ref=e1077]:
+                        - heading "Samsung" [level=2] [ref=e1080]:
+                          - generic [ref=e1081]: Samsung
+                        - link "QN55LS03FAFXZA 55 Inch The Frame QLED 4K Art Mode Vision AI Smart TV with 2 Year Amber Protection Plan (2025)" [ref=e1082] [cursor=pointer]:
+                          - /url: /Samsung-QN55LS03FAFXZA-Frame-Vision-Protection/dp/B0F569PV8J/ref=sr_1_12?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-12
+                          - heading "QN55LS03FAFXZA 55 Inch The Frame QLED 4K Art Mode Vision AI Smart TV with 2 Year Amber Protection Plan (2025)" [level=2] [ref=e1083] [cursor=pointer]:
+                            - generic [ref=e1084] [cursor=pointer]: QN55LS03FAFXZA 55 Inch The Frame QLED 4K Art Mode Vision AI Smart TV with 2 Year Amber Protection Plan (2025)
+                      - generic [ref=e1087]:
+                        - generic [ref=e1088]: "Options:"
+                        - 'link "Options: 9 sizes" [ref=e1089] [cursor=pointer]':
+                          - /url: /Samsung-QN55LS03FAFXZA-Frame-Vision-Protection/dp/B0F569PV8J/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-12
+                          - generic [ref=e1090] [cursor=pointer]:
+                            - generic [ref=e1091] [cursor=pointer]: 9 sizes
+                            - generic [ref=e1092] [cursor=pointer]: 9 sizes
+                      - generic [ref=e1094]:
+                        - generic [ref=e1095]: "4.4"
+                        - button "4.4 out of 5 stars, rating details" [ref=e1097] [cursor=pointer]:
+                          - generic [ref=e1099] [cursor=pointer]: 4.4 out of 5 stars
+                        - link "51 ratings" [ref=e1103] [cursor=pointer]:
+                          - /url: /Samsung-QN55LS03FAFXZA-Frame-Vision-Protection/dp/B0F569PV8J/ref=sr_1_12?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-12#customerReviews
+                          - generic [ref=e1104] [cursor=pointer]: (51)
+                      - generic [ref=e1107]:
+                        - link "See options" [ref=e1114] [cursor=pointer]:
+                          - /url: /Samsung-QN55LS03FAFXZA-Frame-Vision-Protection/dp/B0F569PV8J/ref=sr_1_12_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-12
+                        - generic [ref=e1116]:
+                          - generic [ref=e1117]: No featured offers available
+                          - generic [ref=e1118]: $1,097.99
+                          - link "(2 new offers)" [ref=e1120] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0F569PV8J/ref=sr_1_12_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-12
+                - listitem [ref=e1123]:
+                  - generic [ref=e1129]:
+                    - link [ref=e1135] [cursor=pointer]:
+                      - /url: /Samsung-UN40F6000FFXZA-Essentials-Enhanced-Protection/dp/B0FDS8LJDW/ref=sr_1_13?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-13
+                    - generic [ref=e1139]:
+                      - generic [ref=e1140]:
+                        - heading "Samsung" [level=2] [ref=e1143]:
+                          - generic [ref=e1144]: Samsung
+                        - link "UN40F6000FFXZA 40 inch 1080P FHD F6000F 4K Smart TV (2025) Bundle with Theater Essentials, 1 Year CPS Enhanced Protection Pack and Deco Gear 6FT 4K HDMI 2.0 Cable" [ref=e1145] [cursor=pointer]:
+                          - /url: /Samsung-UN40F6000FFXZA-Essentials-Enhanced-Protection/dp/B0FDS8LJDW/ref=sr_1_13?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-13
+                          - heading "UN40F6000FFXZA 40 inch 1080P FHD F6000F 4K Smart TV (2025) Bundle with Theater Essentials, 1 Year CPS Enhanced Protection Pack and Deco Gear 6FT 4K HDMI 2.0 Cable" [level=2] [ref=e1146] [cursor=pointer]:
+                            - generic [ref=e1147] [cursor=pointer]: UN40F6000FFXZA 40 inch 1080P FHD F6000F 4K Smart TV (2025) Bundle with Theater Essentials, 1 Year CPS Enhanced Protection Pack and Deco Gear 6FT 4K HDMI 2.0 Cable
+                      - generic [ref=e1149]:
+                        - generic [ref=e1150]: "4.0"
+                        - button "4.0 out of 5 stars, rating details" [ref=e1152] [cursor=pointer]:
+                          - generic [ref=e1154] [cursor=pointer]: 4.0 out of 5 stars
+                        - link "5 ratings" [ref=e1158] [cursor=pointer]:
+                          - /url: /Samsung-UN40F6000FFXZA-Essentials-Enhanced-Protection/dp/B0FDS8LJDW/ref=sr_1_13?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-13#customerReviews
+                          - generic [ref=e1159] [cursor=pointer]: (5)
+                      - generic [ref=e1162]:
+                        - link "See options" [ref=e1169] [cursor=pointer]:
+                          - /url: /Samsung-UN40F6000FFXZA-Essentials-Enhanced-Protection/dp/B0FDS8LJDW/ref=sr_1_13_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-13
+                        - generic [ref=e1171]:
+                          - generic [ref=e1172]: No featured offers available
+                          - generic [ref=e1173]: $270.00
+                          - link "(3 used & new offers)" [ref=e1175] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0FDS8LJDW/ref=sr_1_13_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-13
+                - listitem [ref=e1178]:
+                  - generic [ref=e1184]:
+                    - link [ref=e1190] [cursor=pointer]:
+                      - /url: /Samsung-QN65S90FAFXZA-Smart-Dolby-Protection/dp/B0F6Q5B6XB/ref=sr_1_14?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-14
+                    - generic [ref=e1194]:
+                      - generic [ref=e1195]:
+                        - heading "Samsung" [level=2] [ref=e1198]:
+                          - generic [ref=e1199]: Samsung
+                        - link "QN65S90FAFXZA 65 Inch 4K OLED Smart TV (2025) with Dolby Atmos and 2 Year Amber Protection Plan" [ref=e1200] [cursor=pointer]:
+                          - /url: /Samsung-QN65S90FAFXZA-Smart-Dolby-Protection/dp/B0F6Q5B6XB/ref=sr_1_14?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-14
+                          - heading "QN65S90FAFXZA 65 Inch 4K OLED Smart TV (2025) with Dolby Atmos and 2 Year Amber Protection Plan" [level=2] [ref=e1201] [cursor=pointer]:
+                            - generic [ref=e1202] [cursor=pointer]: QN65S90FAFXZA 65 Inch 4K OLED Smart TV (2025) with Dolby Atmos and 2 Year Amber Protection Plan
+                      - generic [ref=e1205]:
+                        - generic [ref=e1206]: "Options:"
+                        - 'link "Options: 6 sizes" [ref=e1207] [cursor=pointer]':
+                          - /url: /Samsung-QN65S90FAFXZA-Smart-Dolby-Protection/dp/B0F6Q5B6XB/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-14
+                          - generic [ref=e1208] [cursor=pointer]:
+                            - generic [ref=e1209] [cursor=pointer]: 6 sizes
+                            - generic [ref=e1210] [cursor=pointer]: 6 sizes
+                      - generic [ref=e1212]:
+                        - generic [ref=e1213]: "3.0"
+                        - button "3.0 out of 5 stars, rating details" [ref=e1215] [cursor=pointer]:
+                          - generic [ref=e1217] [cursor=pointer]: 3.0 out of 5 stars
+                        - link "2 ratings" [ref=e1221] [cursor=pointer]:
+                          - /url: /Samsung-QN65S90FAFXZA-Smart-Dolby-Protection/dp/B0F6Q5B6XB/ref=sr_1_14?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-14#customerReviews
+                          - generic [ref=e1222] [cursor=pointer]: (2)
+                      - generic [ref=e1225]:
+                        - link "See options" [ref=e1232] [cursor=pointer]:
+                          - /url: /Samsung-QN65S90FAFXZA-Smart-Dolby-Protection/dp/B0F6Q5B6XB/ref=sr_1_14_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-14
+                        - generic [ref=e1234]:
+                          - generic [ref=e1235]: No featured offers available
+                          - generic [ref=e1236]: $1,597.99
+                          - link "(2 new offers)" [ref=e1238] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B0F6Q5B6XB/ref=sr_1_14_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-14
+                - listitem [ref=e1241]:
+                  - generic [ref=e1247]:
+                    - link [ref=e1253] [cursor=pointer]:
+                      - /url: /Samsung-UN40N5200AFXZA-40-Inch-Assistant-Compatibility/dp/B07YXH57B8/ref=sr_1_15?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-15
+                    - generic [ref=e1257]:
+                      - generic [ref=e1258]:
+                        - heading "Samsung" [level=2] [ref=e1261]:
+                          - generic [ref=e1262]: Samsung
+                        - link "40-inch Class LED Smart FHD TV 1080P (UN40N5200AFXZA, 2019 Model)" [ref=e1263] [cursor=pointer]:
+                          - /url: /Samsung-UN40N5200AFXZA-40-Inch-Assistant-Compatibility/dp/B07YXH57B8/ref=sr_1_15?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-15
+                          - heading "40-inch Class LED Smart FHD TV 1080P (UN40N5200AFXZA, 2019 Model)" [level=2] [ref=e1264] [cursor=pointer]:
+                            - generic [ref=e1265] [cursor=pointer]: 40-inch Class LED Smart FHD TV 1080P (UN40N5200AFXZA, 2019 Model)
+                      - generic [ref=e1268]:
+                        - generic [ref=e1269]: "Options:"
+                        - 'link "Options: 2 sizes" [ref=e1270] [cursor=pointer]':
+                          - /url: /Samsung-UN40N5200AFXZA-40-Inch-Assistant-Compatibility/dp/B07YXH57B8/ref=vo_sr_l_dp?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-15
+                          - generic [ref=e1271] [cursor=pointer]:
+                            - generic [ref=e1272] [cursor=pointer]: 2 sizes
+                            - generic [ref=e1273] [cursor=pointer]: 2 sizes
+                      - generic [ref=e1275]:
+                        - generic [ref=e1276]: "4.4"
+                        - button "4.4 out of 5 stars, rating details" [ref=e1278] [cursor=pointer]:
+                          - generic [ref=e1280] [cursor=pointer]: 4.4 out of 5 stars
+                        - link "14,068 ratings" [ref=e1284] [cursor=pointer]:
+                          - /url: /Samsung-UN40N5200AFXZA-40-Inch-Assistant-Compatibility/dp/B07YXH57B8/ref=sr_1_15?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-15#customerReviews
+                          - generic [ref=e1285] [cursor=pointer]: (14K)
+                      - generic [ref=e1288]:
+                        - button "Alexa Built-in" [ref=e1296] [cursor=pointer]:
+                          - generic [ref=e1298] [cursor=pointer]: Alexa Built-in
+                        - link "See options" [ref=e1305] [cursor=pointer]:
+                          - /url: /Samsung-UN40N5200AFXZA-40-Inch-Assistant-Compatibility/dp/B07YXH57B8/ref=sr_1_15_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-15
+                        - generic [ref=e1307]:
+                          - generic [ref=e1308]: No featured offers available
+                          - generic [ref=e1309]: $187.33
+                          - link "(7 used & new offers)" [ref=e1311] [cursor=pointer]:
+                            - /url: /gp/offer-listing/B07YXH57B8/ref=sr_1_15_olp?keywords=samsung+tv&dib_tag=se&dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&qid=1760356733&sr=8-15
+                - listitem [ref=e1314]:
+                  - generic [ref=e1320]:
+                    - link [ref=e1326] [cursor=pointer]:
+                      - /url: /SAMSUNG-Class-Frame-QLED-Smart/dp/B07NQZN26M/ref=sr_1_16?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-16
+                    - generic [ref=e1330]:
+                      - generic [ref=e1331]:
+                        - heading "Samsung" [level=2] [ref=e1334]:
+                          - generic [ref=e1335]: Samsung
+                        - link "65\" Class The Frame QLED Smart 4K UHD TV (2019) - Works with Alexa" [ref=e1336] [cursor=pointer]:
+                          - /url: /SAMSUNG-Class-Frame-QLED-Smart/dp/B07NQZN26M/ref=sr_1_16?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-16
+                          - heading "65\" Class The Frame QLED Smart 4K UHD TV (2019) - Works with Alexa" [level=2] [ref=e1337] [cursor=pointer]:
+                            - generic [ref=e1338] [cursor=pointer]: 65" Class The Frame QLED Smart 4K UHD TV (2019) - Works with Alexa
+                      - generic [ref=e1340]:
+                        - generic [ref=e1341]: "4.3"
+                        - button "4.3 out of 5 stars, rating details" [ref=e1343] [cursor=pointer]:
+                          - generic [ref=e1345] [cursor=pointer]: 4.3 out of 5 stars
+                        - link "681 ratings" [ref=e1349] [cursor=pointer]:
+                          - /url: /SAMSUNG-Class-Frame-QLED-Smart/dp/B07NQZN26M/ref=sr_1_16?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-16#customerReviews
+                          - generic [ref=e1350] [cursor=pointer]: (681)
+                      - generic [ref=e1353]:
+                        - generic [ref=e1358]: Currently unavailable.
+                        - button "Works with Alexa" [ref=e1365] [cursor=pointer]:
+                          - generic [ref=e1367] [cursor=pointer]: Works with Alexa
+                        - link "See options" [ref=e1374] [cursor=pointer]:
+                          - /url: /SAMSUNG-Class-Frame-QLED-Smart/dp/B07NQZN26M/ref=sr_1_16_so_TELEVISION?dib=eyJ2IjoiMSJ9.gto6y57Iwn3ffoSiZEeg1YhKmfbzKnVvr0O6HKKyeblDt4DsYoVf9nOOQhMHgWSeB_rIsq9lnymgMdSSZllrje8bKlgQGIWuFv-fgDL_rg0uc813YCC7JHN1kj8duHDlU310CKX5U6giHeEfkPGTQZ0z30oc-pmOyBcltljvroKWX_Dj-OJQNaeV2T591d9lzxrp_sYuzlPT3tWjIDHSDMARQCkX3OBFdEphXWgvQpY.6-q7FBmWqoNZ5DFcRzra3MUBZw6qhF4hb6hpJLgmN9o&dib_tag=se&keywords=samsung+tv&qid=1760356733&sr=8-16
+          - generic [ref=e1384]:
+            - link "Sponsored video, click to navigate to featured product page. Voice Remote for Samsung-Smart-TV-Remote-Control-Replacement, Universal for Samsung Frame Crystal QLED OLED UHD 4K 8K Voice Smart TV" [ref=e1388] [cursor=pointer]:
+              - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNO2uihkvD1kY-rhBFM9N2QAAAGZ3XATUwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC6kxRE/clv1_CEuOPUxokZA0iHrVR8420xzaZlEkTboTpMwWzzeL0Np38X892V_bCP018nHz9hvWjq0yzpNb3XTPsunP7WYceRA8Pn-yOfGjK343ZB9sZnacDt4njxYOLZEdHEepxoamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnkNIaj4fAE3Nx6TejmzrnAKP-KJ_9J679Tch87lpU4wfVsPpln11Z5KUuB8SGc8s8iQXzkaQ9F0WCRoH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwOvPKm_u0cBUSbzW9h64seRWsqluyb3Ntfr0lnYSUFltD_aimrxnddUtzPorrnvZ40wtDKa0unBuDhQ2HzTTvcRl2QnddGximBg3wEK3_Lx68CwRd3khEWEv4Sj_iavomu_54Xjy4jKdeicYpBDSaDgNozSlg2fwasLeDvB86l6-_4pY7dnLu0xayU6K_LFwbTPcSBAhoz9UZBpJ5uBAK07rFADt8ciAnucxR84gwCmN-Xg6az0ocgWr5cNRE4Fwe1Gpv_cwdxN19F3KfSnMe_On7GdW_74nhN3w2BAD3rg_yTIxg3jVp7sUbZebOsohNRwPjjlDD3Dj4AXXHMiM9mgf6U1Vonf5Ma8pQYAqY_FQxM-tOuhtjtp6VS0CZeMeZXz926QrElchTfuFSlqr4qV8Su9uvIr3VsuKQrlOC4DjI5U8PxSvOkl6uhR7XuNAFjO4Ntz_LG8Qme9pBOvuL_tCI0z1CPH0OFgvmtyr7jhxpKFEceHtDeBbUyVahkzGEbNCe25-Mkd3pwza8SKJePryZRJWX3kqtRwlEIs4VRjB_QHhzSLPpwRD5BkYXAiWA57d49hEQaphl04CI3D9culNNI9-BkXhYzaFCjwpQaRPnXYaSPhbmbpBaIfgfT1y_erjxTWs1Jp-lbKKQo97ZfT3VwL97fs0PAzVSD6apN1D7Dtk7umloJ_qIlrb3mOAHSvHdx2s1L8lXkGUWRmAVXOXPXUDFGLYh6b_HlaKT7CO82ljU7LoqsB1Kfc0yMXueNmPX-HCLbAgTlGLnKde2x8BsgPRO8DyS55BJFHvoN1M0Sn-R-0-4vBIgBYH8XJ4-keToSmXNYox7bMFKhWNy-sJBr4an4zS2l2y2EPTCWsJvROHg1ecdqiWe9tUyNqknIh-M7ljC0MQrXXcZ6YHp9NcE_UBHY5hrAtR5mZohvEeUNGKFpOftMUWvJ6hgNBvPVE-VJx7EZzwkbNPnTLyWujWaHE9u9YIq2ffKpmJIajV5_oMcCecqMTXaMx2hzQMsGnzUmJW_ox3qJgPRV2_n12iEc_Jq85kW1N040X4shE7OPUWTMFBe-r0rtcyDh07WfyJMIsVjM6_Of4Q4XwTYtc_NKROaMUGgKag3nsy199XJ6qKxZ6ZPFtQLn9t-T-fzN3np_Ln3YNr9KRoQZghJxP_j-KMt76Lp9l7n6de3bU_jFA2PkTJiiUVUaLmjVhjpDGuT-eQnDESQpngZ16cheCjmWUk4NKsopP8Pc-uhBo07n7DKRnYt-9WckNW8rscoKp-pkAds4jiHubgoMyvAmhlkjR2zkN5VMha13Vmk0NPK99E2a6QOwVn-McIikoo-3C-Sv7V1dNFldbFk32MYJs3H7grTcvC6JQT2hIyqKbyB14cM1N0PeuKmn6J5sTk6WvhDF5E9nOjMNlaVGb6rrJ5kd5mgY8VLai5fuh9Ok9bVDO27h0AaVJe_9f0hrfHTQBRenJuX6i9QaQnPS8SUtnBc7ckEW43lsak-8i85Ggpxx5HnRq0V312pKz5YkKHMWXILJMqHkJmsX_jCenDvhZphKmCHc-UyDAj8F8PaBCkFUYevXL_Z3EzxlmRxfWPzusPWyh2DMDkaeCs3XVYloJ7bhXUQiAMfMFD_vh3i4F0jLiB-YPVxgC1hQ8zSoytDNgEtTMXzYCaMECfzKG4jBvbt0N3IPK5M1UYOUvylBZ56WzPVLfFzmYQtqwS_THw9iD81YS59IT6NFTn9-jGEC9ef_Q4I3HfhK4NLXfEcIobmCMTiPdR3Z04AQSbzyNJgYsaMx7rLjrhzVo9qw7eD4wk-9mdPyozlhmVPy1iMh56H_cDfsA/https://www.amazon.com/dp/B0DRCS1BS5?pd_rd_i=B0DRCS1BS5&pf_rd_p=37132d36-da68-4ed0-8d23-842f0825e4d6&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=KIim0&pd_rd_w=ChDDg&pd_rd_r=c67646fb-e4d6-4fd1-9e27-a8dfb1385f0d
+            - generic [ref=e1397]:
+              - link [ref=e1403] [cursor=pointer]:
+                - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNO2uihkvD1kY-rhBFM9N2QAAAGZ3XATUwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC6kxRE/clv1_CEuOPUxokZA0iHrVR8420xzaZlEkTboTpMwWzzeL0Np38X892V_bCP018nHz9hvWjq0yzpNb3XTPsunP7WYceRA8Pn-yOfGjK343ZB9sZnacDt4njxYOLZEdHEepxoamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnkNIaj4fAE3Nx6TejmzrnAKP-KJ_9J679Tch87lpU4wfVsPpln11Z5KUuB8SGc8s8iQXzkaQ9F0WCRoH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwOvPKm_u0cBUSbzW9h64seRWsqluyb3Ntfr0lnYSUFltD_aimrxnddUtzPorrnvZ40wtDKa0unBuDhQ2HzTTvcRl2QnddGximBg3wEK3_Lx68CwRd3khEWEv4Sj_iavomu_54Xjy4jKdeicYpBDSaDgNozSlg2fwasLeDvB86l6-_4pY7dnLu0xayU6K_LFwbTPcSBAhoz9UZBpJ5uBAK07rFADt8ciAnucxR84gwCmN-Xg6az0ocgWr5cNRE4Fwe1Gpv_cwdxN19F3KfSnMe_On7GdW_74nhN3w2BAD3rg_yTIxg3jVp7sUbZebOsohNRwPjjlDD3Dj4AXXHMiM9mgf6U1Vonf5Ma8pQYAqY_FQxM-tOuhtjtp6VS0CZeMeZXz926QrElchTfuFSlqr4qV8Su9uvIr3VsuKQrlOC4DjI5U8PxSvOkl6uhR7XuNAFjO4Ntz_LG8Qme9pBOvuL_tCI0z1CPH0OFgvmtyr7jhxpKFEceHtDeBbUyVahkzGEbNCe25-Mkd3pwza8SKJePryZRJWX3kqtRwlEIs4VRjB_QHhzSLPpwRD5BkYXAiWA57d49hEQaphl04CI3D9culNNI9-BkXhYzaFCjwpQaRPnXYaSPhbmbpBaIfgfT1y_erjxTWs1Jp-lbKKQo97ZfT3VwL97fs0PAzVSD6apN1D7Dtk7umloJ_qIlrb3mOAHSvHdx2s1L8lXkGUWRmAVXOXPXUDFGLYh6b_HlaKT7CO82ljU7LoqsB1Kfc0yMXueNmPX-HCLbAgTlGLnKde2x8BsgPRO8DyS55BJFHvoN1M0Sn-R-0-4vBIgBYH8XJ4-keToSmXNYox7bMFKhWNy-sJBr4an4zS2l2y2EPTCWsJvROHg1ecdqiWe9tUyNqknIh-M7ljC0MQrXXcZ6YHp9NcE_UBHY5hrAtR5mZohvEeUNGKFpOftMUWvJ6hgNBvPVE-VJx7EZzwkbNPnTLyWujWaHE9u9YIq2ffKpmJIajV5_oMcCecqMTXaMx2hzQMsGnzUmJW_ox3qJgPRV2_n12iEc_Jq85kW1N040X4shE7OPUWTMFBe-r0rtcyDh07WfyJMIsVjM6_Of4Q4XwTYtc_NKROaMUGgKag3nsy199XJ6qKxZ6ZPFtQLn9t-T-fzN3np_Ln3YNr9KRoQZghJxP_j-KMt76Lp9l7n6de3bU_jFA2PkTJiiUVUaLmjVhjpDGuT-eQnDESQpngZ16cheCjmWUk4NKsopP8Pc-uhBo07n7DKRnYt-9WckNW8rscoKp-pkAds4jiHubgoMyvAmhlkjR2zkN5VMha13Vmk0NPK99E2a6QOwVn-McIikoo-3C-Sv7V1dNFldbFk32MYJs3H7grTcvC6JQT2hIyqKbyB14cM1N0PeuKmn6J5sTk6WvhDF5E9nOjMNlaVGb6rrJ5kd5mgY8VLai5fuh9Ok9bVDO27h0AaVJe_9f0hrfHTQBRenJuX6i9QaQnPS8SUtnBc7ckEW43lsak-8i85Ggpxx5HnRq0V312pKz5YkKHMWXILJMqHkJmsX_jCenDvhZphKmCHc-UyDAj8F8PaBCkFUYevXL_Z3EzxlmRxfWPzusPWyh2DMDkaeCs3XVYloJ7bhXUQiAMfMFD_vh3i4F0jLiB-YPVxgC1hQ8zSoytDNgEtTMXzYCaMECfzKG4jBvbt0N3IPK5M1UYOUvylBZ56WzPVLfFzmYQtqwS_THw9iD81YS59IT6NFTn9-jGEC9ef_Q4I3HfhK4NLXfEcIobmCMTiPdR3Z04AQSbzyNJgYsaMx7rLjrhzVo9qw7eD4wk-9mdPyozlhmVPy1iMh56H_cDfsA/https://www.amazon.com/Remote-Samsung-Smart-TV-Remote-Control-Replacement-Universal-Samsung-Crystal/dp/B0DRCS1BS5/ref=sxbs_sbv_search_btf?content-id=amzn1.sym.37132d36-da68-4ed0-8d23-842f0825e4d6%3Aamzn1.sym.37132d36-da68-4ed0-8d23-842f0825e4d6&cv_ct_cx=samsung+tv&keywords=samsung+tv&pd_rd_i=B0DRCS1BS5&pd_rd_r=c67646fb-e4d6-4fd1-9e27-a8dfb1385f0d&pd_rd_w=ChDDg&pd_rd_wg=KIim0&pf_rd_p=37132d36-da68-4ed0-8d23-842f0825e4d6&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&qid=1760356733&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-a61ee601-6e56-4862-a8a2-1d3da5a5406f
+              - generic [ref=e1407]:
+                - generic [ref=e1408]:
+                  - generic [ref=e1412] [cursor=pointer]: Sponsored
+                  - link "Voice Remote for Samsung-Smart-TV-Remote-Control-Replacement, Universal for Samsung Frame Crystal QLED OLED UHD 4K 8K Voice Smart TV" [ref=e1414] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNO2uihkvD1kY-rhBFM9N2QAAAGZ3XATUwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC6kxRE/clv1_CEuOPUxokZA0iHrVR8420xzaZlEkTboTpMwWzzeL0Np38X892V_bCP018nHz9hvWjq0yzpNb3XTPsunP7WYceRA8Pn-yOfGjK343ZB9sZnacDt4njxYOLZEdHEepxoamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnkNIaj4fAE3Nx6TejmzrnAKP-KJ_9J679Tch87lpU4wfVsPpln11Z5KUuB8SGc8s8iQXzkaQ9F0WCRoH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwOvPKm_u0cBUSbzW9h64seRWsqluyb3Ntfr0lnYSUFltD_aimrxnddUtzPorrnvZ40wtDKa0unBuDhQ2HzTTvcRl2QnddGximBg3wEK3_Lx68CwRd3khEWEv4Sj_iavomu_54Xjy4jKdeicYpBDSaDgNozSlg2fwasLeDvB86l6-_4pY7dnLu0xayU6K_LFwbTPcSBAhoz9UZBpJ5uBAK07rFADt8ciAnucxR84gwCmN-Xg6az0ocgWr5cNRE4Fwe1Gpv_cwdxN19F3KfSnMe_On7GdW_74nhN3w2BAD3rg_yTIxg3jVp7sUbZebOsohNRwPjjlDD3Dj4AXXHMiM9mgf6U1Vonf5Ma8pQYAqY_FQxM-tOuhtjtp6VS0CZeMeZXz926QrElchTfuFSlqr4qV8Su9uvIr3VsuKQrlOC4DjI5U8PxSvOkl6uhR7XuNAFjO4Ntz_LG8Qme9pBOvuL_tCI0z1CPH0OFgvmtyr7jhxpKFEceHtDeBbUyVahkzGEbNCe25-Mkd3pwza8SKJePryZRJWX3kqtRwlEIs4VRjB_QHhzSLPpwRD5BkYXAiWA57d49hEQaphl04CI3D9culNNI9-BkXhYzaFCjwpQaRPnXYaSPhbmbpBaIfgfT1y_erjxTWs1Jp-lbKKQo97ZfT3VwL97fs0PAzVSD6apN1D7Dtk7umloJ_qIlrb3mOAHSvHdx2s1L8lXkGUWRmAVXOXPXUDFGLYh6b_HlaKT7CO82ljU7LoqsB1Kfc0yMXueNmPX-HCLbAgTlGLnKde2x8BsgPRO8DyS55BJFHvoN1M0Sn-R-0-4vBIgBYH8XJ4-keToSmXNYox7bMFKhWNy-sJBr4an4zS2l2y2EPTCWsJvROHg1ecdqiWe9tUyNqknIh-M7ljC0MQrXXcZ6YHp9NcE_UBHY5hrAtR5mZohvEeUNGKFpOftMUWvJ6hgNBvPVE-VJx7EZzwkbNPnTLyWujWaHE9u9YIq2ffKpmJIajV5_oMcCecqMTXaMx2hzQMsGnzUmJW_ox3qJgPRV2_n12iEc_Jq85kW1N040X4shE7OPUWTMFBe-r0rtcyDh07WfyJMIsVjM6_Of4Q4XwTYtc_NKROaMUGgKag3nsy199XJ6qKxZ6ZPFtQLn9t-T-fzN3np_Ln3YNr9KRoQZghJxP_j-KMt76Lp9l7n6de3bU_jFA2PkTJiiUVUaLmjVhjpDGuT-eQnDESQpngZ16cheCjmWUk4NKsopP8Pc-uhBo07n7DKRnYt-9WckNW8rscoKp-pkAds4jiHubgoMyvAmhlkjR2zkN5VMha13Vmk0NPK99E2a6QOwVn-McIikoo-3C-Sv7V1dNFldbFk32MYJs3H7grTcvC6JQT2hIyqKbyB14cM1N0PeuKmn6J5sTk6WvhDF5E9nOjMNlaVGb6rrJ5kd5mgY8VLai5fuh9Ok9bVDO27h0AaVJe_9f0hrfHTQBRenJuX6i9QaQnPS8SUtnBc7ckEW43lsak-8i85Ggpxx5HnRq0V312pKz5YkKHMWXILJMqHkJmsX_jCenDvhZphKmCHc-UyDAj8F8PaBCkFUYevXL_Z3EzxlmRxfWPzusPWyh2DMDkaeCs3XVYloJ7bhXUQiAMfMFD_vh3i4F0jLiB-YPVxgC1hQ8zSoytDNgEtTMXzYCaMECfzKG4jBvbt0N3IPK5M1UYOUvylBZ56WzPVLfFzmYQtqwS_THw9iD81YS59IT6NFTn9-jGEC9ef_Q4I3HfhK4NLXfEcIobmCMTiPdR3Z04AQSbzyNJgYsaMx7rLjrhzVo9qw7eD4wk-9mdPyozlhmVPy1iMh56H_cDfsA/https://www.amazon.com/Remote-Samsung-Smart-TV-Remote-Control-Replacement-Universal-Samsung-Crystal/dp/B0DRCS1BS5/ref=sxbs_sbv_search_btf?content-id=amzn1.sym.37132d36-da68-4ed0-8d23-842f0825e4d6%3Aamzn1.sym.37132d36-da68-4ed0-8d23-842f0825e4d6&cv_ct_cx=samsung+tv&keywords=samsung+tv&pd_rd_i=B0DRCS1BS5&pd_rd_r=c67646fb-e4d6-4fd1-9e27-a8dfb1385f0d&pd_rd_w=ChDDg&pd_rd_wg=KIim0&pf_rd_p=37132d36-da68-4ed0-8d23-842f0825e4d6&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&qid=1760356733&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-a61ee601-6e56-4862-a8a2-1d3da5a5406f
+                    - heading "Voice Remote for Samsung-Smart-TV-Remote-Control-Replacement, Universal for Samsung Frame Crystal QLED OLED UHD 4K 8K Voice Smart TV" [level=2] [ref=e1415] [cursor=pointer]:
+                      - generic [ref=e1416] [cursor=pointer]: Voice Remote for Samsung-Smart-TV-Remote-Control-Replacement, Universal for Samsung Frame Crystal QLED OLED UHD 4K 8K Voice Smart TV
+                - generic [ref=e1417]:
+                  - generic [ref=e1418]:
+                    - generic [ref=e1419]: "4.4"
+                    - button "4.4 out of 5 stars, rating details" [ref=e1421] [cursor=pointer]:
+                      - generic [ref=e1423] [cursor=pointer]: 4.4 out of 5 stars
+                    - link "22,383 ratings" [ref=e1427] [cursor=pointer]:
+                      - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JNO2uihkvD1kY-rhBFM9N2QAAAGZ3XATUwEAAAH2AQBvbm9fdHhuX2JpZDMgICBvbm9fdHhuX2ltcDEgICC6kxRE/clv1_CEuOPUxokZA0iHrVR8420xzaZlEkTboTpMwWzzeL0Np38X892V_bCP018nHz9hvWjq0yzpNb3XTPsunP7WYceRA8Pn-yOfGjK343ZB9sZnacDt4njxYOLZEdHEepxoamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnkNIaj4fAE3Nx6TejmzrnAKP-KJ_9J679Tch87lpU4wfVsPpln11Z5KUuB8SGc8s8iQXzkaQ9F0WCRoH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwOvPKm_u0cBUSbzW9h64seRWsqluyb3Ntfr0lnYSUFltD_aimrxnddUtzPorrnvZ40wtDKa0unBuDhQ2HzTTvcRl2QnddGximBg3wEK3_Lx68CwRd3khEWEv4Sj_iavomu_54Xjy4jKdeicYpBDSaDgNozSlg2fwasLeDvB86l6-_4pY7dnLu0xayU6K_LFwbTPcSBAhoz9UZBpJ5uBAK07rFADt8ciAnucxR84gwCmN-Xg6az0ocgWr5cNRE4Fwe1Gpv_cwdxN19F3KfSnMe_On7GdW_74nhN3w2BAD3rg_yTIxg3jVp7sUbZebOsohNRwPjjlDD3Dj4AXXHMiM9mgf6U1Vonf5Ma8pQYAqY_FQxM-tOuhtjtp6VS0CZeMeZXz926QrElchTfuFSlqr4qV8Su9uvIr3VsuKQrlOC4DjI5U8PxSvOkl6uhR7XuNAFjO4Ntz_LG8Qme9pBOvuL_tCI0z1CPH0OFgvmtyr7jhxpKFEceHtDeBbUyVahkzGEbNCe25-Mkd3pwza8SKJePryZRJWX3kqtRwlEIs4VRjB_QHhzSLPpwRD5BkYXAiWA57d49hEQaphl04CI3D9culNNI9-BkXhYzaFCjwpQaRPnXYaSPhbmbpBaIfgfT1y_erjxTWs1Jp-lbKKQo97ZfT3VwL97fs0PAzVSD6apN1D7Dtk7umloJ_qIlrb3mOAHSvHdx2s1L8lXkGUWRmAVXOXPXUDFGLYh6b_HlaKT7CO82ljU7LoqsB1Kfc0yMXueNmPX-HCLbAgTlGLnKde2x8BsgPRO8DyS55BJFHvoN1M0Sn-R-0-4vBIgBYH8XJ4-keToSmXNYox7bMFKhWNy-sJBr4an4zS2l2y2EPTCWsJvROHg1ecdqiWe9tUyNqknIh-M7ljC0MQrXXcZ6YHp9NcE_UBHY5hrAtR5mZohvEeUNGKFpOftMUWvJ6hgNBvPVE-VJx7EZzwkbNPnTLyWujWaHE9u9YIq2ffKpmJIajV5_oMcCecqMTXaMx2hzQMsGnzUmJW_ox3qJgPRV2_n12iEc_Jq85kW1N040X4shE7OPUWTMFBe-r0rtcyDh07WfyJMIsVjM6_Of4Q4XwTYtc_NKROaMUGgKag3nsy199XJ6qKxZ6ZPFtQLn9t-T-fzN3np_Ln3YNr9KRoQZghJxP_j-KMt76Lp9l7n6de3bU_jFA2PkTJiiUVUaLmjVhjpDGuT-eQnDESQpngZ16cheCjmWUk4NKsopP8Pc-uhBo07n7DKRnYt-9WckNW8rscoKp-pkAds4jiHubgoMyvAmhlkjR2zkN5VMha13Vmk0NPK99E2a6QOwVn-McIikoo-3C-Sv7V1dNFldbFk32MYJs3H7grTcvC6JQT2hIyqKbyB14cM1N0PeuKmn6J5sTk6WvhDF5E9nOjMNlaVGb6rrJ5kd5mgY8VLai5fuh9Ok9bVDO27h0AaVJe_9f0hrfHTQBRenJuX6i9QaQnPS8SUtnBc7ckEW43lsak-8i85Ggpxx5HnRq0V312pKz5YkKHMWXILJMqHkJmsX_jCenDvhZphKmCHc-UyDAj8F8PaBCkFUYevXL_Z3EzxlmRxfWPzusPWyh2DMDkaeCs3XVYloJ7bhXUQiAMfMFD_vh3i4F0jLiB-YPVxgC1hQ8zSoytDNgEtTMXzYCaMECfzKG4jBvbt0N3IPK5M1UYOUvylBZ56WzPVLfFzmYQtqwS_THw9iD81YS59IT6NFTn9-jGEC9ef_Q4I3HfhK4NLXfEcIobmCMTiPdR3Z04AQSbzyNJgYsaMx7rLjrhzVo9qw7eD4wk-9mdPyozlhmVPy1iMh56H_cDfsA/https://www.amazon.com/Remote-Samsung-Smart-TV-Remote-Control-Replacement-Universal-Samsung-Crystal/dp/B0DRCS1BS5/ref=sxbs_sbv_search_btf?content-id=amzn1.sym.37132d36-da68-4ed0-8d23-842f0825e4d6%3Aamzn1.sym.37132d36-da68-4ed0-8d23-842f0825e4d6&cv_ct_cx=samsung+tv&keywords=samsung+tv&pd_rd_i=B0DRCS1BS5&pd_rd_r=c67646fb-e4d6-4fd1-9e27-a8dfb1385f0d&pd_rd_w=ChDDg&pd_rd_wg=KIim0&pf_rd_p=37132d36-da68-4ed0-8d23-842f0825e4d6&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&qid=1760356733&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-a61ee601-6e56-4862-a8a2-1d3da5a5406f#customerReviews
+                      - generic [ref=e1428] [cursor=pointer]: (22.3K)
+                  - generic [ref=e1430]: 2K+ bought in past month
+          - generic [ref=e1440]:
+            - heading "Related searches" [level=2] [ref=e1444]
+            - list [ref=e1446]:
+              - generic [ref=e1447]:
+                - link "tv" [ref=e1448] [cursor=pointer]:
+                  - /url: /s?k=tv&ref=rsl_sug_0_0&pd_rd_w=m8M2I&content-id=amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95:amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_p=2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=KIim0&pd_rd_r=c67646fb-e4d6-4fd1-9e27-a8dfb1385f0d&qid=1760356733
+                  - listitem [ref=e1449] [cursor=pointer]:
+                    - generic [ref=e1455] [cursor=pointer]: tv
+                - link "samsung tv 55 inch" [ref=e1456] [cursor=pointer]:
+                  - /url: /s?k=samsung+tv+55+inch&ref=rsl_sug_0_3&pd_rd_w=m8M2I&content-id=amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95:amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_p=2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=KIim0&pd_rd_r=c67646fb-e4d6-4fd1-9e27-a8dfb1385f0d&qid=1760356733
+                  - listitem [ref=e1457] [cursor=pointer]:
+                    - generic [ref=e1463] [cursor=pointer]: samsung tv 55 inch
+              - generic [ref=e1464]:
+                - link "samsung" [ref=e1465] [cursor=pointer]:
+                  - /url: /s?k=samsung&ref=rsl_sug_0_1&pd_rd_w=m8M2I&content-id=amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95:amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_p=2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=KIim0&pd_rd_r=c67646fb-e4d6-4fd1-9e27-a8dfb1385f0d&qid=1760356733
+                  - listitem [ref=e1466] [cursor=pointer]:
+                    - generic [ref=e1472] [cursor=pointer]: samsung
+                - link "samsung tv remote" [ref=e1473] [cursor=pointer]:
+                  - /url: /s?k=samsung+tv+remote&ref=rsl_sug_0_4&pd_rd_w=m8M2I&content-id=amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95:amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_p=2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=KIim0&pd_rd_r=c67646fb-e4d6-4fd1-9e27-a8dfb1385f0d&qid=1760356733
+                  - listitem [ref=e1474] [cursor=pointer]:
+                    - generic [ref=e1480] [cursor=pointer]: samsung tv remote
+              - generic [ref=e1481]:
+                - link "lg tv" [ref=e1482] [cursor=pointer]:
+                  - /url: /s?k=lg+tv&ref=rsl_sug_0_2&pd_rd_w=m8M2I&content-id=amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95:amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_p=2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=KIim0&pd_rd_r=c67646fb-e4d6-4fd1-9e27-a8dfb1385f0d&qid=1760356733
+                  - listitem [ref=e1483] [cursor=pointer]:
+                    - generic [ref=e1489] [cursor=pointer]: lg tv
+                - link "sony tv" [ref=e1490] [cursor=pointer]:
+                  - /url: /s?k=sony+tv&ref=rsl_sug_0_5&pd_rd_w=m8M2I&content-id=amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95:amzn1.sym.2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_p=2e97d935-d5f5-4935-88bd-cb6d2a136d95&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=KIim0&pd_rd_r=c67646fb-e4d6-4fd1-9e27-a8dfb1385f0d&qid=1760356733
+                  - listitem [ref=e1491] [cursor=pointer]:
+                    - generic [ref=e1497] [cursor=pointer]: sony tv
+          - navigation "pagination" [ref=e1500]:
+            - list [ref=e1502]:
+              - button "Previous" [disabled] [ref=e1503]:
+                - img [ref=e1504]
+                - text: Previous
+              - listitem [ref=e1506]:
+                - button "Page 1" [ref=e1508]: "1"
+              - listitem [ref=e1509]:
+                - button "Go to page 2" [ref=e1511] [cursor=pointer]: "2"
+              - listitem [ref=e1512]:
+                - button "Go to page 3" [ref=e1514] [cursor=pointer]: "3"
+              - button [disabled] [ref=e1515]:
+                - img [ref=e1516]: ...
+              - button "7" [disabled] [ref=e1518]
+              - listitem [ref=e1519]:
+                - button "Go to next page, page 2" [ref=e1521] [cursor=pointer]:
+                  - text: Next
+                  - img [ref=e1522] [cursor=pointer]
+          - generic [ref=e1526]:
+            - separator [ref=e1527]
+            - generic [ref=e1528]:
+              - heading "Brands related to your search" [ref=e1529]
+              - button "Leave feedback on Sponsored ad" [ref=e1534] [cursor=pointer]: Sponsored
+              - generic [ref=e1538]:
+                - generic [ref=e1540]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JItQBhq_7Go67BUXQN8aQ48AAAGZ3XAT1AEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCOfjCL/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPz2YceUk6Hg6-DIzoGkMXfW9LR3L6DJ5QvyAOLZEdHEep2IamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnIJKSJ_asU7cVua9HRkbnLNP2WCvxL8719cwMro784wfVsPpln11Z5KUuB8SGc_sgjQWiuaQ9J12G_tH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKhUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo5vriFc2K4fuG7GwdU_Sj0i-VRZcoQnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQREnbkp0WJ740gzzBkZGERelrZtk-Qo9e708xZeAkj9yth1OI8OFhFFfl45RnDF-eF2_ZtqGKTzLR5hMeYhlWVy_epbMNSwiOpTjeJ-xjcrKfjH56axdU8kbCiZqH6-qJVi_Db1UulVtGaWKv9P1mfI1UMjJuCsNGdFOql9bYFsLes_1XCvAIKcloITHiYil7z-h5y3M9Lxf0x1Kfc0yMVeoLFrDhzqwcwQfl2LNNuyp6exV5JdS8AWGh65zEETvN2kqdG-s-mSSsBkLJ6DnXJ4-kd7oZHnNSJxgY7QHqVhz4oZNsN_g7VGbkkCyG_fAXt5gaMPCwecfviqeyJQyNq4ZfSWX5kPBte42bgJ28KzF1oEu10BRcsNSIcB8p4Ajp2XPDVeZntyyPWOiVZY_HkbPVHuHKyfPZQoYZqCbMLO-phygMz9L-PAXxtjhvWdwQzEj-5M-E9F3CD_cNRqr0Co8Gnv5gJW6xTvjLRboYmXi6jGSbcszwrMW1t0pzWgrmm_LERubO3t8xLw-pMOQvEXgTQhMd9FVFrPCRoUeAT29tdXKKXy9CjegM643oOymxfeR0Y-uPY5BK4wwi-VkXML_N3np-M7Mf9brGxkfZyQQy-_y0YY3-rPQ82DC4d6kX236BSCIzjNAsEZWbKWvfgjhHW3m_bsbanmPpwlpkp0lZC3hLGA6Na9PpcdlDO2fFoEnir_WXndynduz-sGtq_1xcJ-i6Alvh0eLhM0ZMhbo8SNvmwaGnKxoLQOe8AGk0c_bys4ybKpq62rFReN7vqcDzDrmnpZNAOxhXoNojFwTPpjR6HHCS8qqeAL5gM-RTbjY14dr2vYcXKOlvth4sz0AWtRHC7sD-tbuA0fmIorOlqJxXM2Kff8IOj5umxxdodGMFLWv4loiVPWN4_pRnNvtaSd2rsum7ldXRDzLF_m6hyps3MkcW7jisoMGiWg5My9u67TaW4AkwymqTCIfmMfIZklhTtC6kaSBW5LGc1CV5Vug19YX3SiptWypyTJm95_GXqx9wWxhTOjT58SctVvaMdAoXPBnpkgn16CG7pe817UoJpjjTP1pPpp7Q6scj5ZJXhEDaP0v1G86FInS_ncBKlBxDsygYCWVDDzyd3UxR4mvwsidfukb4mIkLPa5HNZrERH4SpBxvKUHrlq-EAM9nS0oIEANUD3jHRj37PXnb1rXskNXsEX3FqV5bLkjbIXjy66_Z4GCfykTfGd2I5CaI3onVSYG/https://www.amazon.com/stores/page/12EC7FED-577D-4A14-9E69-14ADC91471F5/?_encoding=UTF8&store_ref=SB_A09035401A487I0EUET9T-A03930882JZC66BYGI3ZY&pd_rd_plhdr=t&aaxitk=1fb2d459ceb614c10ed65c39e2a1385b&hsa_cr_id=0&lp_asins=B0DYWD1ZB1%2CB0F9LRX1LY%2CB0DYRLTZXL&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                      - generic:
+                        - link:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JItQBhq_7Go67BUXQN8aQ48AAAGZ3XAT1AEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCOfjCL/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPz2YceUk6Hg6-DIzoGkMXfW9LR3L6DJ5QvyAOLZEdHEep2IamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnIJKSJ_asU7cVua9HRkbnLNP2WCvxL8719cwMro784wfVsPpln11Z5KUuB8SGc_sgjQWiuaQ9J12G_tH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKhUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo5vriFc2K4fuG7GwdU_Sj0i-VRZcoQnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQREnbkp0WJ740gzzBkZGERelrZtk-Qo9e708xZeAkj9yth1OI8OFhFFfl45RnDF-eF2_ZtqGKTzLR5hMeYhlWVy_epbMNSwiOpTjeJ-xjcrKfjH56axdU8kbCiZqH6-qJVi_Db1UulVtGaWKv9P1mfI1UMjJuCsNGdFOql9bYFsLes_1XCvAIKcloITHiYil7z-h5y3M9Lxf0x1Kfc0yMVeoLFrDhzqwcwQfl2LNNuyp6exV5JdS8AWGh65zEETvN2kqdG-s-mSSsBkLJ6DnXJ4-kd7oZHnNSJxgY7QHqVhz4oZNsN_g7VGbkkCyG_fAXt5gaMPCwecfviqeyJQyNq4ZfSWX5kPBte42bgJ28KzF1oEu10BRcsNSIcB8p4Ajp2XPDVeZntyyPWOiVZY_HkbPVHuHKyfPZQoYZqCbMLO-phygMz9L-PAXxtjhvWdwQzEj-5M-E9F3CD_cNRqr0Co8Gnv5gJW6xTvjLRboYmXi6jGSbcszwrMW1t0pzWgrmm_LERubO3t8xLw-pMOQvEXgTQhMd9FVFrPCRoUeAT29tdXKKXy9CjegM643oOymxfeR0Y-uPY5BK4wwi-VkXML_N3np-M7Mf9brGxkfZyQQy-_y0YY3-rPQ82DC4d6kX236BSCIzjNAsEZWbKWvfgjhHW3m_bsbanmPpwlpkp0lZC3hLGA6Na9PpcdlDO2fFoEnir_WXndynduz-sGtq_1xcJ-i6Alvh0eLhM0ZMhbo8SNvmwaGnKxoLQOe8AGk0c_bys4ybKpq62rFReN7vqcDzDrmnpZNAOxhXoNojFwTPpjR6HHCS8qqeAL5gM-RTbjY14dr2vYcXKOlvth4sz0AWtRHC7sD-tbuA0fmIorOlqJxXM2Kff8IOj5umxxdodGMFLWv4loiVPWN4_pRnNvtaSd2rsum7ldXRDzLF_m6hyps3MkcW7jisoMGiWg5My9u67TaW4AkwymqTCIfmMfIZklhTtC6kaSBW5LGc1CV5Vug19YX3SiptWypyTJm95_GXqx9wWxhTOjT58SctVvaMdAoXPBnpkgn16CG7pe817UoJpjjTP1pPpp7Q6scj5ZJXhEDaP0v1G86FInS_ncBKlBxDsygYCWVDDzyd3UxR4mvwsidfukb4mIkLPa5HNZrERH4SpBxvKUHrlq-EAM9nS0oIEANUD3jHRj37PXnb1rXskNXsEX3FqV5bLkjbIXjy66_Z4GCfykTfGd2I5CaI3onVSYG/https://www.amazon.com/stores/page/12EC7FED-577D-4A14-9E69-14ADC91471F5/?_encoding=UTF8&store_ref=SB_A09035401A487I0EUET9T-A03930882JZC66BYGI3ZY&pd_rd_plhdr=t&aaxitk=1fb2d459ceb614c10ed65c39e2a1385b&hsa_cr_id=0&lp_asins=B0DYWD1ZB1%2CB0F9LRX1LY%2CB0DYRLTZXL&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_ls&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                      - generic [ref=e1542]:
+                        - generic [ref=e1543]:
+                          - link [ref=e1544] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JItQBhq_7Go67BUXQN8aQ48AAAGZ3XAT1AEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCOfjCL/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPz2YceUk6Hg6-DIzoGkMXfW9LR3L6DJ5QvyAOLZEdHEep2IamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnIJKSJ_asU7cVua9HRkbnLNP2WCvxL8719cwMro784wfVsPpln11Z5KUuB8SGc_sgjQWiuaQ9J12G_tH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKhUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo5vriFc2K4fuG7GwdU_Sj0i-VRZcoQnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQREnbkp0WJ740gzzBkZGERelrZtk-Qo9e708xZeAkj9yth1OI8OFhFFfl45RnDF-eF2_ZtqGKTzLR5hMeYhlWVy_epbMNSwiOpTjeJ-xjcrKfjH56axdU8kbCiZqH6-qJVi_Db1UulVtGaWKv9P1mfI1UMjJuCsNGdFOql9bYFsLes_1XCvAIKcloITHiYil7z-h5y3M9Lxf0x1Kfc0yMVeoLFrDhzqwcwQfl2LNNuyp6exV5JdS8AWGh65zEETvN2kqdG-s-mSSsBkLJ6DnXJ4-kd7oZHnNSJxgY7QHqVhz4oZNsN_g7VGbkkCyG_fAXt5gaMPCwecfviqeyJQyNq4ZfSWX5kPBte42bgJ28KzF1oEu10BRcsNSIcB8p4Ajp2XPDVeZntyyPWOiVZY_HkbPVHuHKyfPZQoYZqCbMLO-phygMz9L-PAXxtjhvWdwQzEj-5M-E9F3CD_cNRqr0Co8Gnv5gJW6xTvjLRboYmXi6jGSbcszwrMW1t0pzWgrmm_LERubO3t8xLw-pMOQvEXgTQhMd9FVFrPCRoUeAT29tdXKKXy9CjegM643oOymxfeR0Y-uPY5BK4wwi-VkXML_N3np-M7Mf9brGxkfZyQQy-_y0YY3-rPQ82DC4d6kX236BSCIzjNAsEZWbKWvfgjhHW3m_bsbanmPpwlpkp0lZC3hLGA6Na9PpcdlDO2fFoEnir_WXndynduz-sGtq_1xcJ-i6Alvh0eLhM0ZMhbo8SNvmwaGnKxoLQOe8AGk0c_bys4ybKpq62rFReN7vqcDzDrmnpZNAOxhXoNojFwTPpjR6HHCS8qqeAL5gM-RTbjY14dr2vYcXKOlvth4sz0AWtRHC7sD-tbuA0fmIorOlqJxXM2Kff8IOj5umxxdodGMFLWv4loiVPWN4_pRnNvtaSd2rsum7ldXRDzLF_m6hyps3MkcW7jisoMGiWg5My9u67TaW4AkwymqTCIfmMfIZklhTtC6kaSBW5LGc1CV5Vug19YX3SiptWypyTJm95_GXqx9wWxhTOjT58SctVvaMdAoXPBnpkgn16CG7pe817UoJpjjTP1pPpp7Q6scj5ZJXhEDaP0v1G86FInS_ncBKlBxDsygYCWVDDzyd3UxR4mvwsidfukb4mIkLPa5HNZrERH4SpBxvKUHrlq-EAM9nS0oIEANUD3jHRj37PXnb1rXskNXsEX3FqV5bLkjbIXjy66_Z4GCfykTfGd2I5CaI3onVSYG/https://www.amazon.com/stores/page/12EC7FED-577D-4A14-9E69-14ADC91471F5/?_encoding=UTF8&store_ref=SB_A09035401A487I0EUET9T-A03930882JZC66BYGI3ZY&pd_rd_plhdr=t&aaxitk=1fb2d459ceb614c10ed65c39e2a1385b&hsa_cr_id=0&lp_asins=B0DYWD1ZB1%2CB0F9LRX1LY%2CB0DYRLTZXL&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                          - link:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JItQBhq_7Go67BUXQN8aQ48AAAGZ3XAT1AEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCOfjCL/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPz2YceUk6Hg6-DIzoGkMXfW9LR3L6DJ5QvyAOLZEdHEep2IamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnIJKSJ_asU7cVua9HRkbnLNP2WCvxL8719cwMro784wfVsPpln11Z5KUuB8SGc_sgjQWiuaQ9J12G_tH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKhUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo5vriFc2K4fuG7GwdU_Sj0i-VRZcoQnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQREnbkp0WJ740gzzBkZGERelrZtk-Qo9e708xZeAkj9yth1OI8OFhFFfl45RnDF-eF2_ZtqGKTzLR5hMeYhlWVy_epbMNSwiOpTjeJ-xjcrKfjH56axdU8kbCiZqH6-qJVi_Db1UulVtGaWKv9P1mfI1UMjJuCsNGdFOql9bYFsLes_1XCvAIKcloITHiYil7z-h5y3M9Lxf0x1Kfc0yMVeoLFrDhzqwcwQfl2LNNuyp6exV5JdS8AWGh65zEETvN2kqdG-s-mSSsBkLJ6DnXJ4-kd7oZHnNSJxgY7QHqVhz4oZNsN_g7VGbkkCyG_fAXt5gaMPCwecfviqeyJQyNq4ZfSWX5kPBte42bgJ28KzF1oEu10BRcsNSIcB8p4Ajp2XPDVeZntyyPWOiVZY_HkbPVHuHKyfPZQoYZqCbMLO-phygMz9L-PAXxtjhvWdwQzEj-5M-E9F3CD_cNRqr0Co8Gnv5gJW6xTvjLRboYmXi6jGSbcszwrMW1t0pzWgrmm_LERubO3t8xLw-pMOQvEXgTQhMd9FVFrPCRoUeAT29tdXKKXy9CjegM643oOymxfeR0Y-uPY5BK4wwi-VkXML_N3np-M7Mf9brGxkfZyQQy-_y0YY3-rPQ82DC4d6kX236BSCIzjNAsEZWbKWvfgjhHW3m_bsbanmPpwlpkp0lZC3hLGA6Na9PpcdlDO2fFoEnir_WXndynduz-sGtq_1xcJ-i6Alvh0eLhM0ZMhbo8SNvmwaGnKxoLQOe8AGk0c_bys4ybKpq62rFReN7vqcDzDrmnpZNAOxhXoNojFwTPpjR6HHCS8qqeAL5gM-RTbjY14dr2vYcXKOlvth4sz0AWtRHC7sD-tbuA0fmIorOlqJxXM2Kff8IOj5umxxdodGMFLWv4loiVPWN4_pRnNvtaSd2rsum7ldXRDzLF_m6hyps3MkcW7jisoMGiWg5My9u67TaW4AkwymqTCIfmMfIZklhTtC6kaSBW5LGc1CV5Vug19YX3SiptWypyTJm95_GXqx9wWxhTOjT58SctVvaMdAoXPBnpkgn16CG7pe817UoJpjjTP1pPpp7Q6scj5ZJXhEDaP0v1G86FInS_ncBKlBxDsygYCWVDDzyd3UxR4mvwsidfukb4mIkLPa5HNZrERH4SpBxvKUHrlq-EAM9nS0oIEANUD3jHRj37PXnb1rXskNXsEX3FqV5bLkjbIXjy66_Z4GCfykTfGd2I5CaI3onVSYG/https://www.amazon.com/stores/page/12EC7FED-577D-4A14-9E69-14ADC91471F5/?_encoding=UTF8&store_ref=SB_A09035401A487I0EUET9T-A03930882JZC66BYGI3ZY&pd_rd_plhdr=t&aaxitk=1fb2d459ceb614c10ed65c39e2a1385b&hsa_cr_id=0&lp_asins=B0DYWD1ZB1%2CB0F9LRX1LY%2CB0DYRLTZXL&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_logo&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                        - generic [ref=e1545]:
+                          - link [ref=e1546] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JItQBhq_7Go67BUXQN8aQ48AAAGZ3XAT1AEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCOfjCL/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPz2YceUk6Hg6-DIzoGkMXfW9LR3L6DJ5QvyAOLZEdHEep2IamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnIJKSJ_asU7cVua9HRkbnLNP2WCvxL8719cwMro784wfVsPpln11Z5KUuB8SGc_sgjQWiuaQ9J12G_tH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKhUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo5vriFc2K4fuG7GwdU_Sj0i-VRZcoQnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQREnbkp0WJ740gzzBkZGERelrZtk-Qo9e708xZeAkj9yth1OI8OFhFFfl45RnDF-eF2_ZtqGKTzLR5hMeYhlWVy_epbMNSwiOpTjeJ-xjcrKfjH56axdU8kbCiZqH6-qJVi_Db1UulVtGaWKv9P1mfI1UMjJuCsNGdFOql9bYFsLes_1XCvAIKcloITHiYil7z-h5y3M9Lxf0x1Kfc0yMVeoLFrDhzqwcwQfl2LNNuyp6exV5JdS8AWGh65zEETvN2kqdG-s-mSSsBkLJ6DnXJ4-kd7oZHnNSJxgY7QHqVhz4oZNsN_g7VGbkkCyG_fAXt5gaMPCwecfviqeyJQyNq4ZfSWX5kPBte42bgJ28KzF1oEu10BRcsNSIcB8p4Ajp2XPDVeZntyyPWOiVZY_HkbPVHuHKyfPZQoYZqCbMLO-phygMz9L-PAXxtjhvWdwQzEj-5M-E9F3CD_cNRqr0Co8Gnv5gJW6xTvjLRboYmXi6jGSbcszwrMW1t0pzWgrmm_LERubO3t8xLw-pMOQvEXgTQhMd9FVFrPCRoUeAT29tdXKKXy9CjegM643oOymxfeR0Y-uPY5BK4wwi-VkXML_N3np-M7Mf9brGxkfZyQQy-_y0YY3-rPQ82DC4d6kX236BSCIzjNAsEZWbKWvfgjhHW3m_bsbanmPpwlpkp0lZC3hLGA6Na9PpcdlDO2fFoEnir_WXndynduz-sGtq_1xcJ-i6Alvh0eLhM0ZMhbo8SNvmwaGnKxoLQOe8AGk0c_bys4ybKpq62rFReN7vqcDzDrmnpZNAOxhXoNojFwTPpjR6HHCS8qqeAL5gM-RTbjY14dr2vYcXKOlvth4sz0AWtRHC7sD-tbuA0fmIorOlqJxXM2Kff8IOj5umxxdodGMFLWv4loiVPWN4_pRnNvtaSd2rsum7ldXRDzLF_m6hyps3MkcW7jisoMGiWg5My9u67TaW4AkwymqTCIfmMfIZklhTtC6kaSBW5LGc1CV5Vug19YX3SiptWypyTJm95_GXqx9wWxhTOjT58SctVvaMdAoXPBnpkgn16CG7pe817UoJpjjTP1pPpp7Q6scj5ZJXhEDaP0v1G86FInS_ncBKlBxDsygYCWVDDzyd3UxR4mvwsidfukb4mIkLPa5HNZrERH4SpBxvKUHrlq-EAM9nS0oIEANUD3jHRj37PXnb1rXskNXsEX3FqV5bLkjbIXjy66_Z4GCfykTfGd2I5CaI3onVSYG/https://www.amazon.com/stores/page/12EC7FED-577D-4A14-9E69-14ADC91471F5/?_encoding=UTF8&store_ref=SB_A09035401A487I0EUET9T-A03930882JZC66BYGI3ZY&pd_rd_plhdr=t&aaxitk=1fb2d459ceb614c10ed65c39e2a1385b&hsa_cr_id=0&lp_asins=B0DYWD1ZB1%2CB0F9LRX1LY%2CB0DYRLTZXL&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_bkgd&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                          - link "Your Perfect TV for the Game" [ref=e1547] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JItQBhq_7Go67BUXQN8aQ48AAAGZ3XAT1AEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCOfjCL/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPz2YceUk6Hg6-DIzoGkMXfW9LR3L6DJ5QvyAOLZEdHEep2IamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnIJKSJ_asU7cVua9HRkbnLNP2WCvxL8719cwMro784wfVsPpln11Z5KUuB8SGc_sgjQWiuaQ9J12G_tH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKhUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo5vriFc2K4fuG7GwdU_Sj0i-VRZcoQnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQREnbkp0WJ740gzzBkZGERelrZtk-Qo9e708xZeAkj9yth1OI8OFhFFfl45RnDF-eF2_ZtqGKTzLR5hMeYhlWVy_epbMNSwiOpTjeJ-xjcrKfjH56axdU8kbCiZqH6-qJVi_Db1UulVtGaWKv9P1mfI1UMjJuCsNGdFOql9bYFsLes_1XCvAIKcloITHiYil7z-h5y3M9Lxf0x1Kfc0yMVeoLFrDhzqwcwQfl2LNNuyp6exV5JdS8AWGh65zEETvN2kqdG-s-mSSsBkLJ6DnXJ4-kd7oZHnNSJxgY7QHqVhz4oZNsN_g7VGbkkCyG_fAXt5gaMPCwecfviqeyJQyNq4ZfSWX5kPBte42bgJ28KzF1oEu10BRcsNSIcB8p4Ajp2XPDVeZntyyPWOiVZY_HkbPVHuHKyfPZQoYZqCbMLO-phygMz9L-PAXxtjhvWdwQzEj-5M-E9F3CD_cNRqr0Co8Gnv5gJW6xTvjLRboYmXi6jGSbcszwrMW1t0pzWgrmm_LERubO3t8xLw-pMOQvEXgTQhMd9FVFrPCRoUeAT29tdXKKXy9CjegM643oOymxfeR0Y-uPY5BK4wwi-VkXML_N3np-M7Mf9brGxkfZyQQy-_y0YY3-rPQ82DC4d6kX236BSCIzjNAsEZWbKWvfgjhHW3m_bsbanmPpwlpkp0lZC3hLGA6Na9PpcdlDO2fFoEnir_WXndynduz-sGtq_1xcJ-i6Alvh0eLhM0ZMhbo8SNvmwaGnKxoLQOe8AGk0c_bys4ybKpq62rFReN7vqcDzDrmnpZNAOxhXoNojFwTPpjR6HHCS8qqeAL5gM-RTbjY14dr2vYcXKOlvth4sz0AWtRHC7sD-tbuA0fmIorOlqJxXM2Kff8IOj5umxxdodGMFLWv4loiVPWN4_pRnNvtaSd2rsum7ldXRDzLF_m6hyps3MkcW7jisoMGiWg5My9u67TaW4AkwymqTCIfmMfIZklhTtC6kaSBW5LGc1CV5Vug19YX3SiptWypyTJm95_GXqx9wWxhTOjT58SctVvaMdAoXPBnpkgn16CG7pe817UoJpjjTP1pPpp7Q6scj5ZJXhEDaP0v1G86FInS_ncBKlBxDsygYCWVDDzyd3UxR4mvwsidfukb4mIkLPa5HNZrERH4SpBxvKUHrlq-EAM9nS0oIEANUD3jHRj37PXnb1rXskNXsEX3FqV5bLkjbIXjy66_Z4GCfykTfGd2I5CaI3onVSYG/https://www.amazon.com/stores/page/12EC7FED-577D-4A14-9E69-14ADC91471F5/?_encoding=UTF8&store_ref=SB_A09035401A487I0EUET9T-A03930882JZC66BYGI3ZY&pd_rd_plhdr=t&aaxitk=1fb2d459ceb614c10ed65c39e2a1385b&hsa_cr_id=0&lp_asins=B0DYWD1ZB1%2CB0F9LRX1LY%2CB0DYRLTZXL&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb0_hl&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                            - generic [ref=e1549] [cursor=pointer]:
+                              - generic [ref=e1550] [cursor=pointer]: Your Perfect TV for the Game
+                              - generic [ref=e1551] [cursor=pointer]: Your Perfect TV for the Game
+                - generic [ref=e1553]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKocZkhs0CiyzPLMjH8qyKsAAAGZ3XAT1QEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICA_zVBd/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunP0WYceVFjJySqOdjKMGUpQxFqWn6vDZxdpCAOLZEdHEepyoamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnKJ4r_zc0-3OxsY_Xkuov_KdmSVPlI57x9XT0io784wfVsPpln11Z5KUuB8SGc8sghb0rgajFNnmCBnn8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKgUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4iIm-c2GCSdmdQj9C_S78m_1vYJRBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALuxr6Rv4dSdhBGsuY3PGH_S1iC340MzvMtyr4oi51PDcLf0BHdA7UszmJlAecZen7uIy6kPjjxTCkW7pyE8iPU5nQyU2ySSR6NsM9fEt_QGV7UIj74xHIYkIBLwmY9LVW_hMTaoQkxZeDzChAtQtjCdSCqglE3ZNCjyt7VEWscLyRaRHIWNlYH_RYTUmwcJDLNjMNJpe4VKKMgtfZYSj-x4JQUOQiHiF9EOy-Cn28IvRl_HxvN7-dlsjptfEiYfLdy2oNGdFBgFgBcXUnddngKGXcG7ZS6b_IjZGu1g2d5EnQ8rwAtC9ges4vJ0SFPGLD_DqLfHcflnb8Tviy-cl_uqlX9hWWzpZJBHHfDXlrQnGoomGC1xImCpn7QoATlN-0XkL3fZhnbrA290wCzJFeiaS_4DqLknmaE_TDTsZvQ_7k2doN_2Kew6YoHpQFeR-M7R36j8wwXAIa-ZDAzt4UxydFYv5ROO5Rnp8azF-qC2KduOacLiO3VadqMhruCX2IWCXFZUcZXNKlb6STmBOLMn5r9PMm3M7xvWdlaBB4wJNFGdMQCD_cNhKr0Cs4OUr_uru0oGb4JgPREm_n1w6KR_Yc98R55O0E62Ual2vEO0GxO3t45r0EwOm5vE7eHxt5VZtYHbCCRtsSHj28rtb2B2CZMDWoPK5CvNamxeuD6JS9Z787L8QI6uV0RMLBb0PS3ZTaSc7-LnwyfB9gz-Pi46Mr0sfh42D66cenX3H6BSCIzjN5q1ZHQrW9Q3L9RWqQ3LwxVVjXswxXzaZVfDvbRnciDPF1hf8RSvCKLcMlsq_KRlkY48OJ-q6grcdLb5-2n0NUhziHkacwKizo-T5u6hqBp910Mzme5F-LtMuD9OUTbrJ72nrGRf8mubg1zjqMmrBNA6pgcoRe2V4INtLE_HXXQsqcKinUqYiVJsKE4oMp3vcIQ_ukkOp4sy10Sv57LYoDpqjNHX_fCYKmloF3cM6gfZlcUSRSqiZWrPf6Dpu3j0IkV_2-8_oUt9jtLiF2kJSiwCxLRDzYFu-6yndb0_QfdrjIrIQLkS4CCjdx1KrJS64V0wWpTxhvqMW7EEkLFpKXyZqBbPiTDE_yieh6F2uaaeQyISTXQrjuAjdTElJzoFlIEopoOB9Dkxi_rbCacfqOeuuyeA3v_EUdBA2WEQHLQIxAeYM4Bv5D08AIdwFPP7Zy1H5-X5KR5XwcaVJ4eIPxM3CWGyHgP3JvBYKhnN_VI6cOkQ4MDfyvR8ZqEzrYbrdz2NRnjmiSbDQqnykzY1EeUyzjGDnd6TSVVqq0yDgyn33gOqAXeawhI0CBdwq7YZo5C3k3VgUAi6OvT7_yYf-uw8ETIR3P8z9cr-M-pVWw8fXE/https://www.amazon.com/stores/page/C9A6365D-7476-40FA-BCA4-A5897C60B894/?_encoding=UTF8&store_ref=SB_A02614751NJ3V4TNXILLM-A08461493HXLWVO9QCTDS&pd_rd_plhdr=t&aaxitk=ac388e3c4701c15987363779b993669e&hsa_cr_id=0&lp_asins=B0DSR9CHB1&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                      - generic:
+                        - link:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKocZkhs0CiyzPLMjH8qyKsAAAGZ3XAT1QEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICA_zVBd/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunP0WYceVFjJySqOdjKMGUpQxFqWn6vDZxdpCAOLZEdHEepyoamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnKJ4r_zc0-3OxsY_Xkuov_KdmSVPlI57x9XT0io784wfVsPpln11Z5KUuB8SGc8sghb0rgajFNnmCBnn8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKgUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4iIm-c2GCSdmdQj9C_S78m_1vYJRBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALuxr6Rv4dSdhBGsuY3PGH_S1iC340MzvMtyr4oi51PDcLf0BHdA7UszmJlAecZen7uIy6kPjjxTCkW7pyE8iPU5nQyU2ySSR6NsM9fEt_QGV7UIj74xHIYkIBLwmY9LVW_hMTaoQkxZeDzChAtQtjCdSCqglE3ZNCjyt7VEWscLyRaRHIWNlYH_RYTUmwcJDLNjMNJpe4VKKMgtfZYSj-x4JQUOQiHiF9EOy-Cn28IvRl_HxvN7-dlsjptfEiYfLdy2oNGdFBgFgBcXUnddngKGXcG7ZS6b_IjZGu1g2d5EnQ8rwAtC9ges4vJ0SFPGLD_DqLfHcflnb8Tviy-cl_uqlX9hWWzpZJBHHfDXlrQnGoomGC1xImCpn7QoATlN-0XkL3fZhnbrA290wCzJFeiaS_4DqLknmaE_TDTsZvQ_7k2doN_2Kew6YoHpQFeR-M7R36j8wwXAIa-ZDAzt4UxydFYv5ROO5Rnp8azF-qC2KduOacLiO3VadqMhruCX2IWCXFZUcZXNKlb6STmBOLMn5r9PMm3M7xvWdlaBB4wJNFGdMQCD_cNhKr0Cs4OUr_uru0oGb4JgPREm_n1w6KR_Yc98R55O0E62Ual2vEO0GxO3t45r0EwOm5vE7eHxt5VZtYHbCCRtsSHj28rtb2B2CZMDWoPK5CvNamxeuD6JS9Z787L8QI6uV0RMLBb0PS3ZTaSc7-LnwyfB9gz-Pi46Mr0sfh42D66cenX3H6BSCIzjN5q1ZHQrW9Q3L9RWqQ3LwxVVjXswxXzaZVfDvbRnciDPF1hf8RSvCKLcMlsq_KRlkY48OJ-q6grcdLb5-2n0NUhziHkacwKizo-T5u6hqBp910Mzme5F-LtMuD9OUTbrJ72nrGRf8mubg1zjqMmrBNA6pgcoRe2V4INtLE_HXXQsqcKinUqYiVJsKE4oMp3vcIQ_ukkOp4sy10Sv57LYoDpqjNHX_fCYKmloF3cM6gfZlcUSRSqiZWrPf6Dpu3j0IkV_2-8_oUt9jtLiF2kJSiwCxLRDzYFu-6yndb0_QfdrjIrIQLkS4CCjdx1KrJS64V0wWpTxhvqMW7EEkLFpKXyZqBbPiTDE_yieh6F2uaaeQyISTXQrjuAjdTElJzoFlIEopoOB9Dkxi_rbCacfqOeuuyeA3v_EUdBA2WEQHLQIxAeYM4Bv5D08AIdwFPP7Zy1H5-X5KR5XwcaVJ4eIPxM3CWGyHgP3JvBYKhnN_VI6cOkQ4MDfyvR8ZqEzrYbrdz2NRnjmiSbDQqnykzY1EeUyzjGDnd6TSVVqq0yDgyn33gOqAXeawhI0CBdwq7YZo5C3k3VgUAi6OvT7_yYf-uw8ETIR3P8z9cr-M-pVWw8fXE/https://www.amazon.com/stores/page/C9A6365D-7476-40FA-BCA4-A5897C60B894/?_encoding=UTF8&store_ref=SB_A02614751NJ3V4TNXILLM-A08461493HXLWVO9QCTDS&pd_rd_plhdr=t&aaxitk=ac388e3c4701c15987363779b993669e&hsa_cr_id=0&lp_asins=B0DSR9CHB1&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_ls&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                      - generic [ref=e1555]:
+                        - generic [ref=e1556]:
+                          - link [ref=e1557] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKocZkhs0CiyzPLMjH8qyKsAAAGZ3XAT1QEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICA_zVBd/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunP0WYceVFjJySqOdjKMGUpQxFqWn6vDZxdpCAOLZEdHEepyoamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnKJ4r_zc0-3OxsY_Xkuov_KdmSVPlI57x9XT0io784wfVsPpln11Z5KUuB8SGc8sghb0rgajFNnmCBnn8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKgUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4iIm-c2GCSdmdQj9C_S78m_1vYJRBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALuxr6Rv4dSdhBGsuY3PGH_S1iC340MzvMtyr4oi51PDcLf0BHdA7UszmJlAecZen7uIy6kPjjxTCkW7pyE8iPU5nQyU2ySSR6NsM9fEt_QGV7UIj74xHIYkIBLwmY9LVW_hMTaoQkxZeDzChAtQtjCdSCqglE3ZNCjyt7VEWscLyRaRHIWNlYH_RYTUmwcJDLNjMNJpe4VKKMgtfZYSj-x4JQUOQiHiF9EOy-Cn28IvRl_HxvN7-dlsjptfEiYfLdy2oNGdFBgFgBcXUnddngKGXcG7ZS6b_IjZGu1g2d5EnQ8rwAtC9ges4vJ0SFPGLD_DqLfHcflnb8Tviy-cl_uqlX9hWWzpZJBHHfDXlrQnGoomGC1xImCpn7QoATlN-0XkL3fZhnbrA290wCzJFeiaS_4DqLknmaE_TDTsZvQ_7k2doN_2Kew6YoHpQFeR-M7R36j8wwXAIa-ZDAzt4UxydFYv5ROO5Rnp8azF-qC2KduOacLiO3VadqMhruCX2IWCXFZUcZXNKlb6STmBOLMn5r9PMm3M7xvWdlaBB4wJNFGdMQCD_cNhKr0Cs4OUr_uru0oGb4JgPREm_n1w6KR_Yc98R55O0E62Ual2vEO0GxO3t45r0EwOm5vE7eHxt5VZtYHbCCRtsSHj28rtb2B2CZMDWoPK5CvNamxeuD6JS9Z787L8QI6uV0RMLBb0PS3ZTaSc7-LnwyfB9gz-Pi46Mr0sfh42D66cenX3H6BSCIzjN5q1ZHQrW9Q3L9RWqQ3LwxVVjXswxXzaZVfDvbRnciDPF1hf8RSvCKLcMlsq_KRlkY48OJ-q6grcdLb5-2n0NUhziHkacwKizo-T5u6hqBp910Mzme5F-LtMuD9OUTbrJ72nrGRf8mubg1zjqMmrBNA6pgcoRe2V4INtLE_HXXQsqcKinUqYiVJsKE4oMp3vcIQ_ukkOp4sy10Sv57LYoDpqjNHX_fCYKmloF3cM6gfZlcUSRSqiZWrPf6Dpu3j0IkV_2-8_oUt9jtLiF2kJSiwCxLRDzYFu-6yndb0_QfdrjIrIQLkS4CCjdx1KrJS64V0wWpTxhvqMW7EEkLFpKXyZqBbPiTDE_yieh6F2uaaeQyISTXQrjuAjdTElJzoFlIEopoOB9Dkxi_rbCacfqOeuuyeA3v_EUdBA2WEQHLQIxAeYM4Bv5D08AIdwFPP7Zy1H5-X5KR5XwcaVJ4eIPxM3CWGyHgP3JvBYKhnN_VI6cOkQ4MDfyvR8ZqEzrYbrdz2NRnjmiSbDQqnykzY1EeUyzjGDnd6TSVVqq0yDgyn33gOqAXeawhI0CBdwq7YZo5C3k3VgUAi6OvT7_yYf-uw8ETIR3P8z9cr-M-pVWw8fXE/https://www.amazon.com/stores/page/C9A6365D-7476-40FA-BCA4-A5897C60B894/?_encoding=UTF8&store_ref=SB_A02614751NJ3V4TNXILLM-A08461493HXLWVO9QCTDS&pd_rd_plhdr=t&aaxitk=ac388e3c4701c15987363779b993669e&hsa_cr_id=0&lp_asins=B0DSR9CHB1&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                          - link:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKocZkhs0CiyzPLMjH8qyKsAAAGZ3XAT1QEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICA_zVBd/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunP0WYceVFjJySqOdjKMGUpQxFqWn6vDZxdpCAOLZEdHEepyoamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnKJ4r_zc0-3OxsY_Xkuov_KdmSVPlI57x9XT0io784wfVsPpln11Z5KUuB8SGc8sghb0rgajFNnmCBnn8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKgUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4iIm-c2GCSdmdQj9C_S78m_1vYJRBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALuxr6Rv4dSdhBGsuY3PGH_S1iC340MzvMtyr4oi51PDcLf0BHdA7UszmJlAecZen7uIy6kPjjxTCkW7pyE8iPU5nQyU2ySSR6NsM9fEt_QGV7UIj74xHIYkIBLwmY9LVW_hMTaoQkxZeDzChAtQtjCdSCqglE3ZNCjyt7VEWscLyRaRHIWNlYH_RYTUmwcJDLNjMNJpe4VKKMgtfZYSj-x4JQUOQiHiF9EOy-Cn28IvRl_HxvN7-dlsjptfEiYfLdy2oNGdFBgFgBcXUnddngKGXcG7ZS6b_IjZGu1g2d5EnQ8rwAtC9ges4vJ0SFPGLD_DqLfHcflnb8Tviy-cl_uqlX9hWWzpZJBHHfDXlrQnGoomGC1xImCpn7QoATlN-0XkL3fZhnbrA290wCzJFeiaS_4DqLknmaE_TDTsZvQ_7k2doN_2Kew6YoHpQFeR-M7R36j8wwXAIa-ZDAzt4UxydFYv5ROO5Rnp8azF-qC2KduOacLiO3VadqMhruCX2IWCXFZUcZXNKlb6STmBOLMn5r9PMm3M7xvWdlaBB4wJNFGdMQCD_cNhKr0Cs4OUr_uru0oGb4JgPREm_n1w6KR_Yc98R55O0E62Ual2vEO0GxO3t45r0EwOm5vE7eHxt5VZtYHbCCRtsSHj28rtb2B2CZMDWoPK5CvNamxeuD6JS9Z787L8QI6uV0RMLBb0PS3ZTaSc7-LnwyfB9gz-Pi46Mr0sfh42D66cenX3H6BSCIzjN5q1ZHQrW9Q3L9RWqQ3LwxVVjXswxXzaZVfDvbRnciDPF1hf8RSvCKLcMlsq_KRlkY48OJ-q6grcdLb5-2n0NUhziHkacwKizo-T5u6hqBp910Mzme5F-LtMuD9OUTbrJ72nrGRf8mubg1zjqMmrBNA6pgcoRe2V4INtLE_HXXQsqcKinUqYiVJsKE4oMp3vcIQ_ukkOp4sy10Sv57LYoDpqjNHX_fCYKmloF3cM6gfZlcUSRSqiZWrPf6Dpu3j0IkV_2-8_oUt9jtLiF2kJSiwCxLRDzYFu-6yndb0_QfdrjIrIQLkS4CCjdx1KrJS64V0wWpTxhvqMW7EEkLFpKXyZqBbPiTDE_yieh6F2uaaeQyISTXQrjuAjdTElJzoFlIEopoOB9Dkxi_rbCacfqOeuuyeA3v_EUdBA2WEQHLQIxAeYM4Bv5D08AIdwFPP7Zy1H5-X5KR5XwcaVJ4eIPxM3CWGyHgP3JvBYKhnN_VI6cOkQ4MDfyvR8ZqEzrYbrdz2NRnjmiSbDQqnykzY1EeUyzjGDnd6TSVVqq0yDgyn33gOqAXeawhI0CBdwq7YZo5C3k3VgUAi6OvT7_yYf-uw8ETIR3P8z9cr-M-pVWw8fXE/https://www.amazon.com/stores/page/C9A6365D-7476-40FA-BCA4-A5897C60B894/?_encoding=UTF8&store_ref=SB_A02614751NJ3V4TNXILLM-A08461493HXLWVO9QCTDS&pd_rd_plhdr=t&aaxitk=ac388e3c4701c15987363779b993669e&hsa_cr_id=0&lp_asins=B0DSR9CHB1&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_logo&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                        - generic [ref=e1558]:
+                          - link [ref=e1559] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKocZkhs0CiyzPLMjH8qyKsAAAGZ3XAT1QEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICA_zVBd/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunP0WYceVFjJySqOdjKMGUpQxFqWn6vDZxdpCAOLZEdHEepyoamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnKJ4r_zc0-3OxsY_Xkuov_KdmSVPlI57x9XT0io784wfVsPpln11Z5KUuB8SGc8sghb0rgajFNnmCBnn8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKgUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4iIm-c2GCSdmdQj9C_S78m_1vYJRBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALuxr6Rv4dSdhBGsuY3PGH_S1iC340MzvMtyr4oi51PDcLf0BHdA7UszmJlAecZen7uIy6kPjjxTCkW7pyE8iPU5nQyU2ySSR6NsM9fEt_QGV7UIj74xHIYkIBLwmY9LVW_hMTaoQkxZeDzChAtQtjCdSCqglE3ZNCjyt7VEWscLyRaRHIWNlYH_RYTUmwcJDLNjMNJpe4VKKMgtfZYSj-x4JQUOQiHiF9EOy-Cn28IvRl_HxvN7-dlsjptfEiYfLdy2oNGdFBgFgBcXUnddngKGXcG7ZS6b_IjZGu1g2d5EnQ8rwAtC9ges4vJ0SFPGLD_DqLfHcflnb8Tviy-cl_uqlX9hWWzpZJBHHfDXlrQnGoomGC1xImCpn7QoATlN-0XkL3fZhnbrA290wCzJFeiaS_4DqLknmaE_TDTsZvQ_7k2doN_2Kew6YoHpQFeR-M7R36j8wwXAIa-ZDAzt4UxydFYv5ROO5Rnp8azF-qC2KduOacLiO3VadqMhruCX2IWCXFZUcZXNKlb6STmBOLMn5r9PMm3M7xvWdlaBB4wJNFGdMQCD_cNhKr0Cs4OUr_uru0oGb4JgPREm_n1w6KR_Yc98R55O0E62Ual2vEO0GxO3t45r0EwOm5vE7eHxt5VZtYHbCCRtsSHj28rtb2B2CZMDWoPK5CvNamxeuD6JS9Z787L8QI6uV0RMLBb0PS3ZTaSc7-LnwyfB9gz-Pi46Mr0sfh42D66cenX3H6BSCIzjN5q1ZHQrW9Q3L9RWqQ3LwxVVjXswxXzaZVfDvbRnciDPF1hf8RSvCKLcMlsq_KRlkY48OJ-q6grcdLb5-2n0NUhziHkacwKizo-T5u6hqBp910Mzme5F-LtMuD9OUTbrJ72nrGRf8mubg1zjqMmrBNA6pgcoRe2V4INtLE_HXXQsqcKinUqYiVJsKE4oMp3vcIQ_ukkOp4sy10Sv57LYoDpqjNHX_fCYKmloF3cM6gfZlcUSRSqiZWrPf6Dpu3j0IkV_2-8_oUt9jtLiF2kJSiwCxLRDzYFu-6yndb0_QfdrjIrIQLkS4CCjdx1KrJS64V0wWpTxhvqMW7EEkLFpKXyZqBbPiTDE_yieh6F2uaaeQyISTXQrjuAjdTElJzoFlIEopoOB9Dkxi_rbCacfqOeuuyeA3v_EUdBA2WEQHLQIxAeYM4Bv5D08AIdwFPP7Zy1H5-X5KR5XwcaVJ4eIPxM3CWGyHgP3JvBYKhnN_VI6cOkQ4MDfyvR8ZqEzrYbrdz2NRnjmiSbDQqnykzY1EeUyzjGDnd6TSVVqq0yDgyn33gOqAXeawhI0CBdwq7YZo5C3k3VgUAi6OvT7_yYf-uw8ETIR3P8z9cr-M-pVWw8fXE/https://www.amazon.com/stores/page/C9A6365D-7476-40FA-BCA4-A5897C60B894/?_encoding=UTF8&store_ref=SB_A02614751NJ3V4TNXILLM-A08461493HXLWVO9QCTDS&pd_rd_plhdr=t&aaxitk=ac388e3c4701c15987363779b993669e&hsa_cr_id=0&lp_asins=B0DSR9CHB1&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_bkgd&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                          - link "Our best 55\" TVs. Incredible picture day or night" [ref=e1560] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JKocZkhs0CiyzPLMjH8qyKsAAAGZ3XAT1QEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICA_zVBd/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunP0WYceVFjJySqOdjKMGUpQxFqWn6vDZxdpCAOLZEdHEepyoamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQnKJ4r_zc0-3OxsY_Xkuov_KdmSVPlI57x9XT0io784wfVsPpln11Z5KUuB8SGc8sghb0rgajFNnmCBnn8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKgUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4iIm-c2GCSdmdQj9C_S78m_1vYJRBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALuxr6Rv4dSdhBGsuY3PGH_S1iC340MzvMtyr4oi51PDcLf0BHdA7UszmJlAecZen7uIy6kPjjxTCkW7pyE8iPU5nQyU2ySSR6NsM9fEt_QGV7UIj74xHIYkIBLwmY9LVW_hMTaoQkxZeDzChAtQtjCdSCqglE3ZNCjyt7VEWscLyRaRHIWNlYH_RYTUmwcJDLNjMNJpe4VKKMgtfZYSj-x4JQUOQiHiF9EOy-Cn28IvRl_HxvN7-dlsjptfEiYfLdy2oNGdFBgFgBcXUnddngKGXcG7ZS6b_IjZGu1g2d5EnQ8rwAtC9ges4vJ0SFPGLD_DqLfHcflnb8Tviy-cl_uqlX9hWWzpZJBHHfDXlrQnGoomGC1xImCpn7QoATlN-0XkL3fZhnbrA290wCzJFeiaS_4DqLknmaE_TDTsZvQ_7k2doN_2Kew6YoHpQFeR-M7R36j8wwXAIa-ZDAzt4UxydFYv5ROO5Rnp8azF-qC2KduOacLiO3VadqMhruCX2IWCXFZUcZXNKlb6STmBOLMn5r9PMm3M7xvWdlaBB4wJNFGdMQCD_cNhKr0Cs4OUr_uru0oGb4JgPREm_n1w6KR_Yc98R55O0E62Ual2vEO0GxO3t45r0EwOm5vE7eHxt5VZtYHbCCRtsSHj28rtb2B2CZMDWoPK5CvNamxeuD6JS9Z787L8QI6uV0RMLBb0PS3ZTaSc7-LnwyfB9gz-Pi46Mr0sfh42D66cenX3H6BSCIzjN5q1ZHQrW9Q3L9RWqQ3LwxVVjXswxXzaZVfDvbRnciDPF1hf8RSvCKLcMlsq_KRlkY48OJ-q6grcdLb5-2n0NUhziHkacwKizo-T5u6hqBp910Mzme5F-LtMuD9OUTbrJ72nrGRf8mubg1zjqMmrBNA6pgcoRe2V4INtLE_HXXQsqcKinUqYiVJsKE4oMp3vcIQ_ukkOp4sy10Sv57LYoDpqjNHX_fCYKmloF3cM6gfZlcUSRSqiZWrPf6Dpu3j0IkV_2-8_oUt9jtLiF2kJSiwCxLRDzYFu-6yndb0_QfdrjIrIQLkS4CCjdx1KrJS64V0wWpTxhvqMW7EEkLFpKXyZqBbPiTDE_yieh6F2uaaeQyISTXQrjuAjdTElJzoFlIEopoOB9Dkxi_rbCacfqOeuuyeA3v_EUdBA2WEQHLQIxAeYM4Bv5D08AIdwFPP7Zy1H5-X5KR5XwcaVJ4eIPxM3CWGyHgP3JvBYKhnN_VI6cOkQ4MDfyvR8ZqEzrYbrdz2NRnjmiSbDQqnykzY1EeUyzjGDnd6TSVVqq0yDgyn33gOqAXeawhI0CBdwq7YZo5C3k3VgUAi6OvT7_yYf-uw8ETIR3P8z9cr-M-pVWw8fXE/https://www.amazon.com/stores/page/C9A6365D-7476-40FA-BCA4-A5897C60B894/?_encoding=UTF8&store_ref=SB_A02614751NJ3V4TNXILLM-A08461493HXLWVO9QCTDS&pd_rd_plhdr=t&aaxitk=ac388e3c4701c15987363779b993669e&hsa_cr_id=0&lp_asins=B0DSR9CHB1&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb1_hl&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                            - generic [ref=e1562] [cursor=pointer]:
+                              - generic [ref=e1563] [cursor=pointer]: Our best 55" TVs. Incredible picture day or night
+                              - generic [ref=e1564] [cursor=pointer]: Our best 55" TVs. Incredible picture day or night
+                - generic [ref=e1566]:
+                  - generic:
+                    - generic:
+                      - link:
+                        - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JF_9Tz5LUipb2ECql5BfHxYAAAGZ3XAT1gEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCCYB3q/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPtmYceXglbhmpFdbIMEUTV3hSUmuiMtZykzAOLZEdHEep2YamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQn-M9az-t0y5u1Ga_XSt6nrM8SoGfpYyc5RcQsdnb84wfVsPpln11Z5KUuB8SGc8sghb0quaTFJnGORvH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKjUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4roS9YWaUReTqeTdFy1TH4s8OUZZBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQRFgbkpkEZ740gzzBkZGERelrZtk-Qo9e708xZeAkj9iuhBOHdeLh0FLlo1BiDtqfWC8Zr_xKgbbbYZ0INFEW1mBJZTcOSwiOraoe5-Dw8nKfnv6x6wYUeYUADZqObShNy-9C9k3_2loJ_qIlraxmvUIQNnnni4LMNVbq18oe2x_YsnOXCfeL6ktqbyikaOU7DOj2lny8rwBkRdMfeM2JVKVNVn64GaJRnsCrHCEENC019BSkKlWywqS265hFDDRDQpvRUSgolqDkRMNJ47jSJsDgtydSmj0cphaVLQ5q1sWhZ51ibiA3Q-Xh0CxPezAT_9qbsToxNwAiDyI3Zs4JvERYSSI4lv60L8HXQMBup7L6MMXxmFbdMN8JdR5moUct1-GN2-zoeSyXnazfK8-IzTyTnvyXCX0dSQXd4miZaKQugWablBJ9YIp3MzkgGVwXD1hw_YmL9B3MTXaMx2hzxNfBnzHmIG8xWrmKSvOYW_n1CuGaPZq_KwOnOwC0XwslW_dFm6-MX177rkFu_WGqlDvRyB5VfpjM8Daf9sCFz28l5f0EmSDMGnTNq41ksOY2uOawKaXO4lnN9EmnupudOjRJkDMzpX2SsrDKGwhdSQS8uX00agz7rbt92P46diaT3HjFAmugjBDq1ZHQaHleS3tRVP2z-AtaEeHtiBQx4wLRjjbTRQ3DJVXuccADPWnLOYkt6DoWHcpmNWKkN3mrsdTdomplx9siEuYvLxPLyvB-S1-sTeWjYIbMgCd_Eqe0ceD9N42Sadl52H-L-c8v6c9zjmBpLdPBdI-XKEbjHMuRNLUxXHXS66YOjnmlImQEJ6n5r0Ewd0PZaKJqtQhjhMEBdJFD5EMnvzmB3rqJImrp99pT-uLfP8IajtEphlisejVErGsvEoXRLOnysMSmuLDaQl2k9Kl7lcSRCPfFsKQqRda-e9eZoLq7bdh_ms_Gis26r_CBIYmxwOiJBxjm6LYTnEACpGE4L_RW5LHMDa_N3v61gj-0H7vyqcNN5kWj5LmhCmPF3EFQcHKbRg6Z6d6S1cfBc9O-BU51b2d7470h7QrecW5TOw1cZ8PFK8PmYRANkQHe6gz33JhEp6T_SlcKkNmDcS9J3vIGzLlLi1zSMmP8OTjKrlIxlFTMdKcOZxMbRrYbrdxu5M2rkCmYAMMq2MRPnA7tnna72yWkkuiHr2p-xgelE-ZGYaSL9xGRnkiU_n2e5cYMni5r3ezsLM/https://www.amazon.com/stores/page/573D209B-068A-4927-B45E-94129244A5B3/?_encoding=UTF8&store_ref=SB_A09703482NJY0AZ9I4BCN-A05348382FL7ERLFTJPE4&pd_rd_plhdr=t&aaxitk=82131cf68bd7507a885422a39ad8e013&hsa_cr_id=0&lp_asins=B0F48B4LGN%2CB0D63FVNGV%2CB0DHCZZQQD&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                      - generic:
+                        - link:
+                          - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JF_9Tz5LUipb2ECql5BfHxYAAAGZ3XAT1gEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCCYB3q/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPtmYceXglbhmpFdbIMEUTV3hSUmuiMtZykzAOLZEdHEep2YamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQn-M9az-t0y5u1Ga_XSt6nrM8SoGfpYyc5RcQsdnb84wfVsPpln11Z5KUuB8SGc8sghb0quaTFJnGORvH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKjUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4roS9YWaUReTqeTdFy1TH4s8OUZZBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQRFgbkpkEZ740gzzBkZGERelrZtk-Qo9e708xZeAkj9iuhBOHdeLh0FLlo1BiDtqfWC8Zr_xKgbbbYZ0INFEW1mBJZTcOSwiOraoe5-Dw8nKfnv6x6wYUeYUADZqObShNy-9C9k3_2loJ_qIlraxmvUIQNnnni4LMNVbq18oe2x_YsnOXCfeL6ktqbyikaOU7DOj2lny8rwBkRdMfeM2JVKVNVn64GaJRnsCrHCEENC019BSkKlWywqS265hFDDRDQpvRUSgolqDkRMNJ47jSJsDgtydSmj0cphaVLQ5q1sWhZ51ibiA3Q-Xh0CxPezAT_9qbsToxNwAiDyI3Zs4JvERYSSI4lv60L8HXQMBup7L6MMXxmFbdMN8JdR5moUct1-GN2-zoeSyXnazfK8-IzTyTnvyXCX0dSQXd4miZaKQugWablBJ9YIp3MzkgGVwXD1hw_YmL9B3MTXaMx2hzxNfBnzHmIG8xWrmKSvOYW_n1CuGaPZq_KwOnOwC0XwslW_dFm6-MX177rkFu_WGqlDvRyB5VfpjM8Daf9sCFz28l5f0EmSDMGnTNq41ksOY2uOawKaXO4lnN9EmnupudOjRJkDMzpX2SsrDKGwhdSQS8uX00agz7rbt92P46diaT3HjFAmugjBDq1ZHQaHleS3tRVP2z-AtaEeHtiBQx4wLRjjbTRQ3DJVXuccADPWnLOYkt6DoWHcpmNWKkN3mrsdTdomplx9siEuYvLxPLyvB-S1-sTeWjYIbMgCd_Eqe0ceD9N42Sadl52H-L-c8v6c9zjmBpLdPBdI-XKEbjHMuRNLUxXHXS66YOjnmlImQEJ6n5r0Ewd0PZaKJqtQhjhMEBdJFD5EMnvzmB3rqJImrp99pT-uLfP8IajtEphlisejVErGsvEoXRLOnysMSmuLDaQl2k9Kl7lcSRCPfFsKQqRda-e9eZoLq7bdh_ms_Gis26r_CBIYmxwOiJBxjm6LYTnEACpGE4L_RW5LHMDa_N3v61gj-0H7vyqcNN5kWj5LmhCmPF3EFQcHKbRg6Z6d6S1cfBc9O-BU51b2d7470h7QrecW5TOw1cZ8PFK8PmYRANkQHe6gz33JhEp6T_SlcKkNmDcS9J3vIGzLlLi1zSMmP8OTjKrlIxlFTMdKcOZxMbRrYbrdxu5M2rkCmYAMMq2MRPnA7tnna72yWkkuiHr2p-xgelE-ZGYaSL9xGRnkiU_n2e5cYMni5r3ezsLM/https://www.amazon.com/stores/page/573D209B-068A-4927-B45E-94129244A5B3/?_encoding=UTF8&store_ref=SB_A09703482NJY0AZ9I4BCN-A05348382FL7ERLFTJPE4&pd_rd_plhdr=t&aaxitk=82131cf68bd7507a885422a39ad8e013&hsa_cr_id=0&lp_asins=B0F48B4LGN%2CB0D63FVNGV%2CB0DHCZZQQD&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb2_ls&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                      - generic [ref=e1568]:
+                        - generic [ref=e1569]:
+                          - link [ref=e1570] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JF_9Tz5LUipb2ECql5BfHxYAAAGZ3XAT1gEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCCYB3q/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPtmYceXglbhmpFdbIMEUTV3hSUmuiMtZykzAOLZEdHEep2YamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQn-M9az-t0y5u1Ga_XSt6nrM8SoGfpYyc5RcQsdnb84wfVsPpln11Z5KUuB8SGc8sghb0quaTFJnGORvH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKjUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4roS9YWaUReTqeTdFy1TH4s8OUZZBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQRFgbkpkEZ740gzzBkZGERelrZtk-Qo9e708xZeAkj9iuhBOHdeLh0FLlo1BiDtqfWC8Zr_xKgbbbYZ0INFEW1mBJZTcOSwiOraoe5-Dw8nKfnv6x6wYUeYUADZqObShNy-9C9k3_2loJ_qIlraxmvUIQNnnni4LMNVbq18oe2x_YsnOXCfeL6ktqbyikaOU7DOj2lny8rwBkRdMfeM2JVKVNVn64GaJRnsCrHCEENC019BSkKlWywqS265hFDDRDQpvRUSgolqDkRMNJ47jSJsDgtydSmj0cphaVLQ5q1sWhZ51ibiA3Q-Xh0CxPezAT_9qbsToxNwAiDyI3Zs4JvERYSSI4lv60L8HXQMBup7L6MMXxmFbdMN8JdR5moUct1-GN2-zoeSyXnazfK8-IzTyTnvyXCX0dSQXd4miZaKQugWablBJ9YIp3MzkgGVwXD1hw_YmL9B3MTXaMx2hzxNfBnzHmIG8xWrmKSvOYW_n1CuGaPZq_KwOnOwC0XwslW_dFm6-MX177rkFu_WGqlDvRyB5VfpjM8Daf9sCFz28l5f0EmSDMGnTNq41ksOY2uOawKaXO4lnN9EmnupudOjRJkDMzpX2SsrDKGwhdSQS8uX00agz7rbt92P46diaT3HjFAmugjBDq1ZHQaHleS3tRVP2z-AtaEeHtiBQx4wLRjjbTRQ3DJVXuccADPWnLOYkt6DoWHcpmNWKkN3mrsdTdomplx9siEuYvLxPLyvB-S1-sTeWjYIbMgCd_Eqe0ceD9N42Sadl52H-L-c8v6c9zjmBpLdPBdI-XKEbjHMuRNLUxXHXS66YOjnmlImQEJ6n5r0Ewd0PZaKJqtQhjhMEBdJFD5EMnvzmB3rqJImrp99pT-uLfP8IajtEphlisejVErGsvEoXRLOnysMSmuLDaQl2k9Kl7lcSRCPfFsKQqRda-e9eZoLq7bdh_ms_Gis26r_CBIYmxwOiJBxjm6LYTnEACpGE4L_RW5LHMDa_N3v61gj-0H7vyqcNN5kWj5LmhCmPF3EFQcHKbRg6Z6d6S1cfBc9O-BU51b2d7470h7QrecW5TOw1cZ8PFK8PmYRANkQHe6gz33JhEp6T_SlcKkNmDcS9J3vIGzLlLi1zSMmP8OTjKrlIxlFTMdKcOZxMbRrYbrdxu5M2rkCmYAMMq2MRPnA7tnna72yWkkuiHr2p-xgelE-ZGYaSL9xGRnkiU_n2e5cYMni5r3ezsLM/https://www.amazon.com/stores/page/573D209B-068A-4927-B45E-94129244A5B3/?_encoding=UTF8&store_ref=SB_A09703482NJY0AZ9I4BCN-A05348382FL7ERLFTJPE4&pd_rd_plhdr=t&aaxitk=82131cf68bd7507a885422a39ad8e013&hsa_cr_id=0&lp_asins=B0F48B4LGN%2CB0D63FVNGV%2CB0DHCZZQQD&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                          - link:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JF_9Tz5LUipb2ECql5BfHxYAAAGZ3XAT1gEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCCYB3q/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPtmYceXglbhmpFdbIMEUTV3hSUmuiMtZykzAOLZEdHEep2YamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQn-M9az-t0y5u1Ga_XSt6nrM8SoGfpYyc5RcQsdnb84wfVsPpln11Z5KUuB8SGc8sghb0quaTFJnGORvH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKjUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4roS9YWaUReTqeTdFy1TH4s8OUZZBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQRFgbkpkEZ740gzzBkZGERelrZtk-Qo9e708xZeAkj9iuhBOHdeLh0FLlo1BiDtqfWC8Zr_xKgbbbYZ0INFEW1mBJZTcOSwiOraoe5-Dw8nKfnv6x6wYUeYUADZqObShNy-9C9k3_2loJ_qIlraxmvUIQNnnni4LMNVbq18oe2x_YsnOXCfeL6ktqbyikaOU7DOj2lny8rwBkRdMfeM2JVKVNVn64GaJRnsCrHCEENC019BSkKlWywqS265hFDDRDQpvRUSgolqDkRMNJ47jSJsDgtydSmj0cphaVLQ5q1sWhZ51ibiA3Q-Xh0CxPezAT_9qbsToxNwAiDyI3Zs4JvERYSSI4lv60L8HXQMBup7L6MMXxmFbdMN8JdR5moUct1-GN2-zoeSyXnazfK8-IzTyTnvyXCX0dSQXd4miZaKQugWablBJ9YIp3MzkgGVwXD1hw_YmL9B3MTXaMx2hzxNfBnzHmIG8xWrmKSvOYW_n1CuGaPZq_KwOnOwC0XwslW_dFm6-MX177rkFu_WGqlDvRyB5VfpjM8Daf9sCFz28l5f0EmSDMGnTNq41ksOY2uOawKaXO4lnN9EmnupudOjRJkDMzpX2SsrDKGwhdSQS8uX00agz7rbt92P46diaT3HjFAmugjBDq1ZHQaHleS3tRVP2z-AtaEeHtiBQx4wLRjjbTRQ3DJVXuccADPWnLOYkt6DoWHcpmNWKkN3mrsdTdomplx9siEuYvLxPLyvB-S1-sTeWjYIbMgCd_Eqe0ceD9N42Sadl52H-L-c8v6c9zjmBpLdPBdI-XKEbjHMuRNLUxXHXS66YOjnmlImQEJ6n5r0Ewd0PZaKJqtQhjhMEBdJFD5EMnvzmB3rqJImrp99pT-uLfP8IajtEphlisejVErGsvEoXRLOnysMSmuLDaQl2k9Kl7lcSRCPfFsKQqRda-e9eZoLq7bdh_ms_Gis26r_CBIYmxwOiJBxjm6LYTnEACpGE4L_RW5LHMDa_N3v61gj-0H7vyqcNN5kWj5LmhCmPF3EFQcHKbRg6Z6d6S1cfBc9O-BU51b2d7470h7QrecW5TOw1cZ8PFK8PmYRANkQHe6gz33JhEp6T_SlcKkNmDcS9J3vIGzLlLi1zSMmP8OTjKrlIxlFTMdKcOZxMbRrYbrdxu5M2rkCmYAMMq2MRPnA7tnna72yWkkuiHr2p-xgelE-ZGYaSL9xGRnkiU_n2e5cYMni5r3ezsLM/https://www.amazon.com/stores/page/573D209B-068A-4927-B45E-94129244A5B3/?_encoding=UTF8&store_ref=SB_A09703482NJY0AZ9I4BCN-A05348382FL7ERLFTJPE4&pd_rd_plhdr=t&aaxitk=82131cf68bd7507a885422a39ad8e013&hsa_cr_id=0&lp_asins=B0F48B4LGN%2CB0D63FVNGV%2CB0DHCZZQQD&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb2_logo&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                        - generic [ref=e1571]:
+                          - link [ref=e1572] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JF_9Tz5LUipb2ECql5BfHxYAAAGZ3XAT1gEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCCYB3q/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPtmYceXglbhmpFdbIMEUTV3hSUmuiMtZykzAOLZEdHEep2YamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQn-M9az-t0y5u1Ga_XSt6nrM8SoGfpYyc5RcQsdnb84wfVsPpln11Z5KUuB8SGc8sghb0quaTFJnGORvH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKjUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4roS9YWaUReTqeTdFy1TH4s8OUZZBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQRFgbkpkEZ740gzzBkZGERelrZtk-Qo9e708xZeAkj9iuhBOHdeLh0FLlo1BiDtqfWC8Zr_xKgbbbYZ0INFEW1mBJZTcOSwiOraoe5-Dw8nKfnv6x6wYUeYUADZqObShNy-9C9k3_2loJ_qIlraxmvUIQNnnni4LMNVbq18oe2x_YsnOXCfeL6ktqbyikaOU7DOj2lny8rwBkRdMfeM2JVKVNVn64GaJRnsCrHCEENC019BSkKlWywqS265hFDDRDQpvRUSgolqDkRMNJ47jSJsDgtydSmj0cphaVLQ5q1sWhZ51ibiA3Q-Xh0CxPezAT_9qbsToxNwAiDyI3Zs4JvERYSSI4lv60L8HXQMBup7L6MMXxmFbdMN8JdR5moUct1-GN2-zoeSyXnazfK8-IzTyTnvyXCX0dSQXd4miZaKQugWablBJ9YIp3MzkgGVwXD1hw_YmL9B3MTXaMx2hzxNfBnzHmIG8xWrmKSvOYW_n1CuGaPZq_KwOnOwC0XwslW_dFm6-MX177rkFu_WGqlDvRyB5VfpjM8Daf9sCFz28l5f0EmSDMGnTNq41ksOY2uOawKaXO4lnN9EmnupudOjRJkDMzpX2SsrDKGwhdSQS8uX00agz7rbt92P46diaT3HjFAmugjBDq1ZHQaHleS3tRVP2z-AtaEeHtiBQx4wLRjjbTRQ3DJVXuccADPWnLOYkt6DoWHcpmNWKkN3mrsdTdomplx9siEuYvLxPLyvB-S1-sTeWjYIbMgCd_Eqe0ceD9N42Sadl52H-L-c8v6c9zjmBpLdPBdI-XKEbjHMuRNLUxXHXS66YOjnmlImQEJ6n5r0Ewd0PZaKJqtQhjhMEBdJFD5EMnvzmB3rqJImrp99pT-uLfP8IajtEphlisejVErGsvEoXRLOnysMSmuLDaQl2k9Kl7lcSRCPfFsKQqRda-e9eZoLq7bdh_ms_Gis26r_CBIYmxwOiJBxjm6LYTnEACpGE4L_RW5LHMDa_N3v61gj-0H7vyqcNN5kWj5LmhCmPF3EFQcHKbRg6Z6d6S1cfBc9O-BU51b2d7470h7QrecW5TOw1cZ8PFK8PmYRANkQHe6gz33JhEp6T_SlcKkNmDcS9J3vIGzLlLi1zSMmP8OTjKrlIxlFTMdKcOZxMbRrYbrdxu5M2rkCmYAMMq2MRPnA7tnna72yWkkuiHr2p-xgelE-ZGYaSL9xGRnkiU_n2e5cYMni5r3ezsLM/https://www.amazon.com/stores/page/573D209B-068A-4927-B45E-94129244A5B3/?_encoding=UTF8&store_ref=SB_A09703482NJY0AZ9I4BCN-A05348382FL7ERLFTJPE4&pd_rd_plhdr=t&aaxitk=82131cf68bd7507a885422a39ad8e013&hsa_cr_id=0&lp_asins=B0F48B4LGN%2CB0D63FVNGV%2CB0DHCZZQQD&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb2_bkgd&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                          - link "Small TV For Kitchen/Travel" [ref=e1573] [cursor=pointer]:
+                            - /url: https://aax-us-east-retail-direct.amazon.com/x/c/JF_9Tz5LUipb2ECql5BfHxYAAAGZ3XAT1gEAAAH2AQBvbm9fdHhuX2JpZDYgICBvbm9fdHhuX2ltcDIgICCCYB3q/clv1_CEuOPUxokZA0iHrVAv4n6X7eenlgbJg-rYU7xBG4780ux39G21_bCP018nHz9hvWjq0yzpNb3XTPsunPtmYceXglbhmpFdbIMEUTV3hSUmuiMtZykzAOLZEdHEep2YamXJOUalC7tdMeWEwmgVz7bV1AckwCRMN0CRVmUax7QwuP3u3MgFIzS1q5d5TuNOspGHpbasDVlJ1bT2hxC9tUMuUFm8yvmtV0DgjzOKVy-i0Vs7d2vLK7GWsuqRqJ-0hcN3jpMffPnUdL6EdAGuhSNjK2dWuXghLNCd7m6b_pSZUgD1ig-I6A-jeRfQn-M9az-t0y5u1Ga_XSt6nrM8SoGfpYyc5RcQsdnb84wfVsPpln11Z5KUuB8SGc8sghb0quaTFJnGORvH8ppSr1AoykS24BZM7zucVmVbcmG3VHnlJ_MfhRt19KAG1Hvpd3Q2koAbqwevbnn_GxbxExYg_Kn70VX1StqmboahZTe71PmfuZLCxb7pGA4RrdSE5MLrCipM5S7DNDS7Ionz7duH-61DaGbSBPKWsOCjGfXQ7KLqTGTjOsGilVx0pHVA_-S3nobPwhsfpEbza9o6hUmfw9OzvwFgNqqHxj6MAkuKaqhUorvqew4oY_dHHAzAelNZ-qLDoMVvcsBENoz-hAEpVyqRAk1KXRAywkZSAg5M5_88EzGk4hSg6ShF4bnW_4Xs9Z4zkO0WpF-pUI-e8xF0yIE2Ug_Oz4Cfzh-KfuJ30jOhrjqzLhTfkhmAJ7t9sbetiZo6F0EhLKjUTS9gnoEFjHJCJWmhLAUlFpnv5ucdoIeC-z_GotM-t07Qo4roS9YWaUReTqeTdFy1TH4s8OUZZBnLqjl0g4kay3HMiumdyftmaC72GR4ioyxzLqiUCihSf7r_87luALlQ_8I_4rU-QMMdCj-siwzjlePxk8Fj6TljrXiQ9pPDYhaGpqQh3H7VqZohmhdf_q-o-99cX60G6_R7VzJc62R4Lh81nBDiV5CM4VQRFgbkpkEZ740gzzBkZGERelrZtk-Qo9e708xZeAkj9iuhBOHdeLh0FLlo1BiDtqfWC8Zr_xKgbbbYZ0INFEW1mBJZTcOSwiOraoe5-Dw8nKfnv6x6wYUeYUADZqObShNy-9C9k3_2loJ_qIlraxmvUIQNnnni4LMNVbq18oe2x_YsnOXCfeL6ktqbyikaOU7DOj2lny8rwBkRdMfeM2JVKVNVn64GaJRnsCrHCEENC019BSkKlWywqS265hFDDRDQpvRUSgolqDkRMNJ47jSJsDgtydSmj0cphaVLQ5q1sWhZ51ibiA3Q-Xh0CxPezAT_9qbsToxNwAiDyI3Zs4JvERYSSI4lv60L8HXQMBup7L6MMXxmFbdMN8JdR5moUct1-GN2-zoeSyXnazfK8-IzTyTnvyXCX0dSQXd4miZaKQugWablBJ9YIp3MzkgGVwXD1hw_YmL9B3MTXaMx2hzxNfBnzHmIG8xWrmKSvOYW_n1CuGaPZq_KwOnOwC0XwslW_dFm6-MX177rkFu_WGqlDvRyB5VfpjM8Daf9sCFz28l5f0EmSDMGnTNq41ksOY2uOawKaXO4lnN9EmnupudOjRJkDMzpX2SsrDKGwhdSQS8uX00agz7rbt92P46diaT3HjFAmugjBDq1ZHQaHleS3tRVP2z-AtaEeHtiBQx4wLRjjbTRQ3DJVXuccADPWnLOYkt6DoWHcpmNWKkN3mrsdTdomplx9siEuYvLxPLyvB-S1-sTeWjYIbMgCd_Eqe0ceD9N42Sadl52H-L-c8v6c9zjmBpLdPBdI-XKEbjHMuRNLUxXHXS66YOjnmlImQEJ6n5r0Ewd0PZaKJqtQhjhMEBdJFD5EMnvzmB3rqJImrp99pT-uLfP8IajtEphlisejVErGsvEoXRLOnysMSmuLDaQl2k9Kl7lcSRCPfFsKQqRda-e9eZoLq7bdh_ms_Gis26r_CBIYmxwOiJBxjm6LYTnEACpGE4L_RW5LHMDa_N3v61gj-0H7vyqcNN5kWj5LmhCmPF3EFQcHKbRg6Z6d6S1cfBc9O-BU51b2d7470h7QrecW5TOw1cZ8PFK8PmYRANkQHe6gz33JhEp6T_SlcKkNmDcS9J3vIGzLlLi1zSMmP8OTjKrlIxlFTMdKcOZxMbRrYbrdxu5M2rkCmYAMMq2MRPnA7tnna72yWkkuiHr2p-xgelE-ZGYaSL9xGRnkiU_n2e5cYMni5r3ezsLM/https://www.amazon.com/stores/page/573D209B-068A-4927-B45E-94129244A5B3/?_encoding=UTF8&store_ref=SB_A09703482NJY0AZ9I4BCN-A05348382FL7ERLFTJPE4&pd_rd_plhdr=t&aaxitk=82131cf68bd7507a885422a39ad8e013&hsa_cr_id=0&lp_asins=B0F48B4LGN%2CB0D63FVNGV%2CB0DHCZZQQD&lp_query=samsung%20tv&lp_slot=desktop-hsa-3psl&ref_=sbx_be_s_3psl_mbd_mb2_hl&pd_rd_w=IMsUF&content-id=amzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a%3Aamzn1.sym.5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_p=5594c86b-e694-4e3e-9301-a074f0faf98a&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=tHOSH&pd_rd_r=497abea9-e42a-435b-9b30-4838acacfb8c
+                            - generic [ref=e1575] [cursor=pointer]:
+                              - generic [ref=e1576] [cursor=pointer]: Small TV For Kitchen/Travel
+                              - generic [ref=e1577] [cursor=pointer]: Small TV For Kitchen/Travel
+          - generic [ref=e1583]:
+            - heading "Need help?" [level=2] [ref=e1586]
+            - generic [ref=e1587]:
+              - link "Visit the help section" [ref=e1588] [cursor=pointer]:
+                - /url: /gp/help/customer/display.html?nodeId=468556
+              - generic [ref=e1589]: or
+              - link "contact us" [ref=e1590] [cursor=pointer]:
+                - /url: /gp/help/customer/contact-us
+          - generic [ref=e1593]:
+            - iframe [ref=e1594]:
+              - generic [ref=f1e3]:
+                - generic [ref=f1e4]: Sponsored Ad. Product image. Mounting Dream Long Arm TV Wall Mount for Most 42-90 Inch TV, 40 Inch Extension TV Mount Swivel and Tilt, Full Motion Mount Fits Max VESA 800x400mm, 150 lbs. Loading, 16”,18”, 24” Studs 119.48
+                - generic [ref=f1e5]:
+                  - link "Sponsored Ad. Product image. Mounting Dream Long Arm TV Wall Mount for Most 42-90 Inch TV, 40 Inch Extension TV Mount Swivel and Tilt, Full Motion Mount Fits Max VESA 800x400mm, 150 lbs. Loading, 16”,18”, 24” Studs 119.48" [ref=f1e7] [cursor=pointer]:
+                    - /url: https://aax-us-east-retail-direct.amazon.com/x/c/RGtHGK6q3T7RssAuFJ1BWR4AAAGZ3XATnAEAAAH0AQBvbm9fdHhuX2JpZDIgICBvbm9fdHhuX2ltcDEgICAQ_BTg/clv1_CEuOPUxokZA2iHrVXNl07CPLGm1RcIIvtcgLqSKEz_0t139O2V_bCP018nFItlO9gqEp25IbkHjNfU1VD2cADhBoBjuIDMbLD24ceWotdl2cMrRcskfq8YkGXCR6XOW6XJfef1DnuNIJHEkq3Unra0sKKlFODMtmGRY-HqMnUhKFyLqDhUk3Q0G-Kp7vPuogBnoOdtqahJ1BBWh2KcNaYfAXkcOsktIiVBKEZpAkjwMt7q9FwOmESBUKnUiigUVjPGfAC8yX5UA_jkcRbvpYVim-eX-qgyLVGuGA85eydYUqZF2o9q2-_A-TfRr4F6f4_sg74r4yE4vIsJeHEv7rF4ApjMxJYGY1s4gFyM5zFYN_tj5eA0KFsgrswco4QgS3Xxlt3R7dnX09vBWlM6LQXlVJZr3l0993WOciPE53iBwEJtdMujtmR3FvvrBMZ31xII-Wc9Dgt_SiYxFIVm-0vKAOAEDQnR2NMiVeLd4lquCfOWtUyaui1jTGbExuKa2UnvgMoAoZNvY4pjqntnqU4WLiDBodV38EFXaLWgSkOobwcQGdORV4_1xGL2mvVjniGsNvjNk_VxHAo-wJucgOXT7pNwx9kShk9acVntvxgUYUtr6OwPJJY3jOsx_SZqiVWF44df4yJyp-1s1_LqdSuSUC86XqYgoiUlwmovFj7pdGeBMNcBKvr08VvyLfbtpJ3R0ByW9Kxcgio_AAM2KjEk9B-qr6DKS-1IDsKxYuNizLxS2pYt9bkWYVs8YoFv6Dm_llARjGplHt8Bz6KEKgfCJJkxf8UFtq9t9yWeMLXzipyXc1H7RsgSRZiLK-S2uxSNWneTNN3Bv54YlsBdNDtbqZ3mVBmv-oEP2aw_Cinn6-5DvD92ov5zXMjX7VnGnztaoKrvM2yH7sRJkseL8EJNr5wta8xU8GaTkMBl7FtyLegD15U2MGflU1Ck62slqvxmaiaPjZup--8Lrr53GSWI0XFuO9ZLnA-2HMcRIkadwuHDkuG217eKbK1wOfH3AbZi6eqMJuxRE8fJA_rILw3hZsiw85F8iGvUlk8vFWqxBtXRyJYIOtMDHmXtFGO8dbcCi7Jb78Nh8JFKGqUa2alerCSR_WmphgdpESKC46aKX4cIge2QqYcRyBaLjX7OPhrIsZQvSngD4bFupO5EAaahR8UY7PWXWBD8xUu4emotXAuVu8zTP75a0Zy08tds8kB36xa1j73xD_WSser1zZVcWD7s4bvqRGvzGl25gVYCLKYxAeUXG193KjgwhvD-DFQ50oi8n1XnTaRKNnGaErg7NHolAR6fDc-gWEhmSdFOD3Mv9ni6-wpL8fzrhGrxFaEo1aS2ufgjDC/http://www.amazon.com/dp/B08MZDLVZS/ref=syn_sd_onsite_desktop_0?ie=UTF8&psc=1&pf_rd_p=5b369509-6129-4a91-bcbd-b82cefe94467&pf_rd_r=G5Y1WGE9TCDRWKTQ26AW&pd_rd_wg=9cx0g&pd_rd_w=H9O0V&pd_rd_r=62ff9726-b8c5-4f35-afd8-4b0fd2678234&aref=Ge2aQskVou
+                  - generic [ref=f1e8]:
+                    - img [ref=f1e10]
+                    - img [ref=f1e15]
+                - img "Product image" [ref=f1e24]
+            - button "Leave feedback on Sponsored ad" [ref=e1596] [cursor=pointer]:
+              - generic [ref=e1597] [cursor=pointer]: Sponsored
+        - link "Go back to filtering menu" [ref=e1599] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForFilterOptions"
+      - generic [ref=e1601]:
+        - link "Skip to main search results" [ref=e1602] [cursor=pointer]:
+          - /url: "#s-skipLinkTargetForMainSearchResults"
+        - generic [ref=e1604]:
+          - generic [ref=e1608]:
+            - group [ref=e1609]:
+              - heading "Popular Shopping Ideas" [level=2] [ref=e1610]:
+                - generic [ref=e1611]: Popular Shopping Ideas
+              - list [ref=e1612]:
+                - listitem [ref=e1613]:
+                  - link "Wall" [ref=e1615] [cursor=pointer]:
+                    - /url: /s?k=wall+samsung+tv&ref=sr_nr_p_cosmo_multi_pt_0
+                    - generic [ref=e1616] [cursor=pointer]: Wall
+                - listitem [ref=e1617]:
+                  - link "Wireless" [ref=e1619] [cursor=pointer]:
+                    - /url: /s?k=wireless+samsung+tv&ref=sr_nr_p_cosmo_multi_pt_1
+                    - generic [ref=e1620] [cursor=pointer]: Wireless
+                - listitem [ref=e1621]:
+                  - link "Chromecast" [ref=e1623] [cursor=pointer]:
+                    - /url: /s?k=chromecast+samsung+tv&ref=sr_nr_p_cosmo_multi_pt_2
+                    - generic [ref=e1624] [cursor=pointer]: Chromecast
+            - separator [ref=e1625]
+            - group "Screen Size" [ref=e1626]:
+              - heading "Screen Size" [level=2] [ref=e1627]:
+                - generic [ref=e1628]: Screen Size
+              - list "Screen Size" [ref=e1629]:
+                - listitem "Popular Shopping Ideas" [ref=e1630]:
+                  - link "Apply 32 Inches & Under filter to narrow results" [ref=e1632] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004151129091%3A1232879011&dc&qid=1760356733&rnid=1232878011&ref=sr_nr_p_n_g-1004151129091_1&ds=v1%3AcK2uD37DeD1LJirUMp%2FytCJ%2BuvZnZx6ClbF46ZLcu%2Fg
+                    - checkbox [ref=e1635] [cursor=pointer]
+                    - generic [ref=e1637] [cursor=pointer]: 32 Inches & Under
+                - listitem "Popular Shopping Ideas" [ref=e1638]:
+                  - link "Apply 33 to 43 Inches filter to narrow results" [ref=e1640] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004151129091%3A3578041011&dc&qid=1760356733&rnid=1232878011&ref=sr_nr_p_n_g-1004151129091_2&ds=v1%3A%2BJ1Ig3BSYQ%2Fb8rUKeIgz2J0%2F8Yb%2B%2Bz%2FB5xmLqGY9byg
+                    - checkbox [ref=e1643] [cursor=pointer]
+                    - generic [ref=e1645] [cursor=pointer]: 33 to 43 Inches
+                - listitem "Popular Shopping Ideas" [ref=e1646]:
+                  - generic [ref=e1647]:
+                    - checkbox [disabled] [ref=e1650]
+                    - generic [ref=e1652]: 44 to 49 Inches
+                - listitem "Popular Shopping Ideas" [ref=e1653]:
+                  - link "Apply 50 to 59 Inches filter to narrow results" [ref=e1655] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004151129091%3A3578042011&dc&qid=1760356733&rnid=1232878011&ref=sr_nr_p_n_g-1004151129091_4&ds=v1%3AR%2BBok6upAuwmj5sDzglMufFS43ldQ2FPyVIVNjkR3HI
+                    - checkbox [ref=e1658] [cursor=pointer]
+                    - generic [ref=e1660] [cursor=pointer]: 50 to 59 Inches
+                - listitem "Popular Shopping Ideas" [ref=e1661]:
+                  - link "Apply 60 to 69 Inches filter to narrow results" [ref=e1663] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004151129091%3A1232883011&dc&qid=1760356733&rnid=1232878011&ref=sr_nr_p_n_g-1004151129091_5&ds=v1%3ABl1zkHolX90HX%2FB1yg7B7nvcimBvdi7IDBA5nryRYak
+                    - checkbox [ref=e1666] [cursor=pointer]
+                    - generic [ref=e1668] [cursor=pointer]: 60 to 69 Inches
+                - listitem "Popular Shopping Ideas" [ref=e1669]:
+                  - link "Apply 70 Inches & Up filter to narrow results" [ref=e1671] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004151129091%3A3578043011&dc&qid=1760356733&rnid=1232878011&ref=sr_nr_p_n_g-1004151129091_6&ds=v1%3Ab1HHDp4uesCmxshks0yOcKUI%2FxpdzG8qJs0Oono7EDs
+                    - checkbox [ref=e1674] [cursor=pointer]
+                    - generic [ref=e1676] [cursor=pointer]: 70 Inches & Up
+            - group "Brands" [ref=e1677]:
+              - heading "Brands" [level=2] [ref=e1678]:
+                - generic [ref=e1679]: Brands
+              - list "Brands" [ref=e1680]:
+                - listitem "Popular Shopping Ideas" [ref=e1681]:
+                  - link "Apply Samsung filter to narrow results" [ref=e1683] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_123%3A46655&dc&qid=1760356733&rnid=85457740011&ref=sr_nr_p_123_1&ds=v1%3ASS6O3om%2BtqvOaUwr%2BePGznfl5VgoUZ8vRRa5uZ%2BrUl8
+                    - checkbox [ref=e1686] [cursor=pointer]
+                    - generic [ref=e1688] [cursor=pointer]: Samsung
+                - listitem "Popular Shopping Ideas" [ref=e1689]:
+                  - link "Apply VIZIO filter to narrow results" [ref=e1691] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_123%3A234618&dc&qid=1760356733&rnid=85457740011&ref=sr_nr_p_123_2&ds=v1%3AhhhckKN0yplyuEHxMERt4LAU1tKHvP91SucbEduDQO4
+                    - checkbox [ref=e1694] [cursor=pointer]
+                    - generic [ref=e1696] [cursor=pointer]: VIZIO
+                - listitem "Popular Shopping Ideas" [ref=e1697]:
+                  - link "Apply Panasonic filter to narrow results" [ref=e1699] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_123%3A254407&dc&qid=1760356733&rnid=85457740011&ref=sr_nr_p_123_3&ds=v1%3AWnfdokCUuHuvRI046OAqa%2FGrKGNp%2BNS6RV8JnaDDXLk
+                    - checkbox [ref=e1702] [cursor=pointer]
+                    - generic [ref=e1704] [cursor=pointer]: Panasonic
+            - group "Customer Reviews" [ref=e1705]:
+              - heading "Customer Reviews" [level=2] [ref=e1706]:
+                - generic [ref=e1707]: Customer Reviews
+              - list "Customer Reviews" [ref=e1708]:
+                - listitem [ref=e1709]:
+                  - link "Apply 4 Stars & Up filter to narrow results" [ref=e1712] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_72%3A1248879011&dc&qid=1760356733&rnid=1248877011&ref=sr_nr_p_72_1&ds=v1%3AGYHQ2C05%2FGUZCQyaYuW2FHEnypW19%2FNLqQvJ%2F%2Fj0Oqk
+                    - generic [ref=e1714] [cursor=pointer]: 4 Stars
+                    - generic [ref=e1715] [cursor=pointer]: "& Up"
+            - group [ref=e1716]:
+              - generic [ref=e1717]:
+                - generic [ref=e1719]: TV Price
+                - generic [ref=e1722]:
+                  - generic [ref=e1723]:
+                    - generic [ref=e1725]: $145
+                    - generic [ref=e1727]: –
+                    - generic [ref=e1729]: $4,500+
+                  - generic [ref=e1730]:
+                    - generic [ref=e1731]:
+                      - generic:
+                        - slider "Minimum price": "0"
+                      - generic [ref=e1732]:
+                        - slider "Maximum price": "130"
+                    - generic [ref=e1735] [cursor=pointer]:
+                      - button "Go - Submit price range" [ref=e1736] [cursor=pointer]
+                      - generic [ref=e1738] [cursor=pointer]: Go
+              - list [ref=e1739]:
+                - listitem [ref=e1740]:
+                  - link "Up to $300" [ref=e1742] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=p_36%3A-30000&dc&qid=1760356733&rnid=8589203011&ref=sr_nr_p_36_1&ds=v1%3Ah3pRdAW2qkrfrDdkvwz2aZOk3SwTpXGkd1Ey0AdXXCc
+                    - generic [ref=e1743] [cursor=pointer]: Up to $300
+                - listitem [ref=e1744]:
+                  - link "$300 to $500" [ref=e1746] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=p_36%3A30000-50000&dc&qid=1760356733&rnid=8589203011&ref=sr_nr_p_36_2&ds=v1%3ArImld%2F675NZT9kBmryuCp1qMQuiAvcWntm%2FttB5rGjE
+                    - generic [ref=e1747] [cursor=pointer]: $300 to $500
+                - listitem [ref=e1748]:
+                  - link "$500 to $700" [ref=e1750] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=p_36%3A50000-70000&dc&qid=1760356733&rnid=8589203011&ref=sr_nr_p_36_3&ds=v1%3AvY%2FYkA3sjQVFu%2BfO51KItVbAZS3CtuDg0DwY0dOrA90
+                    - generic [ref=e1751] [cursor=pointer]: $500 to $700
+                - listitem [ref=e1752]:
+                  - link "$700 & above" [ref=e1754] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=p_36%3A70000-&dc&qid=1760356733&rnid=8589203011&ref=sr_nr_p_36_4&ds=v1%3AWj0WnTX7nxyAggaE9cA759JimMSRhP9P9RzVelHBF4M
+                    - generic [ref=e1755] [cursor=pointer]: $700 & above
+            - group "Display Resolution" [ref=e1756]:
+              - heading "Display Resolution" [level=2] [ref=e1757]:
+                - generic [ref=e1758]: Display Resolution
+              - list "Display Resolution" [ref=e1759]:
+                - listitem "Popular Shopping Ideas" [ref=e1760]:
+                  - link "Apply 8K filter to narrow results" [ref=e1762] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003296671111%3A23944736011&dc&qid=1760356733&rnid=23944718011&ref=sr_nr_p_n_g-1003296671111_1&ds=v1%3AFJ8N5pCa%2B8oajA9Eng1GYS9IU7VaO4AXcQUTTeSoWr0
+                    - checkbox [ref=e1765] [cursor=pointer]
+                    - generic [ref=e1767] [cursor=pointer]: 8K
+                - listitem "Popular Shopping Ideas" [ref=e1768]:
+                  - link "Apply 4K filter to narrow results" [ref=e1770] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003296671111%3A23944737011&dc&qid=1760356733&rnid=23944718011&ref=sr_nr_p_n_g-1003296671111_2&ds=v1%3AwL0UhpyjhZKc4%2F%2B1%2FjEZ7slyatySIRjb0t2wtVqg5g0
+                    - checkbox [ref=e1773] [cursor=pointer]
+                    - generic [ref=e1775] [cursor=pointer]: 4K
+                - listitem "Popular Shopping Ideas" [ref=e1776]:
+                  - link "Apply 1080p filter to narrow results" [ref=e1778] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003296671111%3A23944733011&dc&qid=1760356733&rnid=23944718011&ref=sr_nr_p_n_g-1003296671111_3&ds=v1%3Ao6IyaMA2De0C8YThHEVgB2YZc%2F%2BlUQ3aUKpaytbrBM4
+                    - checkbox [ref=e1781] [cursor=pointer]
+                    - generic [ref=e1783] [cursor=pointer]: 1080p
+            - group "Model Year" [ref=e1784]:
+              - heading "Model Year" [level=2] [ref=e1785]:
+                - generic [ref=e1786]: Model Year
+              - list "Model Year" [ref=e1787]:
+                - listitem "Popular Shopping Ideas" [ref=e1788]:
+                  - link "Apply 2024 filter to narrow results" [ref=e1790] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004218864091%3A23732470011&dc&qid=1760356733&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_1&ds=v1%3ARmNjBE1kTfnJh9kSscpPUgcJSHNdyMaFdNQ9hp7WZSg
+                    - checkbox [ref=e1793] [cursor=pointer]
+                    - generic [ref=e1795] [cursor=pointer]: "2024"
+                - listitem "Popular Shopping Ideas" [ref=e1796]:
+                  - link "Apply 2023 filter to narrow results" [ref=e1798] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004218864091%3A23732468011&dc&qid=1760356733&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_2&ds=v1%3AEe23ZqwpHcQ8WhAWoDAJLQRJnerxKiSF8WpA%2FfUMF3U
+                    - checkbox [ref=e1801] [cursor=pointer]
+                    - generic [ref=e1803] [cursor=pointer]: "2023"
+                - listitem "Popular Shopping Ideas" [ref=e1804]:
+                  - link "Apply 2022 filter to narrow results" [ref=e1806] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004218864091%3A23732472011&dc&qid=1760356733&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_3&ds=v1%3Aonc2lGOPT%2BqJPGzyg4Eu2a%2BJQXtOoeXqduuNkq%2BCpKQ
+                    - checkbox [ref=e1809] [cursor=pointer]
+                    - generic [ref=e1811] [cursor=pointer]: "2022"
+                - listitem "Popular Shopping Ideas" [ref=e1812]:
+                  - link "Apply 2021 filter to narrow results" [ref=e1814] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004218864091%3A23478599011&dc&qid=1760356733&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_4&ds=v1%3ALoVw8oRqDn%2BTIukSkqAc%2FhV%2FMnHoxSIempcELrmOnuU
+                    - checkbox [ref=e1817] [cursor=pointer]
+                    - generic [ref=e1819] [cursor=pointer]: "2021"
+                - listitem "Popular Shopping Ideas" [ref=e1820]:
+                  - link "Apply 2018 filter to narrow results" [ref=e1822] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004218864091%3A17599302011&dc&qid=1760356733&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_5&ds=v1%3Aw7AIFwkHQ0j98jlRt%2BpasMyZQPPoIvUB7XggBUSa3wI
+                    - checkbox [ref=e1825] [cursor=pointer]
+                    - generic [ref=e1827] [cursor=pointer]: "2018"
+                - listitem "Popular Shopping Ideas" [ref=e1828]:
+                  - link "Apply 2017 filter to narrow results" [ref=e1830] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004218864091%3A16591230011&dc&qid=1760356733&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_6&ds=v1%3AuIP6XLZ7%2BQSmDYxbpaB7PbKfcG2ajt8%2FLs9opZp%2FBUU
+                    - checkbox [ref=e1833] [cursor=pointer]
+                    - generic [ref=e1835] [cursor=pointer]: "2017"
+                - listitem "Popular Shopping Ideas" [ref=e1836]:
+                  - link "Apply 2015 filter to narrow results" [ref=e1838] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1004218864091%3A10650190011&dc&qid=1760356733&rnid=4972967011&ref=sr_nr_p_n_g-1004218864091_7&ds=v1%3AIBeY3fIzHpHV5fcGstG6wfDQe5FNJl7vwtCML5ozykc
+                    - checkbox [ref=e1841] [cursor=pointer]
+                    - generic [ref=e1843] [cursor=pointer]: "2015"
+            - group "Condition" [ref=e1844]:
+              - heading "Condition" [level=2] [ref=e1845]:
+                - generic [ref=e1846]: Condition
+              - list "Condition" [ref=e1847]:
+                - listitem "Popular Shopping Ideas" [ref=e1848]:
+                  - link "Apply New filter to narrow results" [ref=e1850] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_condition-type%3A2224371011&dc&qid=1760356733&rnid=2224369011&ref=sr_nr_p_n_condition-type_1&ds=v1%3Aq6%2F%2FVg%2B88tg3VyL8GrlJcVfZW6NO7tHc6JH%2BL9VmZ48
+                    - checkbox [ref=e1853] [cursor=pointer]
+                    - generic [ref=e1855] [cursor=pointer]: New
+                - listitem "Popular Shopping Ideas" [ref=e1856]:
+                  - link "Apply Renewed filter to narrow results" [ref=e1858] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_condition-type%3A16907720011&dc&qid=1760356733&rnid=2224369011&ref=sr_nr_p_n_condition-type_2&ds=v1%3Ab6xdrU9MzXUVt7XYIKpWSWq40y%2F8tBJJBYgmKs3aYPw
+                    - checkbox [ref=e1861] [cursor=pointer]
+                    - generic [ref=e1863] [cursor=pointer]: Renewed
+                - listitem "Popular Shopping Ideas" [ref=e1864]:
+                  - link "Apply Used filter to narrow results" [ref=e1866] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_condition-type%3A2224373011&dc&qid=1760356733&rnid=2224369011&ref=sr_nr_p_n_condition-type_3&ds=v1%3AA72wN%2BgP3tuAJIEy40DtKU3Jw4HyTzZ3e9bUb5MV%2Bec
+                    - checkbox [ref=e1869] [cursor=pointer]
+                    - generic [ref=e1871] [cursor=pointer]: Used
+            - group "TV Features" [ref=e1872]:
+              - heading "TV Features" [level=2] [ref=e1873]:
+                - generic [ref=e1874]: TV Features
+              - list "TV Features" [ref=e1875]:
+                - listitem "Popular Shopping Ideas" [ref=e1876]:
+                  - link "Apply Smart TV filter to narrow results" [ref=e1878] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1001660761111%3A6928153011&dc&qid=1760356733&rnid=2443311011&ref=sr_nr_p_n_g-1001660761111_1&ds=v1%3AIx8ha0M0C%2BZDKnsMvu68khVf%2FOGi%2BBARN6qa8BmGQH0
+                    - checkbox [ref=e1881] [cursor=pointer]
+                    - generic [ref=e1883] [cursor=pointer]: Smart TV
+            - group "Mounting Type" [ref=e1884]:
+              - heading "Mounting Type" [level=2] [ref=e1885]:
+                - generic [ref=e1886]: Mounting Type
+              - list "Mounting Type" [ref=e1887]:
+                - listitem "Popular Shopping Ideas" [ref=e1888]:
+                  - link "Apply Table Mount filter to narrow results" [ref=e1890] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003291775111%3A23934139011&dc&qid=1760356733&rnid=23934100011&ref=sr_nr_p_n_g-1003291775111_1&ds=v1%3AYs%2FBPkKwoitt7hZOI9Qf27Vx6TQDaiWmGau8QRc4GK8
+                    - checkbox [ref=e1893] [cursor=pointer]
+                    - generic [ref=e1895] [cursor=pointer]: Table Mount
+                - listitem "Popular Shopping Ideas" [ref=e1896]:
+                  - link "Apply Wall Mount filter to narrow results" [ref=e1898] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003291775111%3A23934138011&dc&qid=1760356733&rnid=23934100011&ref=sr_nr_p_n_g-1003291775111_2&ds=v1%3ANN0jMrK%2FoByaVDKEgRW%2BTE2SD4eQM9axWh6HUgGc%2FuU
+                    - checkbox [ref=e1901] [cursor=pointer]
+                    - generic [ref=e1903] [cursor=pointer]: Wall Mount
+            - group "Connectivity" [ref=e1904]:
+              - heading "Connectivity" [level=2] [ref=e1905]:
+                - generic [ref=e1906]: Connectivity
+              - list "Connectivity" [ref=e1907]:
+                - listitem "Popular Shopping Ideas" [ref=e1908]:
+                  - link "Apply Wi-Fi filter to narrow results" [ref=e1910] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003207971111%3A43549756011&dc&qid=1760356733&rnid=23748998011&ref=sr_nr_p_n_g-1003207971111_1&ds=v1%3AqQrSUzwF7MjAPluEbaL%2BmM4JJFCh6zWu27LApgehpUo
+                    - checkbox [ref=e1913] [cursor=pointer]
+                    - generic [ref=e1915] [cursor=pointer]: Wi-Fi
+                - listitem "Popular Shopping Ideas" [ref=e1916]:
+                  - link "Apply HDMI filter to narrow results" [ref=e1918] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003207971111%3A23749002011&dc&qid=1760356733&rnid=23748998011&ref=sr_nr_p_n_g-1003207971111_2&ds=v1%3A1XXm9fC%2F3tUuBdDDuOJCox0sBRYZDXcJdyDFV0PqIfY
+                    - checkbox [ref=e1921] [cursor=pointer]
+                    - generic [ref=e1923] [cursor=pointer]: HDMI
+                - listitem "Popular Shopping Ideas" [ref=e1924]:
+                  - link "Apply Bluetooth filter to narrow results" [ref=e1926] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003207971111%3A23749001011&dc&qid=1760356733&rnid=23748998011&ref=sr_nr_p_n_g-1003207971111_3&ds=v1%3AQhHSzmbGvbZubAD7WLQ0UATEW7cagA8FYLGQ9Yvx%2BAw
+                    - checkbox [ref=e1929] [cursor=pointer]
+                    - generic [ref=e1931] [cursor=pointer]: Bluetooth
+                - listitem "Popular Shopping Ideas" [ref=e1932]:
+                  - link "Apply USB filter to narrow results" [ref=e1934] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003207971111%3A23749004011&dc&qid=1760356733&rnid=23748998011&ref=sr_nr_p_n_g-1003207971111_4&ds=v1%3AQkr8rUEkNHrN8HL8IdI3ZDAQ6vLFPLaswCZBdbAlJo4
+                    - checkbox [ref=e1937] [cursor=pointer]
+                    - generic [ref=e1939] [cursor=pointer]: USB
+                - listitem "Popular Shopping Ideas" [ref=e1940]:
+                  - link "Apply Ethernet filter to narrow results" [ref=e1942] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003207971111%3A23749005011&dc&qid=1760356733&rnid=23748998011&ref=sr_nr_p_n_g-1003207971111_5&ds=v1%3AVtoqZEmiY0TdGGYceIbEPuwxA8wJQ%2FMAA8%2Bk47YHZKI
+                    - checkbox [ref=e1945] [cursor=pointer]
+                    - generic [ref=e1947] [cursor=pointer]: Ethernet
+                - listitem "Popular Shopping Ideas" [ref=e1948]:
+                  - link "Apply RF filter to narrow results" [ref=e1950] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003207971111%3A23749003011&dc&qid=1760356733&rnid=23748998011&ref=sr_nr_p_n_g-1003207971111_6&ds=v1%3ACOHN6yIottsEozocXfYg7faSvvD1XTsOTl7gFLZQxlU
+                    - checkbox [ref=e1953] [cursor=pointer]
+                    - generic [ref=e1955] [cursor=pointer]: RF
+            - group "Top Brands" [ref=e1956]:
+              - heading "Top Brands" [level=2] [ref=e1957]:
+                - generic [ref=e1958]: Top Brands
+              - list "Top Brands" [ref=e1959]:
+                - listitem "Popular Shopping Ideas" [ref=e1960]:
+                  - link "Apply Top Brands filter to narrow results" [ref=e1962] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101014971069111%3A119653281011&dc&qid=1760356733&rnid=119653280011&ref=sr_nr_p_n_g-101014971069111_1&ds=v1%3ALh3N%2BhM0rC%2BLcH5cjEVhbzX1BCjvyAMTMBjIXZHUJpM
+                    - checkbox [ref=e1965] [cursor=pointer]
+                    - generic [ref=e1967] [cursor=pointer]: Top Brands
+            - group "Supported Internet Services" [ref=e1968]:
+              - heading "Supported Internet Services" [level=2] [ref=e1969]:
+                - generic [ref=e1970]: Supported Internet Services
+              - list "Supported Internet Services" [ref=e1971]:
+                - listitem "Popular Shopping Ideas" [ref=e1972]:
+                  - link "Apply Netflix filter to narrow results" [ref=e1974] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003330408111%3A23953792011&dc&qid=1760356733&rnid=23953778011&ref=sr_nr_p_n_g-1003330408111_1&ds=v1%3At3d1yX86ZzwZahlwC4fbjHtc14aWjvqkncUG3ycK5JE
+                    - checkbox [ref=e1977] [cursor=pointer]
+                    - generic [ref=e1979] [cursor=pointer]: Netflix
+                - listitem "Popular Shopping Ideas" [ref=e1980]:
+                  - link "Apply Browser filter to narrow results" [ref=e1982] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003330408111%3A23953791011&dc&qid=1760356733&rnid=23953778011&ref=sr_nr_p_n_g-1003330408111_2&ds=v1%3ASDIpUuhcxCsIK6v6oHmpsoFGAoibd4PlYq%2Fnwhq46Qg
+                    - checkbox [ref=e1985] [cursor=pointer]
+                    - generic [ref=e1987] [cursor=pointer]: Browser
+                - listitem "Popular Shopping Ideas" [ref=e1988]:
+                  - link "Apply Hulu filter to narrow results" [ref=e1990] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003330408111%3A23953793011&dc&qid=1760356733&rnid=23953778011&ref=sr_nr_p_n_g-1003330408111_3&ds=v1%3ACg4j%2BsdJ0lk6Zxuy54rb6C%2BXN1mQoawVUmU%2FtKTVGKU
+                    - checkbox [ref=e1993] [cursor=pointer]
+                    - generic [ref=e1995] [cursor=pointer]: Hulu
+                - listitem "Popular Shopping Ideas" [ref=e1996]:
+                  - link "Apply YouTube filter to narrow results" [ref=e1998] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003330408111%3A23953782011&dc&qid=1760356733&rnid=23953778011&ref=sr_nr_p_n_g-1003330408111_4&ds=v1%3A4AHTI%2BNsDFmX%2BBFYCeekpRycA5N63dJrxKw6wjLv4ec
+                    - checkbox [ref=e2001] [cursor=pointer]
+                    - generic [ref=e2003] [cursor=pointer]: YouTube
+                - listitem "Popular Shopping Ideas" [ref=e2004]:
+                  - link "Apply Apple TV filter to narrow results" [ref=e2006] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003330408111%3A23953798011&dc&qid=1760356733&rnid=23953778011&ref=sr_nr_p_n_g-1003330408111_5&ds=v1%3AqMFj9iV1%2FsFEbDV%2FSddncdnHVmbaSjnodz1yyXfNegc
+                    - checkbox [ref=e2009] [cursor=pointer]
+                    - generic [ref=e2011] [cursor=pointer]: Apple TV
+                - listitem "Popular Shopping Ideas" [ref=e2012]:
+                  - link "Apply HBO Max filter to narrow results" [ref=e2014] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003330408111%3A23953796011&dc&qid=1760356733&rnid=23953778011&ref=sr_nr_p_n_g-1003330408111_6&ds=v1%3AavTuD5g2KSzFnVyBZKhIetWEDFtN8VBHYuVJwm11gYo
+                    - checkbox [ref=e2017] [cursor=pointer]
+                    - generic [ref=e2019] [cursor=pointer]: HBO Max
+                - listitem "Popular Shopping Ideas" [ref=e2020]:
+                  - link "Apply Prime Video filter to narrow results" [ref=e2022] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003330408111%3A23953790011&dc&qid=1760356733&rnid=23953778011&ref=sr_nr_p_n_g-1003330408111_7&ds=v1%3A3u5X5frXKshoaC%2BdjvhikEENk6Nm4HvAJjkL2ml%2BBcs
+                    - checkbox [ref=e2025] [cursor=pointer]
+                    - generic [ref=e2027] [cursor=pointer]: Prime Video
+            - group "Control Method" [ref=e2028]:
+              - heading "Control Method" [level=2] [ref=e2029]:
+                - generic [ref=e2030]: Control Method
+              - list "Control Method" [ref=e2031]:
+                - listitem "Popular Shopping Ideas" [ref=e2032]:
+                  - link "Apply App filter to narrow results" [ref=e2034] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1002085548111%3A23490057011&dc&qid=1760356733&rnid=23490047011&ref=sr_nr_p_n_g-1002085548111_1&ds=v1%3AwIycfMOnAIQII9uBUH33B1Ymyv%2FPncOwfKM5wAphe2g
+                    - checkbox [ref=e2037] [cursor=pointer]
+                    - generic [ref=e2039] [cursor=pointer]: App
+                - listitem "Popular Shopping Ideas" [ref=e2040]:
+                  - link "Apply Remote filter to narrow results" [ref=e2042] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1002085548111%3A23490054011&dc&qid=1760356733&rnid=23490047011&ref=sr_nr_p_n_g-1002085548111_2&ds=v1%3Ap9f5E3hrAUziI3sREcGham6AGhQJQkkpeM%2BVjWF494k
+                    - checkbox [ref=e2045] [cursor=pointer]
+                    - generic [ref=e2047] [cursor=pointer]: Remote
+                - listitem "Popular Shopping Ideas" [ref=e2048]:
+                  - link "Apply Voice filter to narrow results" [ref=e2050] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1002085548111%3A23490056011&dc&qid=1760356733&rnid=23490047011&ref=sr_nr_p_n_g-1002085548111_3&ds=v1%3AN0Sk1d7GVMdY4LcyUlE7fubgak%2BxRWdtGTad1%2BtUr2Q
+                    - checkbox [ref=e2053] [cursor=pointer]
+                    - generic [ref=e2055] [cursor=pointer]: Voice
+            - group "Screen Type" [ref=e2056]:
+              - heading "Screen Type" [level=2] [ref=e2057]:
+                - generic [ref=e2058]: Screen Type
+              - list "Screen Type" [ref=e2059]:
+                - listitem "Popular Shopping Ideas" [ref=e2060]:
+                  - link "Apply Glossy filter to narrow results" [ref=e2062] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015680631111%3A205120572011&dc&qid=1760356733&rnid=205120571011&ref=sr_nr_p_n_g-101015680631111_1&ds=v1%3AMNZTM%2Fzt8%2FC7EQReShDD25h7MuzL3PYRYQbKK6hks9w
+                    - checkbox [ref=e2065] [cursor=pointer]
+                    - generic [ref=e2067] [cursor=pointer]: Glossy
+            - group "HDMI Ports" [ref=e2068]:
+              - heading "HDMI Ports" [level=2] [ref=e2069]:
+                - generic [ref=e2070]: HDMI Ports
+              - list "HDMI Ports" [ref=e2071]:
+                - listitem "Popular Shopping Ideas" [ref=e2072]:
+                  - link "Apply 1 filter to narrow results" [ref=e2074] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003293678111%3A23944728011&dc&qid=1760356733&rnid=23944717011&ref=sr_nr_p_n_g-1003293678111_1&ds=v1%3ASx5XXoiW6naVqkdp1%2BwAWt76jBBatWtif9cw1%2BOB2Xw
+                    - checkbox [ref=e2077] [cursor=pointer]
+                    - generic [ref=e2079] [cursor=pointer]: "1"
+                - listitem "Popular Shopping Ideas" [ref=e2080]:
+                  - link "Apply 2 filter to narrow results" [ref=e2082] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003293678111%3A23944730011&dc&qid=1760356733&rnid=23944717011&ref=sr_nr_p_n_g-1003293678111_2&ds=v1%3Ao3KNXIfYJNYjy85RnwNo9SpELyiDkQtTonJ%2BKBKGGSg
+                    - checkbox [ref=e2085] [cursor=pointer]
+                    - generic [ref=e2087] [cursor=pointer]: "2"
+                - listitem "Popular Shopping Ideas" [ref=e2088]:
+                  - link "Apply 3 filter to narrow results" [ref=e2090] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003293678111%3A23944726011&dc&qid=1760356733&rnid=23944717011&ref=sr_nr_p_n_g-1003293678111_3&ds=v1%3A42DHdMeQVu896fvYWU89ORUwRQw2SOgG%2FOE7b5kAGqI
+                    - checkbox [ref=e2093] [cursor=pointer]
+                    - generic [ref=e2095] [cursor=pointer]: "3"
+                - listitem "Popular Shopping Ideas" [ref=e2096]:
+                  - link "Apply 4 filter to narrow results" [ref=e2098] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003293678111%3A23944729011&dc&qid=1760356733&rnid=23944717011&ref=sr_nr_p_n_g-1003293678111_4&ds=v1%3AEpP4p6CWs%2BhXQ9%2Bh3t0oprBMh1JQc2VmaC7sXKir5cc
+                    - checkbox [ref=e2101] [cursor=pointer]
+                    - generic [ref=e2103] [cursor=pointer]: "4"
+            - group "Seller" [ref=e2104]:
+              - heading "Seller" [level=2] [ref=e2105]:
+                - generic [ref=e2106]: Seller
+              - list "Seller" [ref=e2107]:
+                - listitem "Popular Shopping Ideas" [ref=e2108]:
+                  - link "Apply Walts TV filter to narrow results" [ref=e2110] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_6%3AA2K7RN1DSQCI9O&dc&qid=1760356733&rnid=303116011&ref=sr_nr_p_6_1&ds=v1%3AuAfRFZLXsYEeb3CjKKKgfwokO90EtUrJVyfvURzzsTU
+                    - checkbox [ref=e2113] [cursor=pointer]
+                    - generic [ref=e2115] [cursor=pointer]: Walts TV
+                - listitem "Popular Shopping Ideas" [ref=e2116]:
+                  - link "Apply Amazon.com filter to narrow results" [ref=e2118] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_6%3AATVPDKIKX0DER&dc&qid=1760356733&rnid=303116011&ref=sr_nr_p_6_2&ds=v1%3AHOoGuig5KNmH9yDeW39DPmNPv04uzZV9v56WOlTlsKk
+                    - checkbox [ref=e2121] [cursor=pointer]
+                    - generic [ref=e2123] [cursor=pointer]: Amazon.com
+                - listitem [ref=e2124]:
+                  - button "See more, Seller" [ref=e2127] [cursor=pointer]:
+                    - generic [ref=e2129] [cursor=pointer]: See more
+            - group "Wattage" [ref=e2130]:
+              - heading "Wattage" [level=2] [ref=e2131]:
+                - generic [ref=e2132]: Wattage
+              - list "Wattage" [ref=e2133]:
+                - listitem "Popular Shopping Ideas" [ref=e2134]:
+                  - link "Apply Up to 18.9 W filter to narrow results" [ref=e2136] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003523275111%3A41943768011&dc&qid=1760356733&rnid=41942098011&ref=sr_nr_p_n_g-1003523275111_1&ds=v1%3ACbmnVj7%2B22tclTMk8XEGJGnjN1SsAQ6%2BKvgG76fTi%2BQ
+                    - checkbox [ref=e2139] [cursor=pointer]
+                    - generic [ref=e2141] [cursor=pointer]: Up to 18.9 W
+                - listitem "Popular Shopping Ideas" [ref=e2142]:
+                  - link "Apply 19.0 to 36.9 W filter to narrow results" [ref=e2144] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003523275111%3A41943766011&dc&qid=1760356733&rnid=41942098011&ref=sr_nr_p_n_g-1003523275111_2&ds=v1%3A5qnZDK4XuMjODfnY99exAewTB9aE3nw%2FwO2zh9LKxdY
+                    - checkbox [ref=e2147] [cursor=pointer]
+                    - generic [ref=e2149] [cursor=pointer]: 19.0 to 36.9 W
+                - listitem "Popular Shopping Ideas" [ref=e2150]:
+                  - link "Apply 37.0 to 54.9 W filter to narrow results" [ref=e2152] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003523275111%3A41943767011&dc&qid=1760356733&rnid=41942098011&ref=sr_nr_p_n_g-1003523275111_3&ds=v1%3AlqGSte3pbPX2zaLDBTEkeS9WkzJ3iLFLUyLaa05azwg
+                    - checkbox [ref=e2155] [cursor=pointer]
+                    - generic [ref=e2157] [cursor=pointer]: 37.0 to 54.9 W
+                - listitem "Popular Shopping Ideas" [ref=e2158]:
+                  - link "Apply 73.0 W & above filter to narrow results" [ref=e2160] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003523275111%3A41943765011&dc&qid=1760356733&rnid=41942098011&ref=sr_nr_p_n_g-1003523275111_4&ds=v1%3A%2BHZ%2FHEX4S2w7s8fUwF6IuVWryhe9q7lLYZU4YKfsUpo
+                    - checkbox [ref=e2163] [cursor=pointer]
+                    - generic [ref=e2165] [cursor=pointer]: 73.0 W & above
+            - group "Video Encoding" [ref=e2166]:
+              - heading "Video Encoding" [level=2] [ref=e2167]:
+                - generic [ref=e2168]: Video Encoding
+              - list "Video Encoding" [ref=e2169]:
+                - listitem "Popular Shopping Ideas" [ref=e2170]:
+                  - link "Apply AVC filter to narrow results" [ref=e2172] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015501924111%3A122269711011&dc&qid=1760356733&rnid=122269535011&ref=sr_nr_p_n_g-101015501924111_1&ds=v1%3A3gQAGMg6Q3gXYzSxYVA184k1fQ0LEqUADTfidCGJBvo
+                    - checkbox [ref=e2175] [cursor=pointer]
+                    - generic [ref=e2177] [cursor=pointer]: AVC
+            - group "Warranty Type" [ref=e2178]:
+              - heading "Warranty Type" [level=2] [ref=e2179]:
+                - generic [ref=e2180]: Warranty Type
+              - list "Warranty Type" [ref=e2181]:
+                - listitem "Popular Shopping Ideas" [ref=e2182]:
+                  - link "Apply Extended filter to narrow results" [ref=e2184] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015364782111%3A121475865011&dc&qid=1760356733&rnid=121475823011&ref=sr_nr_p_n_g-101015364782111_1&ds=v1%3A7eZIU8nfh6zaa3BDY2v9SCIgMa2mtCIRzuBxnwDIyBg
+                    - checkbox [ref=e2187] [cursor=pointer]
+                    - generic [ref=e2189] [cursor=pointer]: Extended
+                - listitem "Popular Shopping Ideas" [ref=e2190]:
+                  - link "Apply Limited filter to narrow results" [ref=e2192] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015364782111%3A121475866011&dc&qid=1760356733&rnid=121475823011&ref=sr_nr_p_n_g-101015364782111_2&ds=v1%3Ag6f0OworL5r5Qjr7kYEQoue%2FNZAU0YMq0eZVMB4Roxk
+                    - checkbox [ref=e2195] [cursor=pointer]
+                    - generic [ref=e2197] [cursor=pointer]: Limited
+            - group "Screen Mirroring Technology" [ref=e2198]:
+              - heading "Screen Mirroring Technology" [level=2] [ref=e2199]:
+                - generic [ref=e2200]: Screen Mirroring Technology
+              - list "Screen Mirroring Technology" [ref=e2201]:
+                - listitem "Popular Shopping Ideas" [ref=e2202]:
+                  - link "Apply Miracast filter to narrow results" [ref=e2204] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015501903111%3A122270133011&dc&qid=1760356733&rnid=122269813011&ref=sr_nr_p_n_g-101015501903111_1&ds=v1%3AJbcTteCs2MmPnYazF3I7%2BrUdZOfLX9oTs2GePIxL%2BlE
+                    - checkbox [ref=e2207] [cursor=pointer]
+                    - generic [ref=e2209] [cursor=pointer]: Miracast
+                - listitem "Popular Shopping Ideas" [ref=e2210]:
+                  - link "Apply SmartShare filter to narrow results" [ref=e2212] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015501903111%3A122270127011&dc&qid=1760356733&rnid=122269813011&ref=sr_nr_p_n_g-101015501903111_2&ds=v1%3AiOCMCrjt1H8ibhIMwEIPflod0RyhXLhdCrdTJUHVUKI
+                    - checkbox [ref=e2215] [cursor=pointer]
+                    - generic [ref=e2217] [cursor=pointer]: SmartShare
+            - group "Water Resistance Level" [ref=e2218]:
+              - heading "Water Resistance Level" [level=2] [ref=e2219]:
+                - generic [ref=e2220]: Water Resistance Level
+              - list "Water Resistance Level" [ref=e2221]:
+                - listitem "Popular Shopping Ideas" [ref=e2222]:
+                  - link "Apply Not Water Resistant filter to narrow results" [ref=e2224] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015502249111%3A122269703011&dc&qid=1760356733&rnid=122269533011&ref=sr_nr_p_n_g-101015502249111_1&ds=v1%3ANbjoJT6M3efcfBe1dEjYxTpAg5ZnviovRokR82q34RM
+                    - checkbox [ref=e2227] [cursor=pointer]
+                    - generic [ref=e2229] [cursor=pointer]: Not Water Resistant
+            - group "Aspect Ratio" [ref=e2230]:
+              - heading "Aspect Ratio" [level=2] [ref=e2231]:
+                - generic [ref=e2232]: Aspect Ratio
+              - list "Aspect Ratio" [ref=e2233]:
+                - listitem "Popular Shopping Ideas" [ref=e2234]:
+                  - link "Apply 16:9 filter to narrow results" [ref=e2236] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015503032111%3A122270093011&dc&qid=1760356733&rnid=122269812011&ref=sr_nr_p_n_g-101015503032111_1&ds=v1%3Aw4oX1MsvzAI40FVH1TZYOEZeBYyHieMlra1Mv3IoJ2U
+                    - checkbox [ref=e2239] [cursor=pointer]
+                    - generic [ref=e2241] [cursor=pointer]: 16:9
+            - group "Item Height Without Stand" [ref=e2242]:
+              - heading "Item Height Without Stand" [level=2] [ref=e2243]:
+                - generic [ref=e2244]: Item Height Without Stand
+              - list "Item Height Without Stand" [ref=e2245]:
+                - listitem "Popular Shopping Ideas" [ref=e2246]:
+                  - link "Apply 25 to 34 in filter to narrow results" [ref=e2248] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506850111%3A122272715011&dc&qid=1760356733&rnid=122272604011&ref=sr_nr_p_n_g-101015506850111_1&ds=v1%3AiTjlyfUTjv8n5iOI6kyq%2F9wRfNENjS%2B0SBrGky4eZbk
+                    - checkbox [ref=e2251] [cursor=pointer]
+                    - generic [ref=e2253] [cursor=pointer]: 25 to 34 in
+                - listitem "Popular Shopping Ideas" [ref=e2254]:
+                  - link "Apply 35 to 39 in filter to narrow results" [ref=e2256] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506850111%3A122272716011&dc&qid=1760356733&rnid=122272604011&ref=sr_nr_p_n_g-101015506850111_2&ds=v1%3A6KOERd8SukQE7IUDcCgCLmf6AfeOdZmaP4pqIVf1ANo
+                    - checkbox [ref=e2259] [cursor=pointer]
+                    - generic [ref=e2261] [cursor=pointer]: 35 to 39 in
+            - group "Wireless Technology" [ref=e2262]:
+              - heading "Wireless Technology" [level=2] [ref=e2263]:
+                - generic [ref=e2264]: Wireless Technology
+              - list "Wireless Technology" [ref=e2265]:
+                - listitem "Popular Shopping Ideas" [ref=e2266]:
+                  - link "Apply Bluetooth filter to narrow results" [ref=e2268] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015502298111%3A122270063011&dc&qid=1760356733&rnid=122269811011&ref=sr_nr_p_n_g-101015502298111_1&ds=v1%3AhMW2MuyhusakVmLOUiBLhsAZH3zI2cpWxkJDKiuFqoQ
+                    - checkbox [ref=e2271] [cursor=pointer]
+                    - generic [ref=e2273] [cursor=pointer]: Bluetooth
+                - listitem "Popular Shopping Ideas" [ref=e2274]:
+                  - link "Apply Wi-Fi filter to narrow results" [ref=e2276] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015502298111%3A122270065011&dc&qid=1760356733&rnid=122269811011&ref=sr_nr_p_n_g-101015502298111_2&ds=v1%3AGeaV%2BoMbjAwbbVrb3MksD6jdb4bmYPifWgunNGr88pA
+                    - checkbox [ref=e2279] [cursor=pointer]
+                    - generic [ref=e2281] [cursor=pointer]: Wi-Fi
+            - group "Features" [ref=e2282]:
+              - heading "Features" [level=2] [ref=e2283]:
+                - generic [ref=e2284]: Features
+              - list "Features" [ref=e2285]:
+                - listitem "Popular Shopping Ideas" [ref=e2286]:
+                  - link "Apply Flat filter to narrow results" [ref=e2288] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003325186111%3A23953107011&dc&qid=1760356733&rnid=23953089011&ref=sr_nr_p_n_g-1003325186111_1&ds=v1%3AU5UKxQ3HrMZbL8M%2FSks%2FT5VVwNbhXu%2FWon4ZgHTcboA
+                    - checkbox [ref=e2291] [cursor=pointer]
+                    - generic [ref=e2293] [cursor=pointer]: Flat
+                - listitem "Popular Shopping Ideas" [ref=e2294]:
+                  - link "Apply Built-In Speaker filter to narrow results" [ref=e2296] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003325186111%3A59171228011&dc&qid=1760356733&rnid=23953089011&ref=sr_nr_p_n_g-1003325186111_2&ds=v1%3AGMH9GlzKY%2BJuda2uQzwTuigTfDP%2FjZu%2FHaJJ%2F1ZKFJk
+                    - checkbox [ref=e2299] [cursor=pointer]
+                    - generic [ref=e2301] [cursor=pointer]: Built-In Speaker
+                - listitem "Popular Shopping Ideas" [ref=e2302]:
+                  - link "Apply Amd freesync filter to narrow results" [ref=e2304] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003325186111%3A23953105011&dc&qid=1760356733&rnid=23953089011&ref=sr_nr_p_n_g-1003325186111_3&ds=v1%3AjHKUYxk4lyAltrj6INAyEI%2BwP%2B3rWRuzDfy0ISbmuoc
+                    - checkbox [ref=e2307] [cursor=pointer]
+                    - generic [ref=e2309] [cursor=pointer]: Amd freesync
+                - listitem "Popular Shopping Ideas" [ref=e2310]:
+                  - link "Apply Browser filter to narrow results" [ref=e2312] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003325186111%3A23953108011&dc&qid=1760356733&rnid=23953089011&ref=sr_nr_p_n_g-1003325186111_4&ds=v1%3ADenUiKJSIDvqvD6%2BXwowBPUBSyQ2mDYp0Jx6mF3QkEY
+                    - checkbox [ref=e2315] [cursor=pointer]
+                    - generic [ref=e2317] [cursor=pointer]: Browser
+                - listitem "Popular Shopping Ideas" [ref=e2318]:
+                  - link "Apply Game Mode filter to narrow results" [ref=e2320] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003325186111%3A122131382011&dc&qid=1760356733&rnid=23953089011&ref=sr_nr_p_n_g-1003325186111_5&ds=v1%3AUmdDebO3k2QNXbG98OegG%2Bt3Ldk%2Fxm38r9lPMt4kTxg
+                    - checkbox [ref=e2323] [cursor=pointer]
+                    - generic [ref=e2325] [cursor=pointer]: Game Mode
+                - listitem "Popular Shopping Ideas" [ref=e2326]:
+                  - link "Apply Miracast filter to narrow results" [ref=e2328] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003325186111%3A23953113011&dc&qid=1760356733&rnid=23953089011&ref=sr_nr_p_n_g-1003325186111_6&ds=v1%3AC%2F6hrtXf1DHA6uUgvqqzBs5VavQ%2B9afcT89rvDeWk4s
+                    - checkbox [ref=e2331] [cursor=pointer]
+                    - generic [ref=e2333] [cursor=pointer]: Miracast
+                - listitem "Popular Shopping Ideas" [ref=e2334]:
+                  - link "Apply Parental Controls filter to narrow results" [ref=e2336] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003325186111%3A23953106011&dc&qid=1760356733&rnid=23953089011&ref=sr_nr_p_n_g-1003325186111_7&ds=v1%3A28ch2G%2B96qly7fF3rX1ckgznGpyBeZVvcvP683%2BeSxg
+                    - checkbox [ref=e2339] [cursor=pointer]
+                    - generic [ref=e2341] [cursor=pointer]: Parental Controls
+                - listitem [ref=e2342]:
+                  - button "See more, Features" [ref=e2345] [cursor=pointer]:
+                    - generic [ref=e2347] [cursor=pointer]: See more
+            - group "Item Width Without Stand" [ref=e2348]:
+              - heading "Item Width Without Stand" [level=2] [ref=e2349]:
+                - generic [ref=e2350]: Item Width Without Stand
+              - list "Item Width Without Stand" [ref=e2351]:
+                - listitem "Popular Shopping Ideas" [ref=e2352]:
+                  - link "Apply 40 to 49 in filter to narrow results" [ref=e2354] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506406111%3A122272713011&dc&qid=1760356733&rnid=122272603011&ref=sr_nr_p_n_g-101015506406111_1&ds=v1%3AONsIQ2qEf1almFYZQTSBG5kVRQcxj%2BGGQz5ArdviJBQ
+                    - checkbox [ref=e2357] [cursor=pointer]
+                    - generic [ref=e2359] [cursor=pointer]: 40 to 49 in
+                - listitem "Popular Shopping Ideas" [ref=e2360]:
+                  - link "Apply 50 to 64 in filter to narrow results" [ref=e2362] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506406111%3A122272712011&dc&qid=1760356733&rnid=122272603011&ref=sr_nr_p_n_g-101015506406111_2&ds=v1%3A4Qh%2BiS5AcKpIWBEOphesn0UPW9J83i3%2F3nKeodZvt%2F4
+                    - checkbox [ref=e2365] [cursor=pointer]
+                    - generic [ref=e2367] [cursor=pointer]: 50 to 64 in
+                - listitem "Popular Shopping Ideas" [ref=e2368]:
+                  - link "Apply 65 in & above filter to narrow results" [ref=e2370] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506406111%3A122272711011&dc&qid=1760356733&rnid=122272603011&ref=sr_nr_p_n_g-101015506406111_3&ds=v1%3ARMetKYNZs1DaiuB1utUuFqe1T91k5xTeLXvum7%2Bvv8Y
+                    - checkbox [ref=e2373] [cursor=pointer]
+                    - generic [ref=e2375] [cursor=pointer]: 65 in & above
+            - group "Voltage" [ref=e2376]:
+              - heading "Voltage" [level=2] [ref=e2377]:
+                - generic [ref=e2378]: Voltage
+              - list "Voltage" [ref=e2379]:
+                - listitem "Popular Shopping Ideas" [ref=e2380]:
+                  - link "Apply 120 to 120 V filter to narrow results" [ref=e2382] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015502188111%3A122269693011&dc&qid=1760356733&rnid=122269530011&ref=sr_nr_p_n_g-101015502188111_1&ds=v1%3A2uuFab9cq8c5UMnTvaJWXKHqbpLBnp98xO36SYZSfZ4
+                    - checkbox [ref=e2385] [cursor=pointer]
+                    - generic [ref=e2387] [cursor=pointer]: 120 to 120 V
+            - group "Compatibility" [ref=e2388]:
+              - heading "Compatibility" [level=2] [ref=e2389]:
+                - generic [ref=e2390]: Compatibility
+              - list "Compatibility" [ref=e2391]:
+                - listitem "Popular Shopping Ideas" [ref=e2392]:
+                  - link "Apply Remote Control filter to narrow results" [ref=e2394] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1001308972111%3A212338246011&dc&qid=1760356733&rnid=19366692011&ref=sr_nr_p_n_g-1001308972111_1&ds=v1%3ARLpai519JXIANH9jLboGwjWPD%2FzD8nYWs3GUhWuRoOQ
+                    - checkbox [ref=e2397] [cursor=pointer]
+                    - generic [ref=e2399] [cursor=pointer]: Remote Control
+                - listitem "Popular Shopping Ideas" [ref=e2400]:
+                  - link "Apply Voice Control filter to narrow results" [ref=e2402] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1001308972111%3A212338251011&dc&qid=1760356733&rnid=19366692011&ref=sr_nr_p_n_g-1001308972111_2&ds=v1%3AzPo0vDoee2r3JbBstHPrxIU8JKOMkPSHfP9DaXwOrXE
+                    - checkbox [ref=e2405] [cursor=pointer]
+                    - generic [ref=e2407] [cursor=pointer]: Voice Control
+            - group "Premium Brands" [ref=e2408]:
+              - heading "Premium Brands" [level=2] [ref=e2409]:
+                - generic [ref=e2410]: Premium Brands
+              - list "Premium Brands" [ref=e2411]:
+                - listitem "Popular Shopping Ideas" [ref=e2412]:
+                  - link "Apply Premium Brands filter to narrow results" [ref=e2414] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_feature_keywords_browse-bin%3A204376014011&dc&qid=1760356733&rnid=204376013011&ref=sr_nr_p_n_feature_keywords_browse-bin_1&ds=v1%3AKNmCrcHzCOIjaflgqmIDJvKYfzyra%2FrYireXe2pHx%2Fk
+                    - checkbox [ref=e2417] [cursor=pointer]
+                    - generic [ref=e2419] [cursor=pointer]: Premium Brands
+            - group "Weight" [ref=e2420]:
+              - heading "Weight" [level=2] [ref=e2421]:
+                - generic [ref=e2422]: Weight
+              - list "Weight" [ref=e2423]:
+                - listitem "Popular Shopping Ideas" [ref=e2424]:
+                  - link "Apply Up to 19 lb filter to narrow results" [ref=e2426] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015503531111%3A122269701011&dc&qid=1760356733&rnid=122269532011&ref=sr_nr_p_n_g-101015503531111_1&ds=v1%3AuFTQXUYafeSmlj2ksHrn8yQBNQTof4AkVi5bDxwv%2FwI
+                    - checkbox [ref=e2429] [cursor=pointer]
+                    - generic [ref=e2431] [cursor=pointer]: Up to 19 lb
+                - listitem "Popular Shopping Ideas" [ref=e2432]:
+                  - link "Apply 20 to 44 lb filter to narrow results" [ref=e2434] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015503531111%3A122269700011&dc&qid=1760356733&rnid=122269532011&ref=sr_nr_p_n_g-101015503531111_2&ds=v1%3AYI3A%2F%2B8Iugr88gBrQZwYPh53wtlweFacklXqUX%2Bwlcw
+                    - checkbox [ref=e2437] [cursor=pointer]
+                    - generic [ref=e2439] [cursor=pointer]: 20 to 44 lb
+                - listitem "Popular Shopping Ideas" [ref=e2440]:
+                  - link "Apply 45 to 64 lb filter to narrow results" [ref=e2442] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015503531111%3A122269699011&dc&qid=1760356733&rnid=122269532011&ref=sr_nr_p_n_g-101015503531111_3&ds=v1%3ASRcQgkh%2BQPB71Pa%2B9qHdl952TFJvL4hZDPZM45UpEDQ
+                    - checkbox [ref=e2445] [cursor=pointer]
+                    - generic [ref=e2447] [cursor=pointer]: 45 to 64 lb
+                - listitem "Popular Shopping Ideas" [ref=e2448]:
+                  - link "Apply 65 lb & above filter to narrow results" [ref=e2450] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015503531111%3A122269698011&dc&qid=1760356733&rnid=122269532011&ref=sr_nr_p_n_g-101015503531111_4&ds=v1%3Ad%2Bvoy%2FK7mCDVmI2k1wXn3tFwFGJq9MvxfrBFM7yl%2Be0
+                    - checkbox [ref=e2453] [cursor=pointer]
+                    - generic [ref=e2455] [cursor=pointer]: 65 lb & above
+            - group "Audio Output Mode" [ref=e2456]:
+              - heading "Audio Output Mode" [level=2] [ref=e2457]:
+                - generic [ref=e2458]: Audio Output Mode
+              - list "Audio Output Mode" [ref=e2459]:
+                - listitem "Popular Shopping Ideas" [ref=e2460]:
+                  - link "Apply Digital filter to narrow results" [ref=e2462] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015503279111%3A122269684011&dc&qid=1760356733&rnid=122269528011&ref=sr_nr_p_n_g-101015503279111_1&ds=v1%3ANf8PE%2FLTCtTZv2XFbNV06P4CdbzgnteA8HxHowgTDKg
+                    - checkbox [ref=e2465] [cursor=pointer]
+                    - generic [ref=e2467] [cursor=pointer]: Digital
+                - listitem "Popular Shopping Ideas" [ref=e2468]:
+                  - link "Apply Surround filter to narrow results" [ref=e2470] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015503279111%3A122269683011&dc&qid=1760356733&rnid=122269528011&ref=sr_nr_p_n_g-101015503279111_2&ds=v1%3AKPyScbNjXyoaQ7HAA5fp30YEIZ%2BnGaIBde8qe4W4Cik
+                    - checkbox [ref=e2473] [cursor=pointer]
+                    - generic [ref=e2475] [cursor=pointer]: Surround
+            - group "Line Voltage" [ref=e2476]:
+              - heading "Line Voltage" [level=2] [ref=e2477]:
+                - generic [ref=e2478]: Line Voltage
+              - list "Line Voltage" [ref=e2479]:
+                - listitem "Popular Shopping Ideas" [ref=e2480]:
+                  - link "Apply 100-240 VAC 50-60 Hz filter to narrow results" [ref=e2482] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015503550111%3A122269694011&dc&qid=1760356733&rnid=122269531011&ref=sr_nr_p_n_g-101015503550111_1&ds=v1%3A4haTv2hxvC0yaANQHdRt%2BEO4Uq3UDCUqe5vQpBORWdo
+                    - checkbox [ref=e2485] [cursor=pointer]
+                    - generic [ref=e2487] [cursor=pointer]: 100-240 VAC 50-60 Hz
+                - listitem "Popular Shopping Ideas" [ref=e2488]:
+                  - link "Apply 110 VAC 60 Hz filter to narrow results" [ref=e2490] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015503550111%3A122269697011&dc&qid=1760356733&rnid=122269531011&ref=sr_nr_p_n_g-101015503550111_2&ds=v1%3AIQyv2xjYaQCm%2FUZ%2FDJp27KXKVyCHqLOepZTSdsvj24k
+                    - checkbox [ref=e2493] [cursor=pointer]
+                    - generic [ref=e2495] [cursor=pointer]: 110 VAC 60 Hz
+            - group "Operating System" [ref=e2496]:
+              - heading "Operating System" [level=2] [ref=e2497]:
+                - generic [ref=e2498]: Operating System
+              - list "Operating System" [ref=e2499]:
+                - listitem "Popular Shopping Ideas" [ref=e2500]:
+                  - link "Apply Android filter to narrow results" [ref=e2502] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101016028402111%3A205632984011&dc&qid=1760356733&rnid=205632970011&ref=sr_nr_p_n_g-101016028402111_1&ds=v1%3A22S8D%2Bb5pSDA%2FTuxPxOoPb6akxjD%2BaqgtxHy%2FqvmjbY
+                    - checkbox [ref=e2505] [cursor=pointer]
+                    - generic [ref=e2507] [cursor=pointer]: Android
+                - listitem "Popular Shopping Ideas" [ref=e2508]:
+                  - link "Apply FireOS filter to narrow results" [ref=e2510] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101016028402111%3A205632983011&dc&qid=1760356733&rnid=205632970011&ref=sr_nr_p_n_g-101016028402111_2&ds=v1%3A%2FNuKWsTSsI3RPB8uaecYAEVM%2FvtD2dd7UEBuX1ahpHE
+                    - checkbox [ref=e2513] [cursor=pointer]
+                    - generic [ref=e2515] [cursor=pointer]: FireOS
+                - listitem "Popular Shopping Ideas" [ref=e2516]:
+                  - link "Apply Tizen filter to narrow results" [ref=e2518] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101016028402111%3A205632976011&dc&qid=1760356733&rnid=205632970011&ref=sr_nr_p_n_g-101016028402111_3&ds=v1%3AMs%2BAEMCy%2F2X4xj6ujRJuWyYItjeGdGVvFYm%2FAD98mxg
+                    - checkbox [ref=e2521] [cursor=pointer]
+                    - generic [ref=e2523] [cursor=pointer]: Tizen
+            - group "Item Package Width" [ref=e2524]:
+              - heading "Item Package Width" [level=2] [ref=e2525]:
+                - generic [ref=e2526]: Item Package Width
+              - list "Item Package Width" [ref=e2527]:
+                - listitem "Popular Shopping Ideas" [ref=e2528]:
+                  - link "Apply Up to 9 in filter to narrow results" [ref=e2530] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506726111%3A122272691011&dc&qid=1760356733&rnid=122272598011&ref=sr_nr_p_n_g-101015506726111_1&ds=v1%3AAsgo8Jaw%2Bay4Eh9rvdTB9aHU23ht9ttL49woacmB2wg
+                    - checkbox [ref=e2533] [cursor=pointer]
+                    - generic [ref=e2535] [cursor=pointer]: Up to 9 in
+                - listitem "Popular Shopping Ideas" [ref=e2536]:
+                  - link "Apply 15 to 24 in filter to narrow results" [ref=e2538] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506726111%3A122272693011&dc&qid=1760356733&rnid=122272598011&ref=sr_nr_p_n_g-101015506726111_2&ds=v1%3AeH6WuHOXOQK06eRzBE5M4ONLXfSWj%2BVB%2FU4uUjODx5g
+                    - checkbox [ref=e2541] [cursor=pointer]
+                    - generic [ref=e2543] [cursor=pointer]: 15 to 24 in
+                - listitem "Popular Shopping Ideas" [ref=e2544]:
+                  - link "Apply 25 in & above filter to narrow results" [ref=e2546] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506726111%3A122272692011&dc&qid=1760356733&rnid=122272598011&ref=sr_nr_p_n_g-101015506726111_3&ds=v1%3AIHCs%2B3Gg2b6AdwG7bQ4olY%2FpllRZCT%2BrAGFHnY5iCIg
+                    - checkbox [ref=e2549] [cursor=pointer]
+                    - generic [ref=e2551] [cursor=pointer]: 25 in & above
+            - group "Item Weight Without Stand" [ref=e2552]:
+              - heading "Item Weight Without Stand" [level=2] [ref=e2553]:
+                - generic [ref=e2554]: Item Weight Without Stand
+              - list "Item Weight Without Stand" [ref=e2555]:
+                - listitem "Popular Shopping Ideas" [ref=e2556]:
+                  - link "Apply Up to 19 lb filter to narrow results" [ref=e2558] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015505972111%3A122272154011&dc&qid=1760356733&rnid=122272106011&ref=sr_nr_p_n_g-101015505972111_1&ds=v1%3AD%2B%2BuKO5UIxUkfKlL1%2F4%2FyaakTDkiYiLid1GhMB1LYBY
+                    - checkbox [ref=e2561] [cursor=pointer]
+                    - generic [ref=e2563] [cursor=pointer]: Up to 19 lb
+                - listitem "Popular Shopping Ideas" [ref=e2564]:
+                  - link "Apply 20 to 34 lb filter to narrow results" [ref=e2566] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015505972111%3A122272155011&dc&qid=1760356733&rnid=122272106011&ref=sr_nr_p_n_g-101015505972111_2&ds=v1%3AesZZaSAkC1w%2FSDT3o6v4s8wXPvH3qyOt6LB5aRWorz4
+                    - checkbox [ref=e2569] [cursor=pointer]
+                    - generic [ref=e2571] [cursor=pointer]: 20 to 34 lb
+                - listitem "Popular Shopping Ideas" [ref=e2572]:
+                  - link "Apply 35 to 49 lb filter to narrow results" [ref=e2574] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015505972111%3A122272153011&dc&qid=1760356733&rnid=122272106011&ref=sr_nr_p_n_g-101015505972111_3&ds=v1%3AyVD54ilDamhu4qOetwAxxyubfVlBozj8kPIgmMgOuVk
+                    - checkbox [ref=e2577] [cursor=pointer]
+                    - generic [ref=e2579] [cursor=pointer]: 35 to 49 lb
+                - listitem "Popular Shopping Ideas" [ref=e2580]:
+                  - link "Apply 50 lb & above filter to narrow results" [ref=e2582] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015505972111%3A122272156011&dc&qid=1760356733&rnid=122272106011&ref=sr_nr_p_n_g-101015505972111_4&ds=v1%3AuDepwDOarHFfPrrAGTjePx6BtIu87XsZB4XrKbOK55A
+                    - checkbox [ref=e2585] [cursor=pointer]
+                    - generic [ref=e2587] [cursor=pointer]: 50 lb & above
+            - group "Depth" [ref=e2588]:
+              - heading "Depth" [level=2] [ref=e2589]:
+                - generic [ref=e2590]: Depth
+              - list "Depth" [ref=e2591]:
+                - listitem "Popular Shopping Ideas" [ref=e2592]:
+                  - link "Apply Up to 8.9 in filter to narrow results" [ref=e2594] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506708111%3A122272706011&dc&qid=1760356733&rnid=122272601011&ref=sr_nr_p_n_g-101015506708111_1&ds=v1%3ApVquIqa4z17BIbpiRSPngtAIGdkgWnNzuohSkKltGVU
+                    - checkbox [ref=e2597] [cursor=pointer]
+                    - generic [ref=e2599] [cursor=pointer]: Up to 8.9 in
+                - listitem "Popular Shopping Ideas" [ref=e2600]:
+                  - link "Apply 9 to 10.9 in filter to narrow results" [ref=e2602] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506708111%3A122272705011&dc&qid=1760356733&rnid=122272601011&ref=sr_nr_p_n_g-101015506708111_2&ds=v1%3A0B5PIfB5uRa64pF1BOThwcxHOGunSipezrnP3EMeQ1I
+                    - checkbox [ref=e2605] [cursor=pointer]
+                    - generic [ref=e2607] [cursor=pointer]: 9 to 10.9 in
+                - listitem "Popular Shopping Ideas" [ref=e2608]:
+                  - link "Apply 13 in & above filter to narrow results" [ref=e2610] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506708111%3A122272703011&dc&qid=1760356733&rnid=122272601011&ref=sr_nr_p_n_g-101015506708111_3&ds=v1%3ATpp5OhMPXlRDVgjXAS1NEm1ZCbww2bb%2BTQm2%2BNYUqsM
+                    - checkbox [ref=e2613] [cursor=pointer]
+                    - generic [ref=e2615] [cursor=pointer]: 13 in & above
+            - group "Item Package Height" [ref=e2616]:
+              - heading "Item Package Height" [level=2] [ref=e2617]:
+                - generic [ref=e2618]: Item Package Height
+              - list "Item Package Height" [ref=e2619]:
+                - listitem "Popular Shopping Ideas" [ref=e2620]:
+                  - link "Apply 25 to 34 in filter to narrow results" [ref=e2622] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506517111%3A122272707011&dc&qid=1760356733&rnid=122272602011&ref=sr_nr_p_n_g-101015506517111_1&ds=v1%3A5VoIzJPhaNQzH1USTwBHKoaUkJJOW5pzEzQyYA4IWWs
+                    - checkbox [ref=e2625] [cursor=pointer]
+                    - generic [ref=e2627] [cursor=pointer]: 25 to 34 in
+                - listitem "Popular Shopping Ideas" [ref=e2628]:
+                  - link "Apply 35 to 49 in filter to narrow results" [ref=e2630] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506517111%3A122272710011&dc&qid=1760356733&rnid=122272602011&ref=sr_nr_p_n_g-101015506517111_2&ds=v1%3AFrD1dQThGbGH%2BnVF6ZAdUk%2F3Orne2yjFyFhwkWxjDcM
+                    - checkbox [ref=e2633] [cursor=pointer]
+                    - generic [ref=e2635] [cursor=pointer]: 35 to 49 in
+                - listitem "Popular Shopping Ideas" [ref=e2636]:
+                  - link "Apply 50 in & above filter to narrow results" [ref=e2638] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506517111%3A122272708011&dc&qid=1760356733&rnid=122272602011&ref=sr_nr_p_n_g-101015506517111_3&ds=v1%3AmEU4l%2BwzbQJjQZE4K%2Fhz8ek26cOXbIvVYEIZ%2Bu%2FeMxo
+                    - checkbox [ref=e2641] [cursor=pointer]
+                    - generic [ref=e2643] [cursor=pointer]: 50 in & above
+            - group "Power Consumption" [ref=e2644]:
+              - heading "Power Consumption" [level=2] [ref=e2645]:
+                - generic [ref=e2646]: Power Consumption
+              - list "Power Consumption" [ref=e2647]:
+                - listitem "Popular Shopping Ideas" [ref=e2648]:
+                  - link "Apply Up to 34 W filter to narrow results" [ref=e2650] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015501892111%3A122268461011&dc&qid=1760356733&rnid=122268209011&ref=sr_nr_p_n_g-101015501892111_1&ds=v1%3AndDJOfz5Lm1hDJRWbZHhaazA%2Fi4GmjrKAIDEYPO8R0g
+                    - checkbox [ref=e2653] [cursor=pointer]
+                    - generic [ref=e2655] [cursor=pointer]: Up to 34 W
+                - listitem "Popular Shopping Ideas" [ref=e2656]:
+                  - link "Apply 35 to 74 W filter to narrow results" [ref=e2658] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015501892111%3A122268462011&dc&qid=1760356733&rnid=122268209011&ref=sr_nr_p_n_g-101015501892111_2&ds=v1%3AnySYJdWMQBdWTeUAmpslRKpWN%2BeeUh14aMz7s6Rc7Iw
+                    - checkbox [ref=e2661] [cursor=pointer]
+                    - generic [ref=e2663] [cursor=pointer]: 35 to 74 W
+                - listitem "Popular Shopping Ideas" [ref=e2664]:
+                  - link "Apply 100 W & above filter to narrow results" [ref=e2666] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015501892111%3A122268463011&dc&qid=1760356733&rnid=122268209011&ref=sr_nr_p_n_g-101015501892111_3&ds=v1%3A7TT0A96UjFHwSNl3Zu4Sz2U9I29EDg2Q4Nm%2BeQ6TXQo
+                    - checkbox [ref=e2669] [cursor=pointer]
+                    - generic [ref=e2671] [cursor=pointer]: 100 W & above
+            - group "Width" [ref=e2672]:
+              - heading "Width" [level=2] [ref=e2673]:
+                - generic [ref=e2674]: Width
+              - list "Width" [ref=e2675]:
+                - listitem "Popular Shopping Ideas" [ref=e2676]:
+                  - link "Apply Up to 39 in filter to narrow results" [ref=e2678] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506805111%3A122272701011&dc&qid=1760356733&rnid=122272600011&ref=sr_nr_p_n_g-101015506805111_1&ds=v1%3AAX9ZNTA626MmHsk5pP8gwATEpnRHv8lSwo%2FJtBR2BGE
+                    - checkbox [ref=e2681] [cursor=pointer]
+                    - generic [ref=e2683] [cursor=pointer]: Up to 39 in
+                - listitem "Popular Shopping Ideas" [ref=e2684]:
+                  - link "Apply 40 to 49 in filter to narrow results" [ref=e2686] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506805111%3A122272702011&dc&qid=1760356733&rnid=122272600011&ref=sr_nr_p_n_g-101015506805111_2&ds=v1%3AAzqex0OOJ4y14Lfn%2BUE%2B6THD0YVWcYdW%2FKuOeJLLJAw
+                    - checkbox [ref=e2689] [cursor=pointer]
+                    - generic [ref=e2691] [cursor=pointer]: 40 to 49 in
+                - listitem "Popular Shopping Ideas" [ref=e2692]:
+                  - link "Apply 50 to 59 in filter to narrow results" [ref=e2694] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506805111%3A122272699011&dc&qid=1760356733&rnid=122272600011&ref=sr_nr_p_n_g-101015506805111_3&ds=v1%3AnxxFfjNOGVRl28WcJZIzI61%2FIpNENLxlJ2vWCJYkRtA
+                    - checkbox [ref=e2697] [cursor=pointer]
+                    - generic [ref=e2699] [cursor=pointer]: 50 to 59 in
+                - listitem "Popular Shopping Ideas" [ref=e2700]:
+                  - link "Apply 60 in & above filter to narrow results" [ref=e2702] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506805111%3A122272700011&dc&qid=1760356733&rnid=122272600011&ref=sr_nr_p_n_g-101015506805111_4&ds=v1%3AH6BPyDJ3YPTMVmkPDzhkYL6CGRhfR4%2FHSZ%2Fh%2F4TSKpI
+                    - checkbox [ref=e2705] [cursor=pointer]
+                    - generic [ref=e2707] [cursor=pointer]: 60 in & above
+            - group "Parental Control Technology" [ref=e2708]:
+              - heading "Parental Control Technology" [level=2] [ref=e2709]:
+                - generic [ref=e2710]: Parental Control Technology
+              - list "Parental Control Technology" [ref=e2711]:
+                - listitem "Popular Shopping Ideas" [ref=e2712]:
+                  - link "Apply V-Chip filter to narrow results" [ref=e2714] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015501845111%3A122268470011&dc&qid=1760356733&rnid=122268211011&ref=sr_nr_p_n_g-101015501845111_1&ds=v1%3AkH%2BDApAzumkpOGD6yVsBccjsdJgqUjA0tNTiWHUsnVE
+                    - checkbox [ref=e2717] [cursor=pointer]
+                    - generic [ref=e2719] [cursor=pointer]: V-Chip
+            - group "Viewing Angle" [ref=e2720]:
+              - heading "Viewing Angle" [level=2] [ref=e2721]:
+                - generic [ref=e2722]: Viewing Angle
+              - list "Viewing Angle" [ref=e2723]:
+                - listitem "Popular Shopping Ideas" [ref=e2724]:
+                  - link "Apply Up to 168 ° filter to narrow results" [ref=e2726] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015502128111%3A122269707011&dc&qid=1760356733&rnid=122269534011&ref=sr_nr_p_n_g-101015502128111_1&ds=v1%3Ac%2BAzAN0RD2PcG52pLzID%2F5%2F%2BKO0znEUxZBEde%2BaiCB4
+                    - checkbox [ref=e2729] [cursor=pointer]
+                    - generic [ref=e2731] [cursor=pointer]: Up to 168 °
+                - listitem "Popular Shopping Ideas" [ref=e2732]:
+                  - link "Apply 169 to 172 ° filter to narrow results" [ref=e2734] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015502128111%3A122269708011&dc&qid=1760356733&rnid=122269534011&ref=sr_nr_p_n_g-101015502128111_2&ds=v1%3AmlN%2B6FtnmGHOnv%2Fy6kYs22ge9pkyfk4Yy6pPrUpk64I
+                    - checkbox [ref=e2737] [cursor=pointer]
+                    - generic [ref=e2739] [cursor=pointer]: 169 to 172 °
+                - listitem "Popular Shopping Ideas" [ref=e2740]:
+                  - link "Apply 177 ° & above filter to narrow results" [ref=e2742] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015502128111%3A122269709011&dc&qid=1760356733&rnid=122269534011&ref=sr_nr_p_n_g-101015502128111_3&ds=v1%3AnxS%2FTX%2FZUy86ffPwcMqByhspGsogrKovo%2BlPOpevE1w
+                    - checkbox [ref=e2745] [cursor=pointer]
+                    - generic [ref=e2747] [cursor=pointer]: 177 ° & above
+            - group "Maximum Display Brightness" [ref=e2748]:
+              - heading "Maximum Display Brightness" [level=2] [ref=e2749]:
+                - generic [ref=e2750]: Maximum Display Brightness
+              - list "Maximum Display Brightness" [ref=e2751]:
+                - listitem "Popular Shopping Ideas" [ref=e2752]:
+                  - link "Apply 250 to 449 filter to narrow results" [ref=e2754] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506046111%3A122272152011&dc&qid=1760356733&rnid=122272105011&ref=sr_nr_p_n_g-101015506046111_1&ds=v1%3AzkUg5GsclZggibExmh2tNLoEvieogwCJPCm%2BkiOVyB0
+                    - checkbox [ref=e2757] [cursor=pointer]
+                    - generic [ref=e2759] [cursor=pointer]: 250 to 449
+                - listitem "Popular Shopping Ideas" [ref=e2760]:
+                  - link "Apply 450 to 699 filter to narrow results" [ref=e2762] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506046111%3A122272151011&dc&qid=1760356733&rnid=122272105011&ref=sr_nr_p_n_g-101015506046111_2&ds=v1%3A7KhGWElM0dmU35F8uUSAMGYkdYml1gqhVESpAmxpGJg
+                    - checkbox [ref=e2765] [cursor=pointer]
+                    - generic [ref=e2767] [cursor=pointer]: 450 to 699
+                - listitem "Popular Shopping Ideas" [ref=e2768]:
+                  - link "Apply 700 & above filter to narrow results" [ref=e2770] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506046111%3A122272150011&dc&qid=1760356733&rnid=122272105011&ref=sr_nr_p_n_g-101015506046111_3&ds=v1%3AkYa%2BOVyNSMCUC%2FVxvs7SfLHU%2BiMx75xrbbywVerH%2FG4
+                    - checkbox [ref=e2773] [cursor=pointer]
+                    - generic [ref=e2775] [cursor=pointer]: 700 & above
+            - group "Height" [ref=e2776]:
+              - heading "Height" [level=2] [ref=e2777]:
+                - generic [ref=e2778]: Height
+              - list "Height" [ref=e2779]:
+                - listitem "Popular Shopping Ideas" [ref=e2780]:
+                  - link "Apply Up to 29 in filter to narrow results" [ref=e2782] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506821111%3A122272698011&dc&qid=1760356733&rnid=122272599011&ref=sr_nr_p_n_g-101015506821111_1&ds=v1%3AfsEvAsBrix%2BX1XtYzt%2F3S8Dr6eQiJHlUPjgh%2BJdq2%2F8
+                    - checkbox [ref=e2785] [cursor=pointer]
+                    - generic [ref=e2787] [cursor=pointer]: Up to 29 in
+                - listitem "Popular Shopping Ideas" [ref=e2788]:
+                  - link "Apply 30 to 34 in filter to narrow results" [ref=e2790] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506821111%3A122272696011&dc&qid=1760356733&rnid=122272599011&ref=sr_nr_p_n_g-101015506821111_2&ds=v1%3AMQfJYtDIyMQK0ghLEenFG8I%2BsYZVofuHQEjwJTMLj24
+                    - checkbox [ref=e2793] [cursor=pointer]
+                    - generic [ref=e2795] [cursor=pointer]: 30 to 34 in
+                - listitem "Popular Shopping Ideas" [ref=e2796]:
+                  - link "Apply 35 to 39 in filter to narrow results" [ref=e2798] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506821111%3A122272697011&dc&qid=1760356733&rnid=122272599011&ref=sr_nr_p_n_g-101015506821111_3&ds=v1%3AwK0jO7gJVJ382mF6PwAgRt1lJ6Ovd0XZNFKGD9BvZyQ
+                    - checkbox [ref=e2801] [cursor=pointer]
+                    - generic [ref=e2803] [cursor=pointer]: 35 to 39 in
+                - listitem "Popular Shopping Ideas" [ref=e2804]:
+                  - link "Apply 40 in & above filter to narrow results" [ref=e2806] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506821111%3A122272695011&dc&qid=1760356733&rnid=122272599011&ref=sr_nr_p_n_g-101015506821111_4&ds=v1%3As7NeTsdchPS4YYiLPey%2BwOJwNGN6eyecru0ui8FCoIs
+                    - checkbox [ref=e2809] [cursor=pointer]
+                    - generic [ref=e2811] [cursor=pointer]: 40 in & above
+            - group "Item Package Length" [ref=e2812]:
+              - heading "Item Package Length" [level=2] [ref=e2813]:
+                - generic [ref=e2814]: Item Package Length
+              - list "Item Package Length" [ref=e2815]:
+                - listitem "Popular Shopping Ideas" [ref=e2816]:
+                  - link "Apply Up to 19 in filter to narrow results" [ref=e2818] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506620111%3A122272689011&dc&qid=1760356733&rnid=122272597011&ref=sr_nr_p_n_g-101015506620111_1&ds=v1%3AsYj5z0HowK%2F3CKOsmVg8CSYSG2TDdi9%2F4%2BP9qkRwmHI
+                    - checkbox [ref=e2821] [cursor=pointer]
+                    - generic [ref=e2823] [cursor=pointer]: Up to 19 in
+                - listitem "Popular Shopping Ideas" [ref=e2824]:
+                  - link "Apply 40 to 59 in filter to narrow results" [ref=e2826] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506620111%3A122272690011&dc&qid=1760356733&rnid=122272597011&ref=sr_nr_p_n_g-101015506620111_2&ds=v1%3AAJ3nNz%2FcIRX0Z4CNzCEp15tWTveRC38tQ6J%2FBEwyQWU
+                    - checkbox [ref=e2829] [cursor=pointer]
+                    - generic [ref=e2831] [cursor=pointer]: 40 to 59 in
+                - listitem "Popular Shopping Ideas" [ref=e2832]:
+                  - link "Apply 60 in & above filter to narrow results" [ref=e2834] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101015506620111%3A122272688011&dc&qid=1760356733&rnid=122272597011&ref=sr_nr_p_n_g-101015506620111_3&ds=v1%3ADPi4RmLDR1D16ZhWL%2BL9XVkJQgUqye%2BCdMEdcDZb3Hs
+                    - checkbox [ref=e2837] [cursor=pointer]
+                    - generic [ref=e2839] [cursor=pointer]: 60 in & above
+            - group "Audio Input" [ref=e2840]:
+              - heading "Audio Input" [level=2] [ref=e2841]:
+                - generic [ref=e2842]: Audio Input
+              - list "Audio Input" [ref=e2843]:
+                - listitem "Popular Shopping Ideas" [ref=e2844]:
+                  - link "Apply HDMI filter to narrow results" [ref=e2846] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003374377111%3A24003592011&dc&qid=1760356733&rnid=24003323011&ref=sr_nr_p_n_g-1003374377111_1&ds=v1%3AQ6%2BdGxQyC3z8LH6%2Bn600dReKSAOXDMhbqooeuHfaroo
+                    - checkbox [ref=e2849] [cursor=pointer]
+                    - generic [ref=e2851] [cursor=pointer]: HDMI
+                - listitem "Popular Shopping Ideas" [ref=e2852]:
+                  - link "Apply Optical filter to narrow results" [ref=e2854] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003374377111%3A24003595011&dc&qid=1760356733&rnid=24003323011&ref=sr_nr_p_n_g-1003374377111_2&ds=v1%3AadecqNSapAStqe%2FiF54XYMYHzIzBV3DXGIdlobt0S88
+                    - checkbox [ref=e2857] [cursor=pointer]
+                    - generic [ref=e2859] [cursor=pointer]: Optical
+                - listitem "Popular Shopping Ideas" [ref=e2860]:
+                  - link "Apply USB filter to narrow results" [ref=e2862] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-1003374377111%3A121469550011&dc&qid=1760356733&rnid=24003323011&ref=sr_nr_p_n_g-1003374377111_3&ds=v1%3AlFJYlCBHv6RNwTyrrtwWfvpdfvIM9PZQM8wY1PDNNfg
+                    - checkbox [ref=e2865] [cursor=pointer]
+                    - generic [ref=e2867] [cursor=pointer]: USB
+            - group "HDR Format Supported" [ref=e2868]:
+              - heading "HDR Format Supported" [level=2] [ref=e2869]:
+                - generic [ref=e2870]: HDR Format Supported
+              - list "HDR Format Supported" [ref=e2871]:
+                - listitem "Popular Shopping Ideas" [ref=e2872]:
+                  - link "Apply HDR10 filter to narrow results" [ref=e2874] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101014793910111%3A116422846011&dc&qid=1760356733&rnid=116422771011&ref=sr_nr_p_n_g-101014793910111_1&ds=v1%3AVo6cnhNtVoYx2ST3nKo9wiPV8UfCihnJdzQDL0C6mGs
+                    - checkbox [ref=e2877] [cursor=pointer]
+                    - generic [ref=e2879] [cursor=pointer]: HDR10
+                - listitem "Popular Shopping Ideas" [ref=e2880]:
+                  - link "Apply HDR10+ filter to narrow results" [ref=e2882] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101014793910111%3A116422843011&dc&qid=1760356733&rnid=116422771011&ref=sr_nr_p_n_g-101014793910111_2&ds=v1%3AiPWMINgAHMlFej28KgRy%2Ba1e%2FBvocU%2FI2bZpo%2BQQU6c
+                    - checkbox [ref=e2885] [cursor=pointer]
+                    - generic [ref=e2887] [cursor=pointer]: HDR10+
+                - listitem "Popular Shopping Ideas" [ref=e2888]:
+                  - link "Apply HLG filter to narrow results" [ref=e2890] [cursor=pointer]:
+                    - /url: /s?k=samsung+tv&rh=n%3A21513596011%2Cp_n_g-101014793910111%3A116422847011&dc&qid=1760356733&rnid=116422771011&ref=sr_nr_p_n_g-101014793910111_3&ds=v1%3AoA0QrnXiuUWcw8MDiVKYkSH1H6DNdXweLYQCJqYqSZs
+                    - checkbox [ref=e2893] [cursor=pointer]
+                    - generic [ref=e2895] [cursor=pointer]: HLG
+          - generic [ref=e2899]:
+            - iframe [ref=e2900]:
+              - generic [ref=f2e3]:
+                - generic [ref=f2e4]: Sponsored Ad. Brand logo. Product image. Terracotta/Multi Area Rug, by Loloi Chris Loves… 183.04
+                - link "Sponsored Ad. Brand logo. Product image. Terracotta/Multi Area Rug, by Loloi Chris Loves… 183.04" [ref=f2e7] [cursor=pointer]:
+                  - /url: https://www.amazon.com/dp/B08MY79DZ3?aref=2xPEEehsTm&aaxitk=c16fb65280909c1bd29f1213d4cc2a65&language=en_US&pd_rd_plhdr=t&smid=ATVPDKIKX0DER&ref=dacx_dp_585521875649778896_585446803823156465
+                - generic [ref=f2e8]:
+                  - img "Brand logo" [ref=f2e12]
+                  - generic [ref=f2e15]: Area rugs for the thoughtfully layered home
+                  - img "Product image" [ref=f2e19]
+            - button "Leave feedback on Sponsored ad" [ref=e2902] [cursor=pointer]:
+              - generic [ref=e2903] [cursor=pointer]: Sponsored
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=e2905]:
+    - button "Back to top" [ref=e2906]:
+      - generic [ref=e2908]: Back to top
+    - generic [ref=e2909]:
+      - generic [ref=e2910]:
+        - heading "Get to Know Us" [level=6] [ref=e2911]
+        - list [ref=e2912]:
+          - listitem [ref=e2913]:
+            - link "Careers" [ref=e2914] [cursor=pointer]:
+              - /url: https://www.amazon.jobs
+          - listitem [ref=e2915]:
+            - link "Blog" [ref=e2916] [cursor=pointer]:
+              - /url: https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e2917]:
+            - link "About Amazon" [ref=e2918] [cursor=pointer]:
+              - /url: https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e2919]:
+            - link "Investor Relations" [ref=e2920] [cursor=pointer]:
+              - /url: https://www.amazon.com/ir
+          - listitem [ref=e2921]:
+            - link "Amazon Devices" [ref=e2922] [cursor=pointer]:
+              - /url: /gp/browse.html?node=2102313011&ref_=footer_devices
+          - listitem [ref=e2923]:
+            - link "Amazon Science" [ref=e2924] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=e2926]:
+        - heading "Make Money with Us" [level=6] [ref=e2927]
+        - list [ref=e2928]:
+          - listitem [ref=e2929]:
+            - link "Sell products on Amazon" [ref=e2930] [cursor=pointer]:
+              - /url: https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa
+          - listitem [ref=e2931]:
+            - link "Sell on Amazon Business" [ref=e2932] [cursor=pointer]:
+              - /url: https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b
+          - listitem [ref=e2933]:
+            - link "Sell apps on Amazon" [ref=e2934] [cursor=pointer]:
+              - /url: https://developer.amazon.com
+          - listitem [ref=e2935]:
+            - link "Become an Affiliate" [ref=e2936] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.com/
+          - listitem [ref=e2937]:
+            - link "Advertise Your Products" [ref=e2938] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=ext_amzn_ftr
+          - listitem [ref=e2939]:
+            - link "Self-Publish with Us" [ref=e2940] [cursor=pointer]:
+              - /url: /gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing
+          - listitem [ref=e2941]:
+            - link "Host an Amazon Hub" [ref=e2942] [cursor=pointer]:
+              - /url: https://go.thehub-amazon.com/amazon-hub-locker
+          - listitem [ref=e2943]:
+            - generic [ref=e2944]: ›
+            - link "See More Make Money with Us" [ref=e2945] [cursor=pointer]:
+              - /url: /b/?node=18190131011&ld=AZUSSOA-seemore&ref_=footer_seemore
+      - generic [ref=e2947]:
+        - heading "Amazon Payment Products" [level=6] [ref=e2948]
+        - list [ref=e2949]:
+          - listitem [ref=e2950]:
+            - link "Amazon Business Card" [ref=e2951] [cursor=pointer]:
+              - /url: /dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8
+          - listitem [ref=e2952]:
+            - link "Shop with Points" [ref=e2953] [cursor=pointer]:
+              - /url: /gp/browse.html?node=16218619011&ref_=footer_swp
+          - listitem [ref=e2954]:
+            - link "Reload Your Balance" [ref=e2955] [cursor=pointer]:
+              - /url: /dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us
+          - listitem [ref=e2956]:
+            - link "Amazon Currency Converter" [ref=e2957] [cursor=pointer]:
+              - /url: /gp/browse.html?node=388305011&ref_=footer_tfx
+      - generic [ref=e2959]:
+        - heading "Let Us Help You" [level=6] [ref=e2960]
+        - list [ref=e2961]:
+          - listitem [ref=e2962]:
+            - link "Amazon and COVID-19" [ref=e2963] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=GDFU3JS5AL6SYHRD&ref_=footer_covid
+          - listitem [ref=e2964]:
+            - link "Your Account" [ref=e2965] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=e2966]:
+            - link "Your Orders" [ref=e2967] [cursor=pointer]:
+              - /url: https://www.amazon.com/gp/css/order-history?ref_=footer_yo
+          - listitem [ref=e2968]:
+            - link "Shipping Rates & Policies" [ref=e2969] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates
+          - listitem [ref=e2970]:
+            - link "Returns & Replacements" [ref=e2971] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=e2972]:
+            - link "Manage Your Content and Devices" [ref=e2973] [cursor=pointer]:
+              - /url: /gp/digital/fiona/manage?ref_=footer_myk
+          - listitem [ref=e2974]:
+            - link "Help" [ref=e2975] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he
+    - generic [ref=e2977]:
+      - link "Amazon US Home" [ref=e2980] [cursor=pointer]:
+        - /url: /?ref_=footer_logo
+      - generic [ref=e2983]:
+        - generic [ref=e2984]:
+          - link "Choose a language for shopping. Current selection is English." [ref=e2985] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=e2987] [cursor=pointer]: English
+          - button "Expand to Change Language or Country" [ref=e2988] [cursor=pointer]
+        - link "$ USD - U.S. Dollar" [ref=e2989] [cursor=pointer]:
+          - /url: /customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fs%3Fk%3Dsamsung%2Btv%26ref%3Dnb_sb_nosss%2Fref%3Dnb_sb_noss
+          - generic [ref=e2990] [cursor=pointer]: $
+          - generic [ref=e2991] [cursor=pointer]: USD - U.S. Dollar
+        - button "Choose a country/region for shopping. The current selection is United States." [ref=e2992] [cursor=pointer]:
+          - generic [ref=e2994] [cursor=pointer]: United States
+    - navigation "More on Amazon" [ref=e2995]:
+      - generic "More on Amazon" [ref=e2996]:
+        - list [ref=e2997]:
+          - listitem [ref=e2998]:
+            - link "Amazon Music Stream millions of songs" [ref=e2999] [cursor=pointer]:
+              - /url: https://music.amazon.com?ref=dm_aff_amz_com
+              - heading "Amazon Music" [level=5] [ref=e3000] [cursor=pointer]
+              - generic [ref=e3001] [cursor=pointer]:
+                - text: Stream millions
+                - text: of songs
+          - listitem [ref=e3002]
+          - listitem [ref=e3003]:
+            - link "Amazon Ads Reach customers wherever they spend their time" [ref=e3004] [cursor=pointer]:
+              - /url: https://advertising.amazon.com/?ref=footer_advtsing_amzn_com
+              - heading "Amazon Ads" [level=5] [ref=e3005] [cursor=pointer]
+              - generic [ref=e3006] [cursor=pointer]:
+                - text: Reach customers
+                - text: wherever they
+                - text: spend their time
+          - listitem [ref=e3007]
+          - listitem [ref=e3008]:
+            - link "6pm Score deals on fashion brands" [ref=e3009] [cursor=pointer]:
+              - /url: https://www.6pm.com
+              - heading "6pm" [level=5] [ref=e3010] [cursor=pointer]
+              - generic [ref=e3011] [cursor=pointer]:
+                - text: Score deals
+                - text: on fashion brands
+          - listitem [ref=e3012]
+          - listitem [ref=e3013]:
+            - link "AbeBooks Books, art & collectibles" [ref=e3014] [cursor=pointer]:
+              - /url: https://www.abebooks.com
+              - heading "AbeBooks" [level=5] [ref=e3015] [cursor=pointer]
+              - generic [ref=e3016] [cursor=pointer]:
+                - text: Books, art
+                - text: "& collectibles"
+          - listitem [ref=e3017]
+          - listitem [ref=e3018]:
+            - link "ACX Audiobook Publishing Made Easy" [ref=e3019] [cursor=pointer]:
+              - /url: https://www.acx.com/
+              - heading "ACX" [level=5] [ref=e3020] [cursor=pointer]
+              - generic [ref=e3021] [cursor=pointer]:
+                - text: Audiobook Publishing
+                - text: Made Easy
+          - listitem [ref=e3022]
+          - listitem [ref=e3023]:
+            - link "Sell on Amazon Start a Selling Account" [ref=e3024] [cursor=pointer]:
+              - /url: https://sell.amazon.com/?ld=AZUSSOA-footer-aff&ref_=footer_sell
+              - heading "Sell on Amazon" [level=5] [ref=e3025] [cursor=pointer]
+              - generic [ref=e3026] [cursor=pointer]: Start a Selling Account
+          - listitem [ref=e3027]
+          - listitem [ref=e3028]:
+            - link "Veeqo Shipping Software Inventory Management" [ref=e3029] [cursor=pointer]:
+              - /url: https://www.veeqo.com/?utm_source=amazon&utm_medium=website&utm_campaign=footer
+              - heading "Veeqo" [level=5] [ref=e3030] [cursor=pointer]
+              - generic [ref=e3031] [cursor=pointer]:
+                - text: Shipping Software
+                - text: Inventory Management
+        - list [ref=e3032]:
+          - listitem [ref=e3033]:
+            - link "Amazon Business Everything For Your Business" [ref=e3034] [cursor=pointer]:
+              - /url: /business?ref_=footer_retail_b2b
+              - heading "Amazon Business" [level=5] [ref=e3035] [cursor=pointer]
+              - generic [ref=e3036] [cursor=pointer]:
+                - text: Everything For
+                - text: Your Business
+          - listitem [ref=e3037]
+          - listitem [ref=e3038]:
+            - link "AmazonGlobal Ship Orders Internationally" [ref=e3039] [cursor=pointer]:
+              - /url: /gp/browse.html?node=230659011&ref_=footer_amazonglobal
+              - heading "AmazonGlobal" [level=5] [ref=e3040] [cursor=pointer]
+              - generic [ref=e3041] [cursor=pointer]:
+                - text: Ship Orders
+                - text: Internationally
+          - listitem [ref=e3042]
+          - listitem [ref=e3043]:
+            - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e3044] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=e3045] [cursor=pointer]
+              - generic [ref=e3046] [cursor=pointer]:
+                - text: Scalable Cloud
+                - text: Computing Services
+          - listitem [ref=e3047]
+          - listitem [ref=e3048]:
+            - link "Audible Listen to Books & Original Audio Performances" [ref=e3049] [cursor=pointer]:
+              - /url: https://www.audible.com
+              - heading "Audible" [level=5] [ref=e3050] [cursor=pointer]
+              - generic [ref=e3051] [cursor=pointer]:
+                - text: Listen to Books & Original
+                - text: Audio Performances
+          - listitem [ref=e3052]
+          - listitem [ref=e3053]:
+            - link "Box Office Mojo Find Movie Box Office Data" [ref=e3054] [cursor=pointer]:
+              - /url: https://www.boxofficemojo.com/?ref_=amzn_nav_ftr
+              - heading "Box Office Mojo" [level=5] [ref=e3055] [cursor=pointer]
+              - generic [ref=e3056] [cursor=pointer]:
+                - text: Find Movie
+                - text: Box Office Data
+          - listitem [ref=e3057]
+          - listitem [ref=e3058]:
+            - link "Goodreads Book reviews & recommendations" [ref=e3059] [cursor=pointer]:
+              - /url: https://www.goodreads.com
+              - heading "Goodreads" [level=5] [ref=e3060] [cursor=pointer]
+              - generic [ref=e3061] [cursor=pointer]:
+                - text: Book reviews
+                - text: "& recommendations"
+          - listitem [ref=e3062]
+          - listitem [ref=e3063]:
+            - link "IMDb Movies, TV & Celebrities" [ref=e3064] [cursor=pointer]:
+              - /url: https://www.imdb.com
+              - heading "IMDb" [level=5] [ref=e3065] [cursor=pointer]
+              - generic [ref=e3066] [cursor=pointer]:
+                - text: Movies, TV
+                - text: "& Celebrities"
+        - list [ref=e3067]:
+          - listitem [ref=e3068]:
+            - link "IMDbPro Get Info Entertainment Professionals Need" [ref=e3069] [cursor=pointer]:
+              - /url: https://pro.imdb.com?ref_=amzn_nav_ftr
+              - heading "IMDbPro" [level=5] [ref=e3070] [cursor=pointer]
+              - generic [ref=e3071] [cursor=pointer]:
+                - text: Get Info Entertainment
+                - text: Professionals Need
+          - listitem [ref=e3072]
+          - listitem [ref=e3073]:
+            - link "Kindle Direct Publishing Indie Digital & Print Publishing Made Easy" [ref=e3074] [cursor=pointer]:
+              - /url: https://kdp.amazon.com
+              - heading "Kindle Direct Publishing" [level=5] [ref=e3075] [cursor=pointer]
+              - generic [ref=e3076] [cursor=pointer]:
+                - text: Indie Digital & Print Publishing
+                - text: Made Easy
+          - listitem [ref=e3077]
+          - listitem [ref=e3078]:
+            - link "Prime Video Direct Video Distribution Made Easy" [ref=e3079] [cursor=pointer]:
+              - /url: https://videodirect.amazon.com/home/landing
+              - heading "Prime Video Direct" [level=5] [ref=e3080] [cursor=pointer]
+              - generic [ref=e3081] [cursor=pointer]:
+                - text: Video Distribution
+                - text: Made Easy
+          - listitem [ref=e3082]
+          - listitem [ref=e3083]:
+            - link "Shopbop Designer Fashion Brands" [ref=e3084] [cursor=pointer]:
+              - /url: https://www.shopbop.com
+              - heading "Shopbop" [level=5] [ref=e3085] [cursor=pointer]
+              - generic [ref=e3086] [cursor=pointer]:
+                - text: Designer
+                - text: Fashion Brands
+          - listitem [ref=e3087]
+          - listitem [ref=e3088]:
+            - link "Woot! Deals and Shenanigans" [ref=e3089] [cursor=pointer]:
+              - /url: https://www.woot.com/
+              - heading "Woot!" [level=5] [ref=e3090] [cursor=pointer]
+              - generic [ref=e3091] [cursor=pointer]:
+                - text: Deals and
+                - text: Shenanigans
+          - listitem [ref=e3092]
+          - listitem [ref=e3093]:
+            - link "Zappos Shoes & Clothing" [ref=e3094] [cursor=pointer]:
+              - /url: https://www.zappos.com
+              - heading "Zappos" [level=5] [ref=e3095] [cursor=pointer]
+              - generic [ref=e3096] [cursor=pointer]:
+                - text: Shoes &
+                - text: Clothing
+          - listitem [ref=e3097]
+          - listitem [ref=e3098]:
+            - link "Ring Smart Home Security Systems" [ref=e3099] [cursor=pointer]:
+              - /url: https://ring.com
+              - heading "Ring" [level=5] [ref=e3100] [cursor=pointer]
+              - generic [ref=e3101] [cursor=pointer]:
+                - text: Smart Home
+                - text: Security Systems
+        - list [ref=e3102]:
+          - listitem [ref=e3103]
+          - listitem [ref=e3104]
+          - listitem [ref=e3105]:
+            - link "eero WiFi Stream 4K Video in Every Room" [ref=e3106] [cursor=pointer]:
+              - /url: https://eero.com/
+              - heading "eero WiFi" [level=5] [ref=e3107] [cursor=pointer]
+              - generic [ref=e3108] [cursor=pointer]:
+                - text: Stream 4K Video
+                - text: in Every Room
+          - listitem [ref=e3109]
+          - listitem [ref=e3110]:
+            - link "Blink Smart Security for Every Home" [ref=e3111] [cursor=pointer]:
+              - /url: https://blinkforhome.com/?ref=nav_footer
+              - heading "Blink" [level=5] [ref=e3112] [cursor=pointer]
+              - generic [ref=e3113] [cursor=pointer]:
+                - text: Smart Security
+                - text: for Every Home
+          - listitem [ref=e3114]
+          - listitem [ref=e3115]:
+            - link "Neighbors App Real-Time Crime & Safety Alerts" [ref=e3116] [cursor=pointer]:
+              - /url: https://shop.ring.com/pages/neighbors-app
+              - heading "Neighbors App" [level=5] [ref=e3117] [cursor=pointer]
+              - generic [ref=e3118] [cursor=pointer]:
+                - text: Real-Time Crime
+                - text: "& Safety Alerts"
+          - listitem [ref=e3119]
+          - listitem [ref=e3120]:
+            - link "Amazon Subscription Boxes Top subscription boxes – right to your door" [ref=e3121] [cursor=pointer]:
+              - /url: /gp/browse.html?node=14498690011&ref_=amzn_nav_ftr_swa
+              - heading "Amazon Subscription Boxes" [level=5] [ref=e3122] [cursor=pointer]
+              - generic [ref=e3123] [cursor=pointer]: Top subscription boxes – right to your door
+          - listitem [ref=e3124]
+          - listitem [ref=e3125]:
+            - link "PillPack Pharmacy Simplified" [ref=e3126] [cursor=pointer]:
+              - /url: https://www.pillpack.com
+              - heading "PillPack" [level=5] [ref=e3127] [cursor=pointer]
+              - generic [ref=e3128] [cursor=pointer]: Pharmacy Simplified
+          - listitem [ref=e3129]
+          - listitem [ref=e3130]
+    - generic [ref=e3131]:
+      - list [ref=e3132]:
+        - listitem [ref=e3133]:
+          - link "Conditions of Use" [ref=e3134] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=508088&ref_=footer_cou
+        - listitem [ref=e3135]:
+          - link "Privacy Notice" [ref=e3136] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=468496&ref_=footer_privacy
+        - listitem [ref=e3137]:
+          - link "Consumer Health Data Privacy Disclosure" [ref=e3138] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?ie=UTF8&nodeId=TnACMrGVghHocjL8KB&ref_=footer_consumer_health_data_privacy
+        - listitem [ref=e3139]:
+          - link "Your Ads Privacy Choices" [ref=e3140] [cursor=pointer]:
+            - /url: /privacyprefs?ref_=footer_iba
+        - listitem [ref=e3141]
+      - generic [ref=e3143]: © 1996-2025, Amazon.com, Inc. or its affiliates
+  - iframe [ref=e3145]:
+    - iframe [ref=f3e2]:
+      - generic [active]:
+        - img [ref=f4e1]
+        - img [ref=f4e2]
+        - img [ref=f4e3]
+        - img [ref=f4e4]
+        - img [ref=f4e5]
+        - img [ref=f4e6]
+        - img [ref=f4e7]
+        - img [ref=f4e8]
+        - img [ref=f4e9]
+        - img [ref=f4e10]
+        - img [ref=f4e11]
+        - img [ref=f4e12]
+        - img [ref=f4e13]
+        - img [ref=f4e14]
+        - img [ref=f4e15]
+        - img [ref=f4e16]
+        - img [ref=f4e17]
+        - img [ref=f4e18]
+        - img [ref=f4e19]
+        - img [ref=f4e20]
+        - img [ref=f4e21]
+        - img [ref=f4e22]
+        - img [ref=f4e23]
+        - img [ref=f4e24]
+        - img [ref=f4e25]
+        - img [ref=f4e26]
+        - img [ref=f4e27]
+        - img [ref=f4e28]
+        - img [ref=f4e29]
+        - img [ref=f4e30]
+        - img [ref=f4e31]
+        - img [ref=f4e32]
+        - img [ref=f4e33]
+        - img [ref=f4e34]
+        - img [ref=f4e35]
+        - img [ref=f4e36]
+        - img [ref=f4e37]
+        - img [ref=f4e38]
+        - img [ref=f4e39]
+        - img [ref=f4e40]
+        - img [ref=f4e41]
+        - img [ref=f4e42]
+        - img [ref=f4e43]
+        - img [ref=f4e44]
+        - img [ref=f4e45]
+        - img [ref=f4e46]
+        - img [ref=f4e47]
+        - img [ref=f4e48]
+        - img [ref=f4e49]
+        - img [ref=f4e50]
+        - img [ref=f4e51]
+        - img [ref=f4e52]
+        - img [ref=f4e53]
+        - img [ref=f4e54]
+```

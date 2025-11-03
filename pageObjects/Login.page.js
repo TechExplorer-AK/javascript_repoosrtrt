@@ -11,6 +11,6 @@ export class Login{
     async login(username,password){
         await this.usernameTF.fill(username)
         await this.pwdTF.fill(password)
-        await this.loginButton.click()
+        await this.loginButton.click({button:'left',clickCount:2,timeout:2000})
     }
 }

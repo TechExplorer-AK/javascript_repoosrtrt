@@ -21,18 +21,30 @@ test('FlightBooking',async ({page})=>{
   await page.waitForTimeout(2000)
   await bp.toOpt.click()
   await page.waitForTimeout(2000)
-  // await bp.dateTF.click()
+  await bp.dateTF.click()
   // await bp.selDate.click()
   // await page.waitForTimeout(2000)
-  let oct=await bp.alldates;
-
-  for(let d of oct){
-      if(d.textContent()=='8'){
-         await d.click()
-         break;
+  let dec=await bp.alldates;
+  let month_year='October 2025'
+ let date='16'
+  let alldates=await page.locator(`//div[text()='${month_year}']/ancestor::table[@class='RYl+NW']/descendant::button[contains(@class,'ttv')]`).all();
+  // let yers=await page.locator(`//div[contains(text(),'${month_year}')]`).textContent()
+  
+  // console.log(yers);
+  
+  while(true){
+    if(month_year.includes(await page.getByText(month_year).textContent())){
+        for(let d of alldates){
+          let actdate=await d.textContent()
+            if(actdate.includes(date)){
+              await d.click()
+              break;
+                  }
+         }
       }
+     await bp.nextBtn.click()
   }
-
-     
+ 
+    
 })
 

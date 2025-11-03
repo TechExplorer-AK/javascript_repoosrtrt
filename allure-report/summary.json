@@ -1,0 +1,1 @@
+{"name":"Allure Report","stats":{"total":1,"retries":1,"new":1,"passed":1},"status":"passed","duration":8071,"createdAt":1759921660274,"plugin":"Awesome","newTests":[{"id":"2ffc4faddcc1e1deea544c184b926734","name":"test1","status":"passed","duration":8071}],"flakyTests":[],"retryTests":[]}

@@ -8,11 +8,11 @@ test('test1',async({page})=>{
     await page.keyboard.insertText('ArrowDown')
     await page.getByText('Copy Text').click({clickCount:2}); 
     //    await page.waitForTimeout(3000)
-       await page.locator('#draggable').hover();
-       await page.mouse.down();
-       
-       await page.locator('#droppable').hover();
-       await page.mouse.up();
-       await page.waitForTimeout(4000)
-
+    await page.locator('#draggable').hover();
+    await page.mouse.down();
+    
+    await page.locator('#droppable').hover();
+    await page.mouse.up();
+    await page.waitForTimeout(4000)
+    
 })

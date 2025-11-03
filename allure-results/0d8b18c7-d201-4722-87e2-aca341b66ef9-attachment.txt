@@ -1,0 +1,48 @@
+[
+  {
+    name: 'Apple iPhone 16, US Version, 128GB, Teal for T-Mobile (Renewed)',
+    price: '649\n.'
+  },
+  { name: 'Apple iPhone 16e, 128GB, eSIM, Black - Unlocked (Renewed)' },
+  {
+    name: 'Apple iPhone 16 Plus, US Version, 128GB, Pink for Cricket (Renewed)'
+  },
+  {
+    name: 'Apple iPhone 16 Pro, US Version, 128GB, Desert Titanium for Cricket (Renewed)'
+  },
+  {
+    name: 'Apple iPhone 16 Pro Max, US Version, 256GB, Desert Titanium for AT&T (Renewed)'
+  },
+  { name: 'Apple iPhone 15, 256GB, Blue - Unlocked (Renewed)' },
+  {
+    name: 'Apple iPhone 16 Plus, US Version, 256GB, Ultramarine for Boost (Renewed)'
+  },
+  {
+    name: 'Apple iPhone 13, 128GB, (PRODUCT)RED - Unlocked (Renewed Premium)'
+  },
+  {
+    name: 'Unlocked Phones 16 Plu s 5G Cell Phone Android 13 Smart Phones 8GB+256GB/6.7" Display/108MP+48MP Camera/6800 mAh (White)'
+  },
+  {
+    name: 'Galaxy Z Flip7 Cell Phone, 512GB AI Smartphone, Unlocked Android, Long Battery Life, 2025, US 1 Yr Manufacturer Warranty, Coral Red',
+    price: '1,069\n.'
+  },
+  {
+    name: 'Apple iPhone 12 Pro Max, 128GB, Pacific Blue - Fully Unlocked (Renewed)'
+  },
+  {
+    name: 'Apple iPhone 16 Pro Max, US Version, 1TB, Black Titanium for Cricket (Renewed)'
+  },
+  {
+    name: 'Apple iPhone 13 Pro Max, 128GB, Sierra Blue - Unlocked (Renewed)'
+  },
+  {
+    name: '16PROMA X 5G Cell Phone,Smartphone Unlocked Cell Phone 16GB+512GB/6.99" Display/68MP+108MP Camera/7000 mAh Battery Super Endurance, Dual SIM Card/Face Unlock/GPS (Green)'
+  },
+  {
+    name: '16PROMA X Smartphone: Massive 6.99" FHD+ Screen | Epic 7000mAh Battery Life | 16+512GB Extreme Speed | 108MP Pro Camera | Unlocked Android | Superior to 12GB RAM (Deep Blue)'
+  },
+  {
+    name: 'Apple iPhone 14 Pro Max, 512GB, Gold - Unlocked (Renewed Premium)'
+  }
+]

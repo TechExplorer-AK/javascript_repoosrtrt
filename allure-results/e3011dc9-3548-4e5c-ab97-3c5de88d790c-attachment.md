@@ -1,0 +1,504 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e15]:
+  - generic [ref=e16]:
+    - banner [ref=e17]:
+      - generic [ref=e23]:
+        - heading "Automation Testing Practice" [level=1] [ref=e25]:
+          - link "Automation Testing Practice" [ref=e26] [cursor=pointer]:
+            - /url: https://testautomationpractice.blogspot.com/
+        - paragraph [ref=e28]:
+          - generic [ref=e29]: For Selenium, Cypress & Playwright
+    - list [ref=e36]:
+      - listitem [ref=e37]:
+        - link "Home" [ref=e38] [cursor=pointer]:
+          - /url: http://testautomationpractice.blogspot.com/
+      - listitem [ref=e39]:
+        - link "Udemy Courses" [ref=e40] [cursor=pointer]:
+          - /url: https://www.pavanonlinetrainings.com/p/udemy-courses.html
+      - listitem [ref=e41]:
+        - link "Online Trainings" [ref=e42] [cursor=pointer]:
+          - /url: https://www.pavanonlinetrainings.com/
+      - listitem [ref=e43]:
+        - link "Blog" [ref=e44] [cursor=pointer]:
+          - /url: https://www.pavantestingtools.com/
+      - listitem [ref=e45]:
+        - link "PlaywrightPractice" [ref=e46] [cursor=pointer]:
+          - /url: https://testautomationpractice.blogspot.com/p/playwrightpractice.html
+    - generic [ref=e49]:
+      - generic:
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - generic [ref=e58]:
+              - heading "PlaywrightPractice" [level=3] [ref=e59]
+              - generic [ref=e60]:
+                - generic [ref=e61]:
+                  - heading "1. getByRole() Locators" [level=2] [ref=e62]:
+                    - text: "1."
+                    - generic [ref=e63]: getByRole()
+                    - text: Locators
+                  - paragraph [ref=e64]: Locate elements by their explicit or implicit ARIA roles.
+                  - generic [ref=e65]:
+                    - generic [ref=e66]:
+                      - heading "Buttons" [level=3] [ref=e67]
+                      - button "Primary Action" [ref=e68] [cursor=pointer]
+                      - button "Toggle Button" [ref=e69] [cursor=pointer]
+                      - button "Div with button role" [ref=e70]
+                    - generic [ref=e71]:
+                      - heading "Form Elements" [level=3] [ref=e72]
+                      - generic [ref=e73]: "Username:"
+                      - textbox "Username:" [ref=e74]
+                      - generic [ref=e75]:
+                        - checkbox "Accept terms" [ref=e76]
+                        - text: Accept terms
+                    - generic [ref=e77]:
+                      - heading "Navigation" [level=3] [ref=e78]
+                      - navigation [ref=e79]:
+                        - list [ref=e80]:
+                          - menuitem "Home" [ref=e81]:
+                            - link "Home" [ref=e82] [cursor=pointer]:
+                              - /url: "#"
+                          - menuitem "Products" [ref=e83]:
+                            - link "Products" [ref=e84] [cursor=pointer]:
+                              - /url: "#"
+                          - menuitem "Contact" [ref=e85]:
+                            - link "Contact" [ref=e86] [cursor=pointer]:
+                              - /url: "#"
+                      - alert [ref=e87]: This is an important alert message!
+                - generic [ref=e88]:
+                  - heading "2. getByText() Locators" [level=2] [ref=e89]:
+                    - text: "2."
+                    - generic [ref=e90]: getByText()
+                    - text: Locators
+                  - paragraph [ref=e91]: Locate elements by their text content.
+                  - generic [ref=e92]:
+                    - paragraph [ref=e93]:
+                      - text: This paragraph contains some
+                      - strong [ref=e94]: important
+                      - text: text that you might want to locate.
+                    - paragraph [ref=e95]:
+                      - text: Another paragraph with
+                      - generic [ref=e96]: colored text
+                      - text: for demonstration.
+                  - list [ref=e97]:
+                    - listitem [ref=e98]: List item 1
+                    - listitem [ref=e99]:
+                      - text: List item 2 with
+                      - link "link" [ref=e100] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem [ref=e101]: "Special: Unique text identifier"
+                  - generic [ref=e102]:
+                    - button "Submit Form" [ref=e103] [cursor=pointer]
+                    - paragraph [ref=e104]: Click the button above to submit your information.
+                - generic [ref=e105]:
+                  - heading "3. getByLabel() Locators" [level=2] [ref=e106]:
+                    - text: "3."
+                    - generic [ref=e107]: getByLabel()
+                    - text: Locators
+                  - paragraph [ref=e108]: Locate form controls by their associated label text.
+                  - generic [ref=e109]:
+                    - generic [ref=e110]: "Email Address:"
+                    - textbox "Email Address:" [ref=e111]
+                  - generic [ref=e113]:
+                    - text: "Password:"
+                    - textbox "Password:" [ref=e114]
+                  - generic [ref=e115]:
+                    - generic [ref=e116]: "Your Age:"
+                    - spinbutton "Your Age:" [ref=e117]
+                  - group "Shipping Method" [ref=e118]:
+                    - generic [ref=e119]: Shipping Method
+                    - generic [ref=e120]:
+                      - radio "Standard" [ref=e121]
+                      - text: Standard
+                    - generic [ref=e122]:
+                      - radio "Express" [ref=e123]
+                      - text: Express
+                - generic [ref=e124]:
+                  - heading "4. getByPlaceholder() Locators" [level=2] [ref=e125]:
+                    - text: "4."
+                    - generic [ref=e126]: getByPlaceholder()
+                    - text: Locators
+                  - paragraph [ref=e127]: Locate input elements by their placeholder text.
+                  - textbox "Enter your full name" [ref=e129]
+                  - textbox "Phone number (xxx-xxx-xxxx)" [ref=e131]
+                  - textbox "Type your message here..." [ref=e133]
+                  - generic [ref=e134]:
+                    - searchbox "Search products..." [ref=e135]
+                    - button "Search" [ref=e136] [cursor=pointer]
+                - generic [ref=e137]:
+                  - heading "5. getByAltText() Locators" [level=2] [ref=e138]:
+                    - text: "5."
+                    - generic [ref=e139]: getByAltText()
+                    - text: Locators
+                  - paragraph [ref=e140]: Locate elements (usually images) by their alt text.
+                  - generic [ref=e141]:
+                    - img "logo image" [ref=e142]
+                    - paragraph [ref=e143]: Playwright Logo
+              - generic [ref=e144]:
+                - heading "6. getByTitle() Locators" [level=2] [ref=e145]:
+                  - text: "6."
+                  - generic [ref=e146]: getByTitle()
+                  - text: Locators
+                - paragraph [ref=e147]: Locate elements by their title attribute.
+                - generic [ref=e148]:
+                  - paragraph [ref=e149]: "Hover over these elements to see their titles:"
+                  - list [ref=e150]:
+                    - listitem [ref=e151]:
+                      - link "Home" [ref=e152] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem [ref=e153]:
+                      - generic "HyperText Markup Language" [ref=e154]: HTML
+                    - listitem [ref=e155]:
+                      - generic "Tooltip text" [ref=e156]: This text has a tooltip
+                - button "Save" [ref=e157] [cursor=pointer]
+              - generic [ref=e158]:
+                - heading "7. getByTestId() Locators" [level=2] [ref=e159]:
+                  - text: "7."
+                  - generic [ref=e160]: getByTestId()
+                  - text: Locators
+                - paragraph [ref=e161]:
+                  - text: Locate elements by their
+                  - code [ref=e162]: data-testid
+                  - text: attribute (or other configured attribute).
+                - generic [ref=e163]:
+                  - heading "John Doe" [level=3] [ref=e164]
+                  - paragraph [ref=e165]: john.doe@example.com
+                  - button "Edit Profile" [ref=e166] [cursor=pointer]
+                - generic [ref=e167]:
+                  - generic [ref=e168]:
+                    - heading "Product A" [level=4] [ref=e169]
+                    - paragraph [ref=e170]: $19.99
+                  - generic [ref=e171]:
+                    - heading "Product B" [level=4] [ref=e172]
+                    - paragraph [ref=e173]: $29.99
+                  - generic [ref=e174]:
+                    - heading "Product C" [level=4] [ref=e175]
+                    - paragraph [ref=e176]: $39.99
+                - navigation [ref=e177]:
+                  - list [ref=e178]:
+                    - listitem [ref=e179]:
+                      - link "Home" [ref=e180] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem [ref=e181]:
+                      - link "Products" [ref=e182] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem [ref=e183]:
+                      - link "Contact" [ref=e184] [cursor=pointer]:
+                        - /url: "#"
+              - contentinfo [ref=e185]:
+                - paragraph [ref=e186]: This page demonstrates various Playwright locators for testing purposes.
+                - button "↑ Top" [ref=e187] [cursor=pointer]
+            - link "Home" [ref=e191] [cursor=pointer]:
+              - /url: https://testautomationpractice.blogspot.com/
+            - generic [ref=e193]:
+              - text: "Subscribe to:"
+              - link "Posts (Atom)" [ref=e194] [cursor=pointer]:
+                - /url: https://testautomationpractice.blogspot.com/feeds/posts/default
+          - generic [ref=e195]:
+            - heading "Upload Files" [level=2] [ref=e196]
+            - generic [ref=e197]:
+              - generic [ref=e198]:
+                - button "Choose File" [ref=e199]
+                - button "Upload Single File" [ref=e200] [cursor=pointer]
+              - paragraph
+              - generic [ref=e201]:
+                - button "Choose File" [ref=e202]
+                - button "Upload Multiple Files" [ref=e203] [cursor=pointer]
+              - paragraph
+          - generic [ref=e204]:
+            - heading "Static Web Table" [level=2] [ref=e205]
+            - table [ref=e207]:
+              - rowgroup [ref=e208]:
+                - row "BookName Author Subject Price" [ref=e209]:
+                  - cell "BookName" [ref=e210]
+                  - cell "Author" [ref=e211]
+                  - cell "Subject" [ref=e212]
+                  - cell "Price" [ref=e213]
+                - row "Learn Selenium Amit Selenium 300" [ref=e214]:
+                  - cell "Learn Selenium" [ref=e215]
+                  - cell "Amit" [ref=e216]
+                  - cell "Selenium" [ref=e217]
+                  - cell "300" [ref=e218]
+                - row "Learn Java Mukesh Java 500" [ref=e219]:
+                  - cell "Learn Java" [ref=e220]
+                  - cell "Mukesh" [ref=e221]
+                  - cell "Java" [ref=e222]
+                  - cell "500" [ref=e223]
+                - row "Learn JS Animesh Javascript 300" [ref=e224]:
+                  - cell "Learn JS" [ref=e225]
+                  - cell "Animesh" [ref=e226]
+                  - cell "Javascript" [ref=e227]
+                  - cell "300" [ref=e228]
+                - row "Master In Selenium Mukesh Selenium 3000" [ref=e229]:
+                  - cell "Master In Selenium" [ref=e230]
+                  - cell "Mukesh" [ref=e231]
+                  - cell "Selenium" [ref=e232]
+                  - cell "3000" [ref=e233]
+                - row "Master In Java Amod JAVA 2000" [ref=e234]:
+                  - cell "Master In Java" [ref=e235]
+                  - cell "Amod" [ref=e236]
+                  - cell "JAVA" [ref=e237]
+                  - cell "2000" [ref=e238]
+                - row "Master In JS Amit Javascript 1000" [ref=e239]:
+                  - cell "Master In JS" [ref=e240]
+                  - cell "Amit" [ref=e241]
+                  - cell "Javascript" [ref=e242]
+                  - cell "1000" [ref=e243]
+          - generic [ref=e244]:
+            - heading "Dynamic Web Table" [level=2] [ref=e245]
+            - generic [ref=e246]:
+              - table [ref=e247]:
+                - rowgroup [ref=e248]:
+                  - row "Name CPU (%) Disk (MB/s) Network (Mbps) Memory (MB)" [ref=e249]:
+                    - cell "Name" [ref=e250]
+                    - cell "CPU (%)" [ref=e251]
+                    - cell "Disk (MB/s)" [ref=e252]
+                    - cell "Network (Mbps)" [ref=e253]
+                    - cell "Memory (MB)" [ref=e254]
+                - rowgroup [ref=e255]:
+                  - row "Internet Explorer 8.0% 0.98 MB/s 0.8 Mbps 78.3 MB" [ref=e256]:
+                    - cell "Internet Explorer" [ref=e257]
+                    - cell "8.0%" [ref=e258]
+                    - cell "0.98 MB/s" [ref=e259]
+                    - cell "0.8 Mbps" [ref=e260]
+                    - cell "78.3 MB" [ref=e261]
+                  - row "Firefox 3.7% 0.21 MB/s 3.9 Mbps 50.5 MB" [ref=e262]:
+                    - cell "Firefox" [ref=e263]
+                    - cell "3.7%" [ref=e264]
+                    - cell "0.21 MB/s" [ref=e265]
+                    - cell "3.9 Mbps" [ref=e266]
+                    - cell "50.5 MB" [ref=e267]
+                  - row "System 8.5% 0.11 MB/s 3.0 Mbps 60.8 MB" [ref=e268]:
+                    - cell "System" [ref=e269]
+                    - cell "8.5%" [ref=e270]
+                    - cell "0.11 MB/s" [ref=e271]
+                    - cell "3.0 Mbps" [ref=e272]
+                    - cell "60.8 MB" [ref=e273]
+                  - row "Chrome 4.6% 0.94 MB/s 3.8 Mbps 58.4 MB" [ref=e274]:
+                    - cell "Chrome" [ref=e275]
+                    - cell "4.6%" [ref=e276]
+                    - cell "0.94 MB/s" [ref=e277]
+                    - cell "3.8 Mbps" [ref=e278]
+                    - cell "58.4 MB" [ref=e279]
+              - generic [ref=e280]:
+                - paragraph [ref=e281]:
+                  - text: "CPU load of Chrome process:"
+                  - strong [ref=e282]: 4.6%
+                - paragraph [ref=e283]:
+                  - text: "Memory Size of Firefox process:"
+                  - strong [ref=e284]: 50.5 MB
+                - paragraph [ref=e285]:
+                  - text: "Network speed of Chrome process:"
+                  - strong [ref=e286]: 3.8 Mbps
+                - paragraph [ref=e287]:
+                  - text: "Disk space of Firefox process:"
+                  - strong [ref=e288]: 0.21 MB/s
+          - generic [ref=e289]:
+            - heading "Pagination Web Table" [level=2] [ref=e290]
+            - generic [ref=e292]:
+              - table [ref=e293]:
+                - rowgroup [ref=e294]:
+                  - row "ID Name Price Select" [ref=e295]:
+                    - cell "ID" [ref=e296]
+                    - cell "Name" [ref=e297]
+                    - cell "Price" [ref=e298]
+                    - cell "Select" [ref=e299]
+                - rowgroup [ref=e300]:
+                  - row "1 Smartphone $10.99" [ref=e301]:
+                    - cell "1" [ref=e302]
+                    - cell "Smartphone" [ref=e303]
+                    - cell "$10.99" [ref=e304]
+                    - cell [ref=e305]:
+                      - checkbox [ref=e306]
+                  - row "2 Laptop $19.99" [ref=e307]:
+                    - cell "2" [ref=e308]
+                    - cell "Laptop" [ref=e309]
+                    - cell "$19.99" [ref=e310]
+                    - cell [ref=e311]:
+                      - checkbox [ref=e312]
+                  - row "3 Tablet $5.99" [ref=e313]:
+                    - cell "3" [ref=e314]
+                    - cell "Tablet" [ref=e315]
+                    - cell "$5.99" [ref=e316]
+                    - cell [ref=e317]:
+                      - checkbox [ref=e318]
+                  - row "4 Smartwatch $7.99" [ref=e319]:
+                    - cell "4" [ref=e320]
+                    - cell "Smartwatch" [ref=e321]
+                    - cell "$7.99" [ref=e322]
+                    - cell [ref=e323]:
+                      - checkbox [ref=e324]
+                  - row "5 Wireless Earbuds $8.99" [ref=e325]:
+                    - cell "5" [ref=e326]
+                    - cell "Wireless Earbuds" [ref=e327]
+                    - cell "$8.99" [ref=e328]
+                    - cell [ref=e329]:
+                      - checkbox [ref=e330]
+              - list [ref=e331]:
+                - listitem [ref=e332]:
+                  - link "1" [ref=e333] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=e334]:
+                  - link "2" [ref=e335] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=e336]:
+                  - link "3" [ref=e337] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=e338]:
+                  - link "4" [ref=e339] [cursor=pointer]:
+                    - /url: "#"
+        - generic:
+          - generic:
+            - complementary
+        - complementary [ref=e342]:
+          - generic [ref=e343]:
+            - generic [ref=e344]:
+              - heading "Tabs" [level=2] [ref=e345]
+              - generic [ref=e348]:
+                - link [ref=e350] [cursor=pointer]:
+                  - /url: https://wikipedia.org/wiki/
+                  - img [ref=e351] [cursor=pointer]
+                - generic [ref=e352]:
+                  - textbox [ref=e354]
+                  - button "Submit" [ref=e356]
+            - generic [ref=e358]:
+              - heading "Dynamic Button" [level=2] [ref=e359]
+              - button "START" [ref=e361] [cursor=pointer]
+            - generic [ref=e362]:
+              - heading "Alerts & Popups" [level=2] [ref=e363]
+              - generic [ref=e364]:
+                - button "Simple Alert" [ref=e365] [cursor=pointer]
+                - button "Confirmation Alert" [ref=e366] [cursor=pointer]
+                - button "Prompt Alert" [ref=e367] [cursor=pointer]
+                - paragraph
+            - button "New Tab" [ref=e370] [cursor=pointer]
+            - button "Popup Windows" [ref=e375] [cursor=pointer]
+            - generic [ref=e376]:
+              - heading "Mouse Hover" [level=2] [ref=e377]
+              - generic [ref=e378]:
+                - paragraph [ref=e379]: Move the mouse over the button to open the dropdown menu.
+                - button "Point Me" [ref=e381] [cursor=pointer]
+            - generic [ref=e382]:
+              - heading "Double Click" [level=2] [ref=e383]
+              - generic [ref=e384]:
+                - text: "Field1:"
+                - textbox [ref=e385]: Hello World!
+                - text: "Field2:"
+                - textbox [ref=e386]
+                - button "Copy Text" [ref=e387] [cursor=pointer]
+                - paragraph [ref=e388]: Double click on button, the text from Field1 will be copied into Field2.
+            - generic [ref=e389]:
+              - heading "Drag and Drop" [level=2] [ref=e390]
+              - generic:
+                - paragraph [ref=e392]: Drag me to my target
+                - paragraph [ref=e394]: Drop here
+            - generic [ref=e395]:
+              - heading "Slider" [level=2] [ref=e396]
+              - paragraph [ref=e398]:
+                - generic [ref=e399]: "Price range:"
+                - textbox "Price range:" [ref=e400]: $75 - $300
+            - generic [ref=e405]:
+              - heading "SVG Elements" [level=2] [ref=e406]
+              - generic [ref=e408]:
+                - img [ref=e409]
+                - img [ref=e411]
+                - img [ref=e413]
+            - generic [ref=e415]:
+              - heading "Scrolling DropDown" [level=2] [ref=e416]
+              - textbox "Select an item" [ref=e418]
+            - generic [ref=e419]:
+              - heading "Labels And Links" [level=2] [ref=e420]
+              - generic [ref=e422]:
+                - generic [ref=e423]:
+                  - heading "Mobile Labels" [level=4] [ref=e424]
+                  - generic [ref=e425]: Samsung
+                  - generic [ref=e426]: Real Me
+                  - generic [ref=e427]: Moto
+                - generic [ref=e428]:
+                  - heading "Laptop Links" [level=4] [ref=e429]
+                  - link "Apple" [ref=e430] [cursor=pointer]:
+                    - /url: https://www.apple.com/
+                  - link "Lenovo" [ref=e431] [cursor=pointer]:
+                    - /url: https://www.lenovo.com/
+                  - link "Dell" [ref=e432] [cursor=pointer]:
+                    - /url: https://www.dell.com/
+                - generic [ref=e433]:
+                  - heading "Broken Links" [level=4] [ref=e434]
+                  - link "Errorcode 400" [ref=e435] [cursor=pointer]:
+                    - /url: http://www.deadlinkcity.com/error-page.asp?e=400
+                  - link "Errorcode 401" [ref=e436] [cursor=pointer]:
+                    - /url: http://www.deadlinkcity.com/error-page.asp?e=401
+                  - link "Errorcode 403" [ref=e437] [cursor=pointer]:
+                    - /url: http://www.deadlinkcity.com/error-page.asp?e=403
+                  - link "Errorcode 404" [ref=e438] [cursor=pointer]:
+                    - /url: http://www.deadlinkcity.com/error-page.asp?e=404
+                  - link "Errorcode 408" [ref=e439] [cursor=pointer]:
+                    - /url: http://www.deadlinkcity.com/error-page.asp?e=408
+                  - link "Errorcode 500" [ref=e440] [cursor=pointer]:
+                    - /url: http://www.deadlinkcity.com/error-page.asp?e=500
+                  - link "Errorcode 502" [ref=e441] [cursor=pointer]:
+                    - /url: http://www.deadlinkcity.com/error-page.asp?e=502
+                  - link "Errorcode 503" [ref=e442] [cursor=pointer]:
+                    - /url: http://www.deadlinkcity.com/error-page.asp?e=503
+            - heading "Visitors" [level=2] [ref=e444]
+  - contentinfo [ref=e445]:
+    - generic [ref=e448]:
+      - table [ref=e449]:
+        - rowgroup [ref=e450]:
+          - row "Form Section 1 This is a paragraph in Section 1. Submit Section 2 This is a paragraph in Section 2. Submit Section 3 This is a paragraph in Section 3. Submit Footer Links Home Hidden Elements & AJAX Download Files ShadowDOM Mobiles Laptops Blog Choose File Youtube" [ref=e451]:
+            - cell "Form Section 1 This is a paragraph in Section 1. Submit Section 2 This is a paragraph in Section 2. Submit Section 3 This is a paragraph in Section 3. Submit Footer Links Home Hidden Elements & AJAX Download Files" [ref=e452]:
+              - generic [ref=e453]:
+                - generic [ref=e454]:
+                  - heading "Form" [level=2] [ref=e455]
+                  - generic [ref=e457]:
+                    - generic [ref=e458]:
+                      - heading "Section 1" [level=4] [ref=e459]
+                      - paragraph [ref=e460]: This is a paragraph in Section 1.
+                      - textbox [ref=e461]
+                      - button "Submit" [ref=e462] [cursor=pointer]
+                    - generic [ref=e463]:
+                      - heading "Section 2" [level=4] [ref=e464]
+                      - paragraph [ref=e465]: This is a paragraph in Section 2.
+                      - textbox [ref=e466]
+                      - button "Submit" [ref=e467] [cursor=pointer]
+                    - generic [ref=e468]:
+                      - heading "Section 3" [level=4] [ref=e469]
+                      - paragraph [ref=e470]: This is a paragraph in Section 3.
+                      - textbox [ref=e471]
+                      - button "Submit" [ref=e472] [cursor=pointer]
+                - generic [ref=e473]:
+                  - heading "Footer Links" [level=2] [ref=e474]
+                  - list [ref=e476]:
+                    - listitem [ref=e477]:
+                      - link "Home" [ref=e478] [cursor=pointer]:
+                        - /url: http://testautomationpractice.blogspot.com/
+                    - listitem [ref=e479]:
+                      - link "Hidden Elements & AJAX" [ref=e480] [cursor=pointer]:
+                        - /url: https://testautomationpractice.blogspot.com/p/gui-elements-ajax-hidden.html
+                    - listitem [ref=e481]:
+                      - link "Download Files" [ref=e482] [cursor=pointer]:
+                        - /url: https://testautomationpractice.blogspot.com/p/download-files_25.html
+            - cell "ShadowDOM Mobiles Laptops Blog Choose File Youtube" [ref=e483]:
+              - generic [ref=e485]:
+                - heading "ShadowDOM" [level=2] [ref=e486]
+                - generic [ref=e487]:
+                  - generic [ref=e488]:
+                    - generic [ref=e490]: Mobiles
+                    - generic [ref=e493]: Laptops
+                    - link "Blog" [ref=e494] [cursor=pointer]:
+                      - /url: https://www.pavantestingtools.com/
+                    - textbox [ref=e495]
+                    - checkbox [ref=e496]
+                    - button "Choose File" [ref=e497]
+                  - link "Youtube" [ref=e498] [cursor=pointer]:
+                    - /url: https://www.youtube.com/@sdetpavan/videos
+      - generic [ref=e501]:
+        - text: Theme images by
+        - link "merrymoonmary" [ref=e502] [cursor=pointer]:
+          - /url: http://www.istockphoto.com/portfolio/merrymoonmary?platform=blogger
+        - text: . Powered by
+        - link "Blogger" [ref=e503] [cursor=pointer]:
+          - /url: https://www.blogger.com
+        - text: .
+```

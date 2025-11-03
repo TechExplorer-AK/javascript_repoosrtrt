@@ -1,0 +1,66 @@
+[
+  {
+    name: '43-Inch Class QLED Q8F 4K UHD Smart TV (2025 Model) Q4 AI Processor, 100% Color Volume with Quantum Dot, AirSlim Design, Endless Free Content, Samsung Vision AI, Alexa Built-in'
+  },
+  {
+    name: '32-inch 720p HD LED Smart TV Powered by Samsung Tizen Os,Samsung App Store Inside, Netflix,Disney+, Flat Screen 1*USB 3* HDMI 1*VGA ARC Dual Channel 8W (2024 Model)'
+  },
+  {
+    name: 'Floor TV Stand with Power Outlet, Tall TV Stand Mount for 32-75 inch TV up to 110 lbs, Swivel and Height Adjustable TV Stands with Wood Base for Bedroom, Office(TVDVD-7P), Black'
+  },
+  {
+    name: '65-Inch Class OLED S90F 4K Smart TV (2025 Model) NQ4 AI Gen3 Processor, 4K AI Upscaling Pro, OLED HDR +, Motion Xcelerator 144Hz, Samsung Vision AI, Alexa Built-in'
+  },
+  {
+    name: '65-Inch Class Neo QLED 4K QN80F Series, Vision AI, Mini LED Smart TV (2025 Model, 65QN80F) Neo Quantum HDR, Object Tracking Sound Lite w/Dolby Atmos, NQ4 AI Gen2 Processor, Alexa Built-in'
+  },
+  {
+    name: 'Tilt TV Wall Mount Bracket Low Profile for Most 23-55 Inch LED LCD OLED 4K Flat Curved TVs up to 99lbs Max VESA 400x400mm, 8° Tilting for Anti-Glaring, Fits 8-16 inch Wood Stud'
+  },
+  {
+    name: '32-inch Smart TV Google TV HD 720p with Google Play and Google Cast Built-in, HDR 10, Dolby Audio, Voice Remote, Stream Live TV(Palette-Series, CG32-P3, 2024 Model)'
+  },
+  {
+    name: '50-Inch Class The Frame LS03F 4K QLED Smart TV (2025 Model) Slim Fit Wall Mount, Modern Frame Design, NQ4 AI Gen2 Processor, Art Mode, Artful Picture Quality, Samsung Vision AI, Alexa Built-in'
+  },
+  {
+    name: 'QN43Q8FAAFXZA 43 Inch Class QLED Q8F 4K Vision AI Smart TV with 3 Year Amber Protection Plan (2025)'
+  },
+  {
+    name: 'BN39-02470A One Connect Cable for Samsung TV QN43LS03 QN49LS03 QN50LS03 QN55LS03 QN65Q90 QN65LS03 QN75LS03 QN65Q80 QN75Q90 QN75Q80 QN82Q90, for Samsung One Connect Cable 16FT/5M'
+  },
+  {
+    name: '43-Inch Class Neo QLED 4K QN90F Series, Vision AI, Mini LED Smart TV (2025 Model, 43QN90F) Neo Quantum HDR+, Object Tracking Sound Lite w/Dolby Atmos, Glare Free, Gaming Hub, Alexa Built-in'
+  },
+  {
+    name: '40-inch Full HD 1080p Smart TV with DTS Virtual: X, Alexa Compatibility, Google Cast Built-in, Bluetooth Headphone Capable, (VFD40M-08 New)'
+  },
+  {
+    name: '75-Inch Class Crystal UHD 4K Bed-H Series HDR Business Pro TV w/ 3-Sided Bezel-Less Slim Design, Use for Digital Signage Displays, Commercial TV, Alexa Built-in (LH75BEDHLG, 2024 Model)'
+  },
+  {
+    name: '65-Inch Class QLED 4K QN85D Series Mini LED, Neo Quantum HDR Smart TV w/Dolby Atmos, Object Tracking Sound Lite, Real Depth Enhancer Pro, Alexa Built-in (QN65QN85D, 2024 Model)'
+  },
+  {
+    name: "32 inch HD H5000F 720P Smart TV (2025) CPS Exclusive 1-Year Protection, 2X HDMI Cables & Deco Gear Complete Home Theater Beginner's Guidebook"
+  },
+  {
+    name: '32-Inch Class QLED The Frame LS03C Series, Quantum HDR, Art Mode, Anti-Reflection Matte Display, Slim Fit Wall Mount Included, Smart TV w/Alexa Built-in (QN32LS03CB)',
+    price: '549\n.'
+  },
+  {
+    name: 'QN55LS03FAFXZA 55 Inch The Frame QLED 4K Art Mode Vision AI Smart TV with 2 Year Amber Protection Plan (2025)'
+  },
+  {
+    name: 'UN40F6000FFXZA 40 inch 1080P FHD F6000F 4K Smart TV (2025) Bundle with Theater Essentials, 1 Year CPS Enhanced Protection Pack and Deco Gear 6FT 4K HDMI 2.0 Cable'
+  },
+  {
+    name: 'QN65S90FAFXZA 65 Inch 4K OLED Smart TV (2025) with Dolby Atmos and 2 Year Amber Protection Plan'
+  },
+  {
+    name: '40-inch Class LED Smart FHD TV 1080P (UN40N5200AFXZA, 2019 Model)'
+  },
+  {
+    name: '65" Class The Frame QLED Smart 4K UHD TV (2019) - Works with Alexa'
+  }
+]

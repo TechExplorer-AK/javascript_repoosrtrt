@@ -3,13 +3,16 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "allure":"npx allure generate allure-results --clean"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.55.0",
-    "@types/node": "^24.5.1"
+    "@types/node": "^24.5.1",
+    "allure-playwright": "^3.4.1"
   },
   "dependencies": {
     "exceljs": "^4.4.0"

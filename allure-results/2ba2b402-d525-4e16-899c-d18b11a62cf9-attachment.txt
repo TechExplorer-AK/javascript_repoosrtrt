@@ -1,0 +1,6 @@
+[
+  {
+    name: '32-Inch Class QLED The Frame LS03C Series, Quantum HDR, Art Mode, Anti-Reflection Matte Display, Slim Fit Wall Mount Included, Smart TV w/Alexa Built-in (QN32LS03CB)',
+    price: '549\n.'
+  }
+]
